@@ -1,0 +1,10 @@
+   > Procesados 50/51 snapshots...
+--- EXTRACTION COMPLETED ---
+Nodes with the highest load historic (High Watermark):
+   -> Node 2: 1085241 PPS
+   -> Node 12: 1078037 PPS
+   -> Node 9: 1047377 PPS
+Links with the highest load historic (High Watermark):
+   -> Link (2, 12): 880474 PPS
+   -> Link (9, 12): 817063 PPS
+   -> Link (3, 6): 592714 PPS

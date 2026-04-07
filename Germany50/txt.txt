@@ -1,0 +1,15 @@
+[LOADER] simulating SPF upon: demandMatrix-germany50-DFN-5min-20050215-0410.xml | Sigma: 700
+ [LOADER] ROUTED 1218 flows. Max Node load: 1310579 PPS. AVG: 141048 PPS
+   > Procesados 50/52 snapshots...
+[LOADER] simulating SPF upon: demandMatrix-germany50-DFN-5min-20050215-0415.xml | Sigma: 700
+ [LOADER] ROUTED 1199 flows. Max Node load: 679414 PPS. AVG: 112617 PPS
+--- EXTRACTION COMPLETED ---
+Nodes with the highest load historic (High Watermark):
+   -> Node 17: 1593587 PPS
+   -> Node 20: 1212966 PPS
+   -> Node 26: 1204751 PPS
+Links with the highest load historic (High Watermark):
+   -> Link (17, 20): 1207308 PPS
+   -> Link (20, 26): 991209 PPS
+   -> Link (14, 26): 687346 PPS
+

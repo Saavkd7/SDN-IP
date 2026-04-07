@@ -6,6 +6,7 @@ import csv
 import pandas as pd
 import numpy as np
 import random
+import math
 
 # EL ANCLA DE DETERMINISMO ABSOLUTO
 random.seed(42)
@@ -30,19 +31,11 @@ def get_active_topology():
 
 def get_active_dataset():
     config = get_config()
-    # 1. Obtenemos lo que dice el config
     dataset_name = config.get('dataset', 'Abilene')
-    
-    # 2. Si el usuario puso una ruta que empieza por / o por ~ (Home)
-    # expandimos el símbolo ~ para que Linux lo entienda
     if dataset_name.startswith('~'):
         return os.path.expanduser(dataset_name)
-    
-    # 3. Si ya es una ruta absoluta o ya tiene el prefijo Dataset
     if dataset_name.startswith('/') or dataset_name.startswith('Dataset'):
         return dataset_name
-    
-    # 4. Solo si es un nombre seco (ej: "Abilene"), le ponemos el prefijo
     base_dir = "Dataset/TestSet"
     return os.path.join(base_dir, dataset_name)
     
@@ -51,8 +44,7 @@ def get_traffic_profile(loader, G, dataset_folder, burst_multiplier, avg_packet,
     Extrae el tráfico base (Nodos y Enlaces) y le inyecta el realismo de las micro-ráfagas (PAR).
     """
     if dataset_folder and os.path.isdir(dataset_folder):
-        # Esta línea te confirmará en consola que entró a la carpeta correcta
-        print(f"[OK] Detected Fp;der: {dataset_folder}. Parsing Starting XML FILES...")
+        print(f"[OK] Detected Folder: {dataset_folder}. Parsing Starting XML FILES...")
         raw_nodes, raw_edges = loader.get_peak_traffic_from_folder(
             G=G, folder_path=dataset_folder, avg_packet_size_bytes=avg_packet, sigma=sigma
         )    
@@ -69,7 +61,7 @@ def get_traffic_profile(loader, G, dataset_folder, burst_multiplier, avg_packet,
 # ==============================================================================
 # 2. CORE LOGIC: HYBRID WEIGHTS & PATHS
 # ==============================================================================
-def assign_green_weights(G, alpha, peak_node_traffic_pps, sigma):
+def assign_green_weights(G, alpha, peak_node_traffic_pps, sigma, cs_zodiac=1.2):
     degrees = dict(G.degree()).values()
     max_degree = max(degrees) if degrees else 48
     MAX_POWER = GreenNormalizer.get_max_power(max_degree)
@@ -79,20 +71,18 @@ def assign_green_weights(G, alpha, peak_node_traffic_pps, sigma):
     node_stats = {}
     for n in G.nodes():
         lam_peak = peak_node_traffic_pps.get(n, 0.0)
-        # 1. Selección de HW
         hw = ZodiacFX() if lam_peak < (ZODIAC_CAPACITY * 0.95) else NEC_PF5240()
         hw_type = hw.__class__.__name__
         G.nodes[n]['hardware'] = hw_type
-        # 2. Potencia
         watts = hw.get_base_power() + (G.degree(n) * hw.get_port_power())
-        # 3. Kingman G/G/1
+        
         mu = hw.get_capacity()
         rho = lam_peak / mu if mu > 0 else 0
         if 0 < rho < 0.99:
             ca = (sigma / lam_peak) if (lam_peak > 0 and sigma > 0) else 1.0
-            cs = 0.2 if hw_type == "NEC_PF5240" else 1.2
+            cs = 0.2 if hw_type == "NEC_PF5240" else cs_zodiac
             
-            v_factor = (ca*2 + cs*2) / 2.0
+            v_factor = (ca**2 + cs**2) / 2.0
             u_factor = rho / (1.0 - rho)
             
             waiting_time = u_factor * v_factor * (1.0 / mu)
@@ -194,7 +184,7 @@ def find_minimum_set(candidate_table, all_nodes):
 # 4. THE TRIBUNAL (MULTI-OBJECTIVE OPTIMIZATION)
 # ==============================================================================
 
-def get_pure_recovery_delay(G, placement_set, h_dict, cand_table, node_traffic_pps, edge_traffic_pps, sigma):
+def get_pure_recovery_delay(G, placement_set, h_dict, cand_table, node_traffic_pps, edge_traffic_pps, sigma, cs_zodiac=1.2):
     total_delay = 0.0
     evaluated_failures = 0
     Z_CAP = ZodiacFX.MU * 0.95
@@ -205,7 +195,6 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table, node_traffic_p
         valid_heroes = [h for h in placement_set if h in cand_table.get((u, v), [])]
         if not valid_heroes: return float('inf')
         
-        # EL TRÁFICO QUE SE QUEDÓ SIN RUTA EN ESTA FALLA ESPECÍFICA
         broken_link = tuple(sorted((u, v)))
         lost_traffic = edge_traffic_pps.get(broken_link, 0.0)
             
@@ -224,7 +213,7 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table, node_traffic_p
             finally:
                 if edge_data: G.add_edge(u, v, **edge_data)
             
-            # 2. Sincronización con el Arquitecto (Hardware Físico)
+            # 2. Sincronización con el Arquitecto
             base_lam = node_traffic_pps.get(h, 0.0)
             possible_rescues = [edge_traffic_pps.get(tuple(sorted(fail)), 0.0) 
                                 for fail, heroes in cand_table.items() if h in heroes]
@@ -233,15 +222,14 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table, node_traffic_p
             hw_type = "NEC_PF5240" if (base_lam + worst_rescue) > Z_CAP else "ZodiacFX"
             mu = NEC_PF5240.MU if hw_type == "NEC_PF5240" else ZodiacFX.MU
             
-            # 3. La Falla Real: Tráfico Base + El tráfico de ESTE enlace roto
+            # 3. La Falla Real
             lam_post_fail = base_lam + lost_traffic
-            
             rho = lam_post_fail / mu if mu > 0 else 0
             
             if 0 < rho < 0.99:
                 ca = (sigma / lam_post_fail) if (lam_post_fail > 0 and sigma > 0) else 1.0
-                cs = 0.2 if hw_type == "NEC_PF5240" else 1.2
-                v_factor = (ca*2 + cs*2) / 2.0
+                cs = 0.2 if hw_type == "NEC_PF5240" else cs_zodiac
+                v_factor = (ca**2 + cs**2) / 2.0
                 q_delay = (rho / (1.0 - rho)) * v_factor * (1.0 / mu)
                 node_delay = (q_delay + (1.0 / mu)) * 1000.0 # ms
             else:
@@ -256,7 +244,7 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table, node_traffic_p
         
     return total_delay / evaluated_failures if evaluated_failures > 0 else float('inf')
 
-def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma):
+def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma, cs_zodiac=1.2):
     raw_results = []
     Z_CAP = ZodiacFX.MU * 0.95
 
@@ -265,7 +253,6 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
         # --- ETAPA 1: EL ARQUITECTO (Hardware Provisioning) ---
         for node in s:
             base_traffic = node_traffic_pps.get(node, 0.0)
-            
             possible_rescues = [edge_traffic_pps.get(tuple(sorted(fail)), 0.0) 
                                 for fail, heroes in cand_table.items() if node in heroes]
             
@@ -276,7 +263,7 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
             watts += hw.P_BASE + (G.degree(node) * hw.P_PORT)
             
         # --- ETAPA 2: EL TRIBUNAL (Kingman Delay Evaluation) ---
-        pure_delay = get_pure_recovery_delay(G, s, h_dict, cand_table, node_traffic_pps, edge_traffic_pps, sigma)
+        pure_delay = get_pure_recovery_delay(G, s, h_dict, cand_table, node_traffic_pps, edge_traffic_pps, sigma, cs_zodiac)
         raw_results.append({'set': s, 'watts': watts, 'delay': pure_delay})
 
     es, ds = [r['watts'] for r in raw_results], [r['delay'] for r in raw_results]
@@ -299,9 +286,8 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
     return winner['set'], winner['watts'], winner['delay'], best_score, raw_results
 
 # ==============================================================================
-# 5. THE BRIDGE: RECOVERY PATH (Llamada por Ryu Controller)
+# 5. THE BRIDGE: RECOVERY PATH
 # ==============================================================================
-
 def get_path_score(G, u, v, c, affected):
     edge_data = G.get_edge_data(u, v)
     if edge_data is not None:
@@ -335,11 +321,6 @@ def get_path_score(G, u, v, c, affected):
             G.add_edge(u, v, **edge_data)
 
 def recovery_path(alpha=None, node_traffic_pps=None, dataset=None,sigma=None):
-    """
-    Función de API para Mininet/Ryu.
-    [NOTA DE INVESTIGACIÓN: Ryu generalmente no calcula el óptimo en tiempo real. 
-    Usa el mapa de failover precalculado. Esta función se mantiene por compatibilidad heredada.]
-    """
     loader = get_active_topology()
     G = loader.get_graph()
     
@@ -377,15 +358,13 @@ def recovery_path(alpha=None, node_traffic_pps=None, dataset=None,sigma=None):
 
     return list(winner_set), failover, G
 
-def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma):
-    import math
-    print("\n[ANALYSIS] Calculating analytical Pareto Knee-Point (Optimal Alpha)...")
+def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma, cs_zodiac=1.2):
     alphas_to_test = [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
     raw_results = []
     
     for a in alphas_to_test:
         _, w_watts, w_delay, _, _ = best_green_placement(
-            G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma
+            G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma, cs_zodiac
         )
         raw_results.append({'alpha': a, 'watts': w_watts, 'delay': w_delay})
         
@@ -414,7 +393,6 @@ def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h
     if best_alpha is None:
         raise ValueError("[CRITICAL] Pareto Optimization Failed.")
             
-    print(f"[WINNER] Optimal Knee-Point Alpha analytically locked at: {best_alpha}")
     return best_alpha
 
 def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict, cand_table, avg_packet=800):
@@ -428,17 +406,42 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
     
     all_data = []
     summary_data = []
-    pareto_distances_master = [] # Nueva lista para la tabla de distancias detallada
+    pareto_distances_master = [] 
+    cs_sensitivity_data = [] # NUEVA TABLA SENSITIVIDAD CS
     
-    print(f"\n[EXCEL ENGINE] Iniciando barrido masivo. Objetivo: {len(sigmas_to_test) * len(alphas_to_test)} simulaciones.")
+    print(f"\n[EXCEL ENGINE] Iniciando barrido masivo...")
     
+    # --- 1. SENSITIVITY ANALYSIS DE HARDWARE JITTER (ZODIAC) ---
+    print("[SENSITIVITY ANALYSIS] Ejecutando barrido de c_s para ZodiacFX...")
+    fixed_sigma_for_cs_test = 700 # Evaluamos el peor caso de ráfagas
+    cs_test_values = [0.8, 1.0, 1.2, 1.4, 1.6, 2.0, 2.2, 2.4, 2.6, 2,8 3,0]
+    
+    node_traffic_pps_sens, edge_traffic_pps_sens = get_traffic_profile(loader, G, dataset_folder, 1.0, avg_packet, fixed_sigma_for_cs_test)
+    
+    for test_cs in cs_test_values:
+        kp_alpha_cs = calculate_optimal_alpha(G, valid_sets, node_traffic_pps_sens, edge_traffic_pps_sens, h_dict, cand_table, fixed_sigma_for_cs_test, cs_zodiac=test_cs)
+        
+        w_set_cs, w_watts_cs, w_delay_cs, b_score_cs, _ = best_green_placement(
+            G, valid_sets, kp_alpha_cs, node_traffic_pps_sens, edge_traffic_pps_sens, h_dict, cand_table, fixed_sigma_for_cs_test, cs_zodiac=test_cs
+        )
+        
+        winner_names_cs = [G.nodes[node_id].get('name', str(node_id)) for node_id in w_set_cs]
+        
+        cs_sensitivity_data.append({
+            'Zodiac_CS_Value': test_cs,
+            'Sigma_Fixed': fixed_sigma_for_cs_test,
+            'Optimal_Alpha_Knee': round(kp_alpha_cs, 2),
+            'WinnerSet_Names': str(winner_names_cs),
+            'Delay_ms': round(w_delay_cs, 2),
+            'Hero_Watts': round(w_watts_cs, 2),
+            'Hybrid_Score': round(b_score_cs, 4)
+        })
+
+    # --- 2. BARRIDO NORMAL DE SIGMAS Y ALPHAS ---
     for sigma in sigmas_to_test:
         print(f" > Procesando Sigma: {sigma} ...")
-        
-        # Obtener tráfico para este Sigma
         node_traffic_pps, edge_traffic_pps = get_traffic_profile(loader, G, dataset_folder, 1.0, avg_packet, sigma)
         
-        # Pre-cálculo de límites para normalización de Distancia Pareto
         temp_results = []
         for a in alphas_to_test:
             _, w_watts, w_delay, _, _ = best_green_placement(G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma)
@@ -451,30 +454,26 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
         e_range = (e_max - e_min) or 1.0
         d_range = (d_max - d_min) or 1.0
 
-        # Cálculo del Alpha óptimo (Knee Point) para este Sigma
+        print("\n[ANALYSIS] Calculating analytical Pareto Knee-Point (Optimal Alpha)...")
         kp_alpha = calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma)
+        print(f"[WINNER] Optimal Knee-Point Alpha analytically locked at: {kp_alpha}")
         
         for alpha in alphas_to_test:
             w_set, w_watts, w_delay, b_score, _ = best_green_placement(
                 G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma
             )
             
-            # Cálculo de distancia al frente de Pareto (Métrica d del gráfico pareto_chord.png)
             norm_e = (w_watts - e_min) / e_range
             norm_d = (w_delay - d_min) / d_range
-            # Distancia perpendicular al acorde x + y - 1 = 0
             pareto_dist = abs(norm_e + norm_d - 1.0) / math.sqrt(2)
             
-            # Auditoría de Hardware (Capacidades según Table VII)
             Z_CAP = ZodiacFX.MU * 0.95
-            # Auditoría de Hardware (Delegada completamente al Manager)
             passive_p = 0.0
             h_nec, h_zod, p_nec, p_zod = 0, 0, 0, 0
 
             for n in G.nodes():
                     t = node_traffic_pps.get(n, 0.0)
                     if n in w_set:
-                        # Los Héroes se calculan contra su peor caso también para el reporte
                         possible_rescues = [edge_traffic_pps.get(tuple(sorted(fail)), 0.0) 
                                             for fail, heroes in cand_table.items() if n in heroes]
                         worst_rescue = max(possible_rescues) if possible_rescues else 0.0
@@ -483,7 +482,6 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
                     else:
                         hw = NEC_PF5240 if t > Z_CAP else ZodiacFX
                         passive_p += hw.P_BASE + (G.degree(n) * hw.P_PORT)
-                        # Sumar a los contadores pasivos
                         if t > Z_CAP: p_nec += 1
                         else: p_zod += 1
 
@@ -500,11 +498,10 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
                 'Zodiac_Heros_Count': h_zod,
                 'NEC_Passive_Count': p_nec,
                 'Zodiac_Passive_Count': p_zod,
-                'WinnerSet_Names': winner_names,
+                'WinnerSet_Names': str(winner_names),
                 'Is_Pareto_Knee': "YES" if np.isclose(alpha, kp_alpha, atol=0.02) else "no"
             }
             
-            # Datos específicos para la tabla de distancias geométrica
             dist_row = {
                 'Sigma': sigma,
                 'Alpha': round(alpha, 2),
@@ -519,31 +516,31 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
             if row['Is_Pareto_Knee'] == "YES":
                 summary_data.append(row)
 
-    # Crear DataFrames
     df_master = pd.DataFrame(all_data)
     df_summary = pd.DataFrame(summary_data)
     df_distances = pd.DataFrame(pareto_distances_master)
+    df_cs_sensitivity = pd.DataFrame(cs_sensitivity_data) # DataFrame de Sensibilidad
     
-    # Guardar en Excel
     with pd.ExcelWriter(filename, engine='openpyxl') as writer:
+        # PESTAÑA NUEVA: Análisis de Sensibilidad del Hardware
+        df_cs_sensitivity.to_excel(writer, sheet_name="CS_Sensitivity_Zodiac", index=False)
+        
         for sigma in sigmas_to_test:
             df_master[df_master['Sigma'] == sigma].to_excel(writer, sheet_name=f"Sigma_{sigma}", index=False)
         
         df_summary.to_excel(writer, sheet_name="Knee_Point_Evolution", index=False)
-        df_distances.to_excel(writer, sheet_name="Pareto_Distances_Geometry", index=False) # Nueva Tabla
+        df_distances.to_excel(writer, sheet_name="Pareto_Distances_Geometry", index=False)
         df_master.to_excel(writer, sheet_name="Master_Data", index=False)
 
-    print(f"\n[SUCCESS] Reporte generado con Tabla de Distancias: {filename}")
-    
+    print(f"\n[SUCCESS] Reporte generado con Tabla de Distancias y Sensibilidad: {filename}")
     return df_master
 
 # ==============================================================================
 # MAIN EXECUTION
 # ==============================================================================
-if __name__ == "__main__": # Fixed double underscores
+if __name__ == "__main__": 
     logging.basicConfig(level=logging.INFO, format='%(message)s')
     
-    # Initialize the loader which was missing
     loader = get_active_topology() 
     
     BURST_MULTIPLIER = 1   
@@ -566,7 +563,9 @@ if __name__ == "__main__": # Fixed double underscores
     cand_table = get_valid_candidates(G, G.nodes(), h_dict)
     valid_sets = find_minimum_set(cand_table, G.nodes())
 
+    print("\n[ANALYSIS] Calculating analytical Pareto Knee-Point (Optimal Alpha)...")
     optimal_alpha = calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, SIGMA_FACTOR)
+    print(f"[WINNER] Optimal Knee-Point Alpha analytically locked at: {optimal_alpha}")
 
     w_set, w_watts, w_delay, b_score, raw_results = best_green_placement(
         G, valid_sets, optimal_alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, SIGMA_FACTOR
