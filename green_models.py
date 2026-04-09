@@ -17,6 +17,15 @@ class ZodiacFX(SDNDevice):
     def get_capacity(self): return self.MU
     def get_control_energy(self): return (self.E_FLOW_MOD, self.E_PACKET_IN)
 
+class HP3800(SDNDevice):
+    P_BASE=0.5
+    P_PORT=0.334
+    MU= 65400000.0
+    #Valores de control estimados 
+    def __init__(self, node_id=None):self.node_id =node_id
+    def get_base_power(self):
+        return super().get_base_power()    
+
 class NEC_PF5240(SDNDevice):
     P_BASE = 118.33
     P_PORT = 0.5295
@@ -36,20 +45,18 @@ class NEC_PF5240(SDNDevice):
 class HardwareFactory:
     """
     Fábrica inteligente: Decide dinámicamente el perfil de hardware 
-    en función de la carga de tráfico ingresada.
+    en función de la carga de tráfico ingresada (Escalonado).
     """
     @classmethod
     def get_device(cls, traffic_load, node_id=None):
-        # 1. Forzamos el tipo a float para evitar bugs de NumPy 2.x
         load = float(traffic_load) 
-        threshold = (ZodiacFX.MU * 0.95) - 1e-7
+        threshold_zodiac = (ZodiacFX.MU * 0.95) - 1e-7
+        threshold_midrange = (HP3800.MU * 0.95) - 1e-7
         
-        # 2. Imprimimos para depurar
-        #print(f"Load: {load:.10f} | Umbral: {threshold:.10f}")
-        
-        # 3. Evaluamos con la variable correcta
-        if load < threshold:
+        if load < threshold_zodiac:
             return ZodiacFX(node_id)
+        elif load < threshold_midrange:
+            return HP3800(node_id)
         return NEC_PF5240(node_id)
 
 class GreenNormalizer:
