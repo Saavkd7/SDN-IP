@@ -1,4 +1,4 @@
 {
-    "dataset": "Germany50",
-    "topology": "germany50.xml"
+    "dataset": "Nobel-Germany",
+    "topology": "nobel-germany.xml"
 }
