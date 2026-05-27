@@ -3,7 +3,6 @@ import os, json, logging, itertools
 from green_models import NEC_PF5240, ZodiacFX, GreenNormalizer, HardwareFactory
 from sndlib_loader import SNDLibXMLParser
 from arrival_coefficient import compute_node_ca2_from_topology
-from service_coefficient import compute_w_target_local, compute_cs2_max
 import csv
 import pandas as pd
 import numpy as np
@@ -23,14 +22,10 @@ def get_config():
     Loads configuration from config.json. Supported keys:
       - topology         : path to the SNDLib XML topology
       - dataset          : path to the traffic-matrix folder
-      - sla_total_ms     : end-to-end URLLC SLA budget [ms] (default: 0.5)
-      - sla_percentile   : percentile p for W_q^(p) (default: 0.99)
     """
     defaults = {
         "topology": "Top/abilene.xml",
         "dataset": "Dataset/TestSet/Abilene",
-        "sla_total_ms": 0.5,
-        "sla_percentile": 0.99,
     }
     if not os.path.exists('config.json'):
         return defaults
@@ -154,26 +149,14 @@ def find_minimum_set(candidate_table, all_nodes):
 def get_pure_recovery_delay(G, placement_set, h_dict, cand_table,
                             node_traffic_pps, edge_traffic_pps, sigma,
                             hero_hw_map,
-                            sla_total_ms=0.5, sla_percentile=0.99,
-                            cs_zodiac=1.2,
                             per_flow_ca2_map=None):
     """
-    Compute the recovery delay per failure, using:
-    - QNA superposition (Whitt 1983) for the arrival coefficient C^2[T].
-    - Inverted Perez Eq. (7) to derive C^2[S]_max (max tolerable service
-      variability under URLLC SLA at percentile sla_percentile).
-    - The percentile delay W_q^(p) of Perez Eq. (7) as the queueing
-      contribution, rather than the mean (which is inadequate for URLLC).
-
-    `sigma` is retained as a function argument for backward compatibility
-    with the export pipeline but is NO LONGER used to compute C^2[T];
-    it remains the burst parameter that shapes the traffic matrix in
-    sndlib_loader.
-
-    `cs_zodiac` is retained for backward compatibility but is no longer
-    used as a free parameter: a hero's hardware is now evaluated against
-    C^2[S]_max (compute_cs2_max). When the latter is negative, the SLA
-    is unmet by construction and the node_delay is set to a large value.
+    Compute the recovery delay per failure using:
+    - QNA superposition (Whitt 1983, Eq. 33) for C^2[T] at each hero.
+    - Static C^2[S] per hardware class (cs_justification.py).
+    - Allen-Cunneen G/G/1 MEAN queueing delay:
+        E[W_q] = rho/(1-rho) * (C^2[T] + C^2[S])/2 * E[S]
+    Returns avg total delay, avg queueing delay, avg propagation delay [ms].
     """
     total_delay = 0.0
     evaluated_failures = 0
@@ -220,45 +203,17 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table,
             rho = lam_post_fail / mu if mu > 0 else 0
             
             if 0 < rho < 0.99:
-                # C^2[T]: QNA superposition (Whitt 1983, Eq. 33), with
-                # per-flow burstiness empirically estimated from the
-                # dataset when available (per_flow_ca2_map).
+                # C^2[T]: QNA superposition (Whitt 1983, Eq. 33).
                 ca2 = compute_node_ca2_from_topology(
                     h, cand_table, node_traffic_pps, edge_traffic_pps, rho,
                     per_flow_ca2_map=per_flow_ca2_map
                 )
 
-                # Local SLA budget for the queue at this hero, in ms.
-                w_target_ms = compute_w_target_local(sla_total_ms, prop_delay)
-
-                # C^2[S]_max: inversion of Perez Eq. (7).
-                cs2_max = compute_cs2_max(
-                    w_target_ms=w_target_ms, rho=rho, mu_pps=mu,
-                    ca2=ca2, percentile=sla_percentile
-                )
-
-                if cs2_max == float('-inf') or cs2_max < 0:
-                    # Hero infeasible at this load/SLA: no real hardware
-                    # can keep W_q^(p) under budget. Penalise heavily.
-                    node_delay = 1000.0
-                else:
-                    # Effective C^2[S] used in W_q^(p) is capped at the
-                    # derived tolerance: the switch *can*, in principle,
-                    # be as variable as cs2_max and still meet the SLA.
-                    cs2_eff = cs2_max if math.isfinite(cs2_max) else 0.0
-
-                    # W_q^(p) — Perez Eq. (7), in seconds; convert to ms.
-                    es_seconds = 1.0 / mu
-                    log_factor = math.log(rho / (1.0 - sla_percentile))
-                    if log_factor <= 0:
-                        # Very-light-load regime: SLA met trivially.
-                        wq_seconds = 0.0
-                    else:
-                        wq_seconds = (es_seconds
-                                      * (1.0 / (1.0 - rho))
-                                      * ((ca2 + cs2_eff) / 2.0)
-                                      * log_factor)
-                    node_delay = (wq_seconds + es_seconds) * 1000.0
+                # Allen-Cunneen G/G/1 mean queueing delay.
+                cs2_device = hw_instance.CS2
+                es_seconds = 1.0 / mu
+                wq_seconds = (rho / (1.0 - rho)) * ((ca2 + cs2_device) / 2.0) * es_seconds
+                node_delay = (wq_seconds + es_seconds) * 1000.0
             else:
                 node_delay = 1000.0 # SLA Explotó
             
@@ -279,7 +234,6 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table,
     return total_delay / evaluated_failures, total_q_delay/evaluated_failures, total_p_delay/evaluated_failures 
 
 def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                         sla_total_ms=0.5, sla_percentile=0.99, cs_zodiac=1.2,
                          per_flow_ca2_map=None):
     raw_results = []
     
@@ -316,34 +270,17 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
                     
                     if rho >= 0.99: continue 
                     
-                    # C^2[T]: QNA superposition (Whitt 1983, Eq. 33), with
-                    # per-flow burstiness from the empirical dataset map.
+                    # C^2[T]: QNA superposition (Whitt 1983, Eq. 33).
                     ca2 = compute_node_ca2_from_topology(
                         node, cand_table, node_traffic_pps, edge_traffic_pps, rho,
                         per_flow_ca2_map=per_flow_ca2_map
                     )
 
-                    # Worst-case (speculative) propagation budget is unknown at
-                    # this stage; we use the full SLA as W_target, which is the
-                    # most permissive assumption. The Tribunal stage refines
-                    # this per-failure using the actual prop_delay.
-                    cs2_max = compute_cs2_max(
-                        w_target_ms=sla_total_ms, rho=rho, mu_pps=mu,
-                        ca2=ca2, percentile=sla_percentile
-                    )
-                    cs2_eff = (cs2_max
-                               if math.isfinite(cs2_max) and cs2_max >= 0
-                               else 0.0)
-
-                    # W_q^(p) — Perez Eq. (7).
-                    log_factor = math.log(rho / (1.0 - sla_percentile)) if rho > 0 else 0.0
-                    if log_factor <= 0:
-                        q_delay = 0.0
-                    else:
-                        q_delay = (((rho / (1.0 - rho))
-                                    * ((ca2 + cs2_eff) / 2.0)
-                                    * (1.0 / mu)
-                                    * log_factor) * 1000.0)
+                    # Allen-Cunneen G/G/1 mean queueing delay.
+                    cs2_device = hw.CS2
+                    q_delay = ((rho / (1.0 - rho))
+                               * ((ca2 + cs2_device) / 2.0)
+                               * (1.0 / mu) * 1000.0)
                     
                     norm_e = hw_watts / MAX_POWER
                     norm_d = min(q_delay / MAX_DELAY_MS, 1.0)
@@ -374,8 +311,6 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
         pure_delay, q_delay, p_delay = get_pure_recovery_delay(
             G, s, h_dict, cand_table, node_traffic_pps, edge_traffic_pps, sigma,
             current_hero_hw_map,
-            sla_total_ms=sla_total_ms, sla_percentile=sla_percentile,
-            cs_zodiac=cs_zodiac,
             per_flow_ca2_map=per_flow_ca2_map
         )        
         
@@ -407,7 +342,6 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
 # Optimal Alpha Computation
 #======================================================================================================================================================================================================
 def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                            sla_total_ms=0.5, sla_percentile=0.99, cs_zodiac=1.2,
                             per_flow_ca2_map=None):
     print("\n[ANALYSIS] Calculating analytical Pareto Knee-Point (Optimal Alpha)...")
     alphas_to_test = np.linspace(0, 1, 31)
@@ -416,7 +350,6 @@ def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h
     for a in alphas_to_test:
         _, w_watts, w_delay, _, _, _, _, _ = best_green_placement(
             G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-            sla_total_ms=sla_total_ms, sla_percentile=sla_percentile, cs_zodiac=cs_zodiac,
             per_flow_ca2_map=per_flow_ca2_map
         )
         raw_results.append({'alpha': a, 'watts': w_watts, 'delay': w_delay})
@@ -453,143 +386,175 @@ def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h
 # Exporting Data
 #=======================================================================================================================================================================================================
 def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict, cand_table, avg_packet=800,
-                                  sla_total_ms=0.5, sla_percentile=0.99,
                                   per_flow_ca2_map=None):
+    """
+    Multi-seed Pareto sweep for the green hardware-aware SDN placement optimizer.
+
+    Sigma varies the packet-size distribution std dev [bytes] — this is a sensitivity
+    analysis on the ENERGY model (pps throughput), NOT on traffic burstiness.
+    C²[T] is estimated empirically from the dataset and is seed/sigma-independent.
+
+    30 seeds × 5 sigmas × 31 alphas = 4650 optimization runs.
+    Results include mean ± std across seeds for Pareto CI bands.
+    Q_Delay vs P_Delay breakdown shows the queueing/propagation split.
+    """
     filename = "Network_Optimization_Results.xlsx"
-    sigmas_to_test = [0, 100, 250, 500, 700]
+    # Packet-size sigma sweep: tests energy model sensitivity, not traffic burstiness.
+    pkt_sigmas = [0, 100, 250, 500, 700]
     alphas_to_test = np.linspace(0, 1, 31)
-    
-    all_data = []
-    summary_data = []
-    pareto_distances_master = [] 
-    cs_sensitivity_data=[]
-    SENSITIVITY_MULTIPLIER = 0.08 
-    
-    print(f"\n[EXCEL ENGINE] Iniciando barrido masivo. Objetivo: {len(sigmas_to_test) * len(alphas_to_test)} simulaciones.")
-    print(f"[SLA CONFIG] Target = {sla_total_ms} ms at p = {sla_percentile} (Perez et al. 2018)")
+    SEEDS = [42, 7, 13, 99, 123, 17, 31, 55, 88, 200,
+             301, 404, 512, 618, 711, 800, 900, 1001, 1111, 1234,
+             2000, 2718, 3141, 4096, 5000, 6006, 7007, 8008, 9009, 9999]
 
-    print("[SENSITIVITY ANALYSIS] Ejecutando barrido de c_s para ZODIACFX...")
-    fixed_sigma_for_cs_test=700
-    cs_test_values=[0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0, 2.2, 2.4, 2.6, 2.8, 3.0]
-    node_traffic_pps_sens, edge_traffic_pps_sens=get_traffic_profile(loader, G, dataset_folder, SENSITIVITY_MULTIPLIER, avg_packet, fixed_sigma_for_cs_test)
-    
-    for test_cs in cs_test_values:
-        kp_alpha_cs = calculate_optimal_alpha(G,valid_sets, node_traffic_pps_sens,edge_traffic_pps_sens,h_dict,cand_table, fixed_sigma_for_cs_test,
-                                              sla_total_ms=sla_total_ms, sla_percentile=sla_percentile, cs_zodiac=test_cs,
-                                              per_flow_ca2_map=per_flow_ca2_map)
-        
-        w_set_cs, w_watts_cs, w_delay_cs, w_q_delay_cs, w_p_delay_cs, b_score_cs, w_hw_map_cs, _ = best_green_placement(
-            G, valid_sets, kp_alpha_cs, node_traffic_pps_sens, edge_traffic_pps_sens, h_dict, cand_table, fixed_sigma_for_cs_test,
-            sla_total_ms=sla_total_ms, sla_percentile=sla_percentile, cs_zodiac=test_cs,
-            per_flow_ca2_map=per_flow_ca2_map)
-            
-        cs_sensitivity_data.append({
-            'Zodiac_CS_Value': test_cs, 'Sigma_Fixed': fixed_sigma_for_cs_test,
-            'Optimal_Alpha_Knee': round(kp_alpha_cs, 2),
-            'WinnerSet_Names': str([G.nodes[n].get('name', str(n)) for n in w_set_cs]),
-            'Total_Delay_ms': round(w_delay_cs, 2), 'Queue_Delay_ms': round(w_q_delay_cs, 2),
-            'Prop_Delay_ms': round(w_p_delay_cs, 2), 'Hero_Watts': round(w_watts_cs, 2),
-            'Hybrid_Score': round(b_score_cs, 4)
-        })
+    total_runs = len(SEEDS) * len(pkt_sigmas) * len(alphas_to_test)
+    print(f"\n[EXCEL ENGINE] Multi-seed green Pareto sweep: {total_runs} runs "
+          f"({len(SEEDS)} seeds × {len(pkt_sigmas)} sigmas × {len(alphas_to_test)} alphas)")
+    print(f"[DELAY MODEL] Allen-Cunneen G/G/1 mean delay: E[W_q] = rho/(1-rho) * (C²[T]+C²[S])/2 * E[S]")
+    print(f"[C²[S]] Static: ZodiacFX=1.2, HP3800=0.05, NEC_PF5240=0.002 (cs_justification.py)")
+    print(f"[NOTE] C²[T] computed empirically from dataset — sigma only shifts pps baseline (energy sensitivity)")
 
-    for sigma in sigmas_to_test:
-        print(f" > Procesando Sigma: {sigma} ...")
-        node_traffic_pps, edge_traffic_pps = get_traffic_profile(loader, G, dataset_folder, 1.0, avg_packet, sigma)
-        
-        temp_results = []
-        for a in alphas_to_test:
-            _, w_watts, w_delay, _, _, _, _, _ = best_green_placement(
-                G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                sla_total_ms=sla_total_ms, sla_percentile=sla_percentile,
-                per_flow_ca2_map=per_flow_ca2_map)
-            temp_results.append({'watts': w_watts, 'delay': w_delay})
-        
-        e_vals = [r['watts'] for r in temp_results]
-        d_vals = [r['delay'] for r in temp_results]
-        e_min, e_max = min(e_vals), max(e_vals)
-        d_min, d_max = min(d_vals), max(d_vals)
-        e_range = (e_max - e_min) or 1.0
-        d_range = (d_max - d_min) or 1.0
+    all_data = []          # one row per (seed, sigma, alpha)
+    summary_data = []      # knee-point rows only
 
-        kp_alpha = calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                                           sla_total_ms=sla_total_ms, sla_percentile=sla_percentile,
-                                           per_flow_ca2_map=per_flow_ca2_map)
-        
-        for alpha in alphas_to_test:
-            w_set, w_watts, w_delay, w_q_delay, w_p_delay, b_score, w_hw_map, _ = best_green_placement(
-                G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                sla_total_ms=sla_total_ms, sla_percentile=sla_percentile,
+    for seed in SEEDS:
+        random.seed(seed)
+        np.random.seed(seed)
+        print(f" > Seed {seed} ...")
+
+        for sigma in pkt_sigmas:
+            node_traffic_pps, edge_traffic_pps = get_traffic_profile(
+                loader, G, dataset_folder, 1.0, avg_packet, sigma
+            )
+
+            # Compute Pareto range for this (seed, sigma) — needed for norm_e/norm_d.
+            temp_results = []
+            for a in alphas_to_test:
+                _, w_watts, w_delay, _, _, _, _, _ = best_green_placement(
+                    G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
+                    per_flow_ca2_map=per_flow_ca2_map
+                )
+                temp_results.append({'watts': w_watts, 'delay': w_delay})
+
+            e_vals = [r['watts'] for r in temp_results]
+            d_vals = [r['delay'] for r in temp_results]
+            e_min, e_max = min(e_vals), max(e_vals)
+            d_min, d_max = min(d_vals), max(d_vals)
+            e_range = (e_max - e_min) or 1.0
+            d_range = (d_max - d_min) or 1.0
+
+            kp_alpha = calculate_optimal_alpha(
+                G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
                 per_flow_ca2_map=per_flow_ca2_map
             )
-            
-            norm_e = (w_watts - e_min) / e_range
-            norm_d = (w_delay - d_min) / d_range
-            pareto_dist = abs(norm_e + norm_d - 1.0) / math.sqrt(2)
-            
-            passive_p = 0.0
-            h_nec, h_zod, p_nec, p_zod, h_hp, p_hp = 0, 0, 0, 0, 0, 0
 
-           # [!] AUDITORÍA CORREGIDA PARA NUEVOS MÉTODOS
-            for n in G.nodes():
-                t = node_traffic_pps.get(n, 0.0)
-                if n in w_set:
-                    hw_t = w_hw_map[n].__class__.__name__
-                    if hw_t == "NEC_PF5240": h_nec += 1
-                    elif hw_t == "HP3800": h_hp += 1
-                    else: h_zod += 1
-                else:
-                    hw_inst = HardwareFactory.get_device(t)
-                    hw_t = hw_inst.__class__.__name__
-                    if hw_t == "NEC_PF5240": p_nec += 1
-                    elif hw_t == "HP3800": p_hp += 1
-                    else: p_zod += 1
+            for alpha in alphas_to_test:
+                w_set, w_watts, w_delay, w_q_delay, w_p_delay, b_score, w_hw_map, _ = best_green_placement(
+                    G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
+                    per_flow_ca2_map=per_flow_ca2_map
+                )
 
-            winner_names = [G.nodes[node_id].get('name', str(node_id)) for node_id in w_set]
-            
-            row = {
-                'Sigma': sigma,
-                'Alpha': round(alpha, 2),
-                'Watts_Total': round(w_watts, 2), # <-- w_watts YA CONTIENE TODA LA RED
-                'Delay_ms': round(w_delay, 2),
-                'Pareto_Distance': round(pareto_dist, 4),
-                'Hybrid_Score': round(b_score, 4),
-                'NEC_Heros_Count': h_nec,
-                'HP_Heroes_Count': h_hp,
-                'Zodiac_Heros_Count': h_zod,
-                'NEC_Passive_Count': p_nec,
-                'HP_Passive_Count':p_hp,
-                'Zodiac_Passive_Count': p_zod,
-                'WinnerSet_Names': winner_names,
-                'Is_Pareto_Knee': "YES" if np.isclose(alpha, kp_alpha, atol=0.02) else "no"
-            }
-            
-            dist_row = {
-                'Sigma': sigma,
-                'Alpha': round(alpha, 2),
-                'Norm_Energy': round(norm_e, 4),
-                'Norm_Delay': round(norm_d, 4),
-                'Distance_d': round(pareto_dist, 4),
-                'Is_Optimal': row['Is_Pareto_Knee']
-            }
-            
-            all_data.append(row)
-            pareto_distances_master.append(dist_row)
-            if row['Is_Pareto_Knee'] == "YES":
-                summary_data.append(row)
+                norm_e = (w_watts - e_min) / e_range
+                norm_d = (w_delay - d_min) / d_range
+                pareto_dist = abs(norm_e + norm_d - 1.0) / math.sqrt(2)
+
+                h_nec, h_zod, p_nec, p_zod, h_hp, p_hp = 0, 0, 0, 0, 0, 0
+                for n in G.nodes():
+                    t = node_traffic_pps.get(n, 0.0)
+                    if n in w_set:
+                        hw_t = w_hw_map[n].__class__.__name__
+                        if hw_t == "NEC_PF5240": h_nec += 1
+                        elif hw_t == "HP3800": h_hp += 1
+                        else: h_zod += 1
+                    else:
+                        hw_inst = HardwareFactory.get_device(t)
+                        hw_t = hw_inst.__class__.__name__
+                        if hw_t == "NEC_PF5240": p_nec += 1
+                        elif hw_t == "HP3800": p_hp += 1
+                        else: p_zod += 1
+
+                winner_names = [G.nodes[nid].get('name', str(nid)) for nid in w_set]
+                is_knee = "YES" if np.isclose(alpha, kp_alpha, atol=0.02) else "no"
+
+                row = {
+                    'Seed': seed,
+                    'Packet_Size_Sigma': sigma,
+                    'Alpha': round(alpha, 2),
+                    'Watts_Total': round(w_watts, 2),
+                    'Delay_ms': round(w_delay, 4),
+                    'Q_Delay_ms': round(w_q_delay, 4),
+                    'P_Delay_ms': round(w_p_delay, 4),
+                    'Pareto_Distance': round(pareto_dist, 4),
+                    'Norm_Energy': round(norm_e, 4),
+                    'Norm_Delay': round(norm_d, 4),
+                    'Hybrid_Score': round(b_score, 4),
+                    'NEC_Heros_Count': h_nec,
+                    'HP_Heroes_Count': h_hp,
+                    'Zodiac_Heros_Count': h_zod,
+                    'NEC_Passive_Count': p_nec,
+                    'HP_Passive_Count': p_hp,
+                    'Zodiac_Passive_Count': p_zod,
+                    'WinnerSet_Names': str(winner_names),
+                    'Optimal_Alpha': round(kp_alpha, 2),
+                    'Is_Pareto_Knee': is_knee,
+                }
+                all_data.append(row)
+                if is_knee == "YES":
+                    summary_data.append(row)
 
     df_master = pd.DataFrame(all_data)
     df_summary = pd.DataFrame(summary_data)
-    df_distances = pd.DataFrame(pareto_distances_master)
-    
+
+    # --- Aggregation across seeds: mean ± std for Pareto CI bands ---
+    df_agg = (
+        df_master
+        .groupby(['Packet_Size_Sigma', 'Alpha'], as_index=False)
+        .agg(
+            Watts_Mean=('Watts_Total', 'mean'),
+            Watts_Std=('Watts_Total', 'std'),
+            Delay_Mean=('Delay_ms', 'mean'),
+            Delay_Std=('Delay_ms', 'std'),
+            Q_Delay_Mean=('Q_Delay_ms', 'mean'),
+            Q_Delay_Std=('Q_Delay_ms', 'std'),
+            P_Delay_Mean=('P_Delay_ms', 'mean'),
+            P_Delay_Std=('P_Delay_ms', 'std'),
+            NormE_Mean=('Norm_Energy', 'mean'),
+            NormD_Mean=('Norm_Delay', 'mean'),
+            Optimal_Alpha_Mean=('Optimal_Alpha', 'mean'),
+            Optimal_Alpha_Std=('Optimal_Alpha', 'std'),
+        )
+    )
+    # Q/P delay breakdown per sigma (averaged across seeds and alphas at knee only)
+    df_breakdown = (
+        df_master[df_master['Is_Pareto_Knee'] == 'YES']
+        .groupby('Packet_Size_Sigma', as_index=False)
+        .agg(
+            Q_Delay_Mean=('Q_Delay_ms', 'mean'),
+            Q_Delay_Std=('Q_Delay_ms', 'std'),
+            P_Delay_Mean=('P_Delay_ms', 'mean'),
+            P_Delay_Std=('P_Delay_ms', 'std'),
+            Total_Delay_Mean=('Delay_ms', 'mean'),
+        )
+    )
+    df_breakdown['Q_Fraction_pct'] = (
+        df_breakdown['Q_Delay_Mean'] / df_breakdown['Total_Delay_Mean'] * 100
+    ).round(2)
+    df_breakdown['P_Fraction_pct'] = (
+        df_breakdown['P_Delay_Mean'] / df_breakdown['Total_Delay_Mean'] * 100
+    ).round(2)
+
     with pd.ExcelWriter(filename, engine='openpyxl') as writer:
-        pd.DataFrame(cs_sensitivity_data).to_excel(writer, sheet_name="CS_Sensitivity_Zodiac",index=False)
-        for sigma in sigmas_to_test:
-            df_master[df_master['Sigma'] == sigma].to_excel(writer, sheet_name=f"Sigma_{sigma}", index=False)     
+        # Per-sigma sheets (all seeds merged)
+        for sigma in pkt_sigmas:
+            sheet = df_master[df_master['Packet_Size_Sigma'] == sigma]
+            sheet.to_excel(writer, sheet_name=f"Sigma_{sigma}", index=False)
+        df_agg.to_excel(writer, sheet_name="Pareto_CI_Bands", index=False)
+        df_breakdown.to_excel(writer, sheet_name="Delay_Breakdown_QvP", index=False)
         df_summary.to_excel(writer, sheet_name="Knee_Point_Evolution", index=False)
-        df_distances.to_excel(writer, sheet_name="Pareto_Distances_Geometry", index=False) 
         df_master.to_excel(writer, sheet_name="Master_Data", index=False)
 
-    print(f"\n[SUCCESS] Reporte generado con Tabla de Distancias: {filename}")
+    print(f"\n[SUCCESS] {filename}")
+    print(f"  Sheets: Sigma_X (×{len(pkt_sigmas)}), Pareto_CI_Bands, Delay_Breakdown_QvP, "
+          f"Knee_Point_Evolution, Master_Data")
     return df_master
 
 # ==============================================================================
@@ -598,12 +563,6 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
 if __name__ == "__main__": 
     logging.basicConfig(level=logging.INFO, format='%(message)s')
     
-    # Load SLA parameters from config.json (with safe defaults).
-    _cfg = get_config()
-    SLA_TOTAL_MS   = float(_cfg.get('sla_total_ms', 0.5))
-    SLA_PERCENTILE = float(_cfg.get('sla_percentile', 0.99))
-    print(f"[CONFIG] URLLC SLA target = {SLA_TOTAL_MS} ms @ p = {SLA_PERCENTILE}")
-
     loader = get_active_topology() 
     
     BURST_MULTIPLIER = 1   
@@ -636,13 +595,11 @@ if __name__ == "__main__":
 
     optimal_alpha = calculate_optimal_alpha(
         G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, SIGMA_FACTOR,
-        sla_total_ms=SLA_TOTAL_MS, sla_percentile=SLA_PERCENTILE,
         per_flow_ca2_map=per_flow_ca2_map
     )
 
     w_set, w_watts, w_delay, w_q_delay, w_p_delay, b_score, w_hw_map, raw_results = best_green_placement(
         G, valid_sets, optimal_alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, SIGMA_FACTOR,
-        sla_total_ms=SLA_TOTAL_MS, sla_percentile=SLA_PERCENTILE,
         per_flow_ca2_map=per_flow_ca2_map
     )    
     
@@ -681,5 +638,4 @@ if __name__ == "__main__":
     print("="*60 + "\n")
 
     export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict, cand_table, AVG_PACKET_SIZE,
-                                  sla_total_ms=SLA_TOTAL_MS, sla_percentile=SLA_PERCENTILE,
                                   per_flow_ca2_map=per_flow_ca2_map)

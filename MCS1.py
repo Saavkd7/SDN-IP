@@ -2,8 +2,6 @@ import networkx as nx
 import os, json, logging, itertools
 from green_models import NEC_PF5240, ZodiacFX, GreenNormalizer, HardwareFactory
 from sndlib_loader import SNDLibXMLParser
-from arrival_coefficient import compute_node_ca2_from_topology
-from service_coefficient import compute_w_target_local, compute_cs2_max
 import csv
 import pandas as pd
 import numpy as np
@@ -19,30 +17,11 @@ os.environ['PYTHONHASHSEED'] = '42'
 # 1. UTILS & LOADING
 # ==============================================================================
 def get_config():
-    """
-    Loads configuration from config.json. Supported keys:
-      - topology         : path to the SNDLib XML topology
-      - dataset          : path to the traffic-matrix folder
-      - sla_total_ms     : end-to-end URLLC SLA budget [ms] (default: 0.5)
-      - sla_percentile   : percentile p for W_q^(p) (default: 0.99)
-    """
-    defaults = {
-        "topology": "Top/abilene.xml",
-        "dataset": "Dataset/TestSet/Abilene",
-        "sla_total_ms": 0.5,
-        "sla_percentile": 0.99,
-    }
-    if not os.path.exists('config.json'):
-        return defaults
-    try:
-        with open('config.json', 'r') as f:
-            cfg = json.load(f)
-        # Merge with defaults so missing keys get safe values.
-        for k, v in defaults.items():
-            cfg.setdefault(k, v)
-        return cfg
-    except Exception:
-        return defaults
+    if not os.path.exists('config.json'): 
+        return {"topology": "Top/abilene.xml", "dataset": "Dataset/TestSet/Abilene"}
+    try: 
+        with open('config.json', 'r') as f: return json.load(f)
+    except: return {"topology": "Top/abilene.xml","dataset": "Dataset/TestSet/Abilene"}
 
 def get_active_topology():
     config = get_config()
@@ -151,29 +130,7 @@ def find_minimum_set(candidate_table, all_nodes):
 # ==============================================================================
 # 4. THE TRIBUNAL (MULTI-OBJECTIVE OPTIMIZATION)
 # ==============================================================================
-def get_pure_recovery_delay(G, placement_set, h_dict, cand_table,
-                            node_traffic_pps, edge_traffic_pps, sigma,
-                            hero_hw_map,
-                            sla_total_ms=0.5, sla_percentile=0.99,
-                            cs_zodiac=1.2):
-    """
-    Compute the recovery delay per failure, using:
-    - QNA superposition (Whitt 1983) for the arrival coefficient C^2[T].
-    - Inverted Perez Eq. (7) to derive C^2[S]_max (max tolerable service
-      variability under URLLC SLA at percentile sla_percentile).
-    - The percentile delay W_q^(p) of Perez Eq. (7) as the queueing
-      contribution, rather than the mean (which is inadequate for URLLC).
-
-    `sigma` is retained as a function argument for backward compatibility
-    with the export pipeline but is NO LONGER used to compute C^2[T];
-    it remains the burst parameter that shapes the traffic matrix in
-    sndlib_loader.
-
-    `cs_zodiac` is retained for backward compatibility but is no longer
-    used as a free parameter: a hero's hardware is now evaluated against
-    C^2[S]_max (compute_cs2_max). When the latter is negative, the SLA
-    is unmet by construction and the node_delay is set to a large value.
-    """
+def get_pure_recovery_delay(G, placement_set, h_dict, cand_table, node_traffic_pps, edge_traffic_pps, sigma, hero_hw_map, cs_zodiac=1.2):
     total_delay = 0.0
     evaluated_failures = 0
     total_q_delay=0
@@ -219,42 +176,11 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table,
             rho = lam_post_fail / mu if mu > 0 else 0
             
             if 0 < rho < 0.99:
-                # C^2[T]: QNA superposition (Whitt 1983, Eq. 33).
-                ca2 = compute_node_ca2_from_topology(
-                    h, cand_table, node_traffic_pps, edge_traffic_pps, rho
-                )
-
-                # Local SLA budget for the queue at this hero, in ms.
-                w_target_ms = compute_w_target_local(sla_total_ms, prop_delay)
-
-                # C^2[S]_max: inversion of Perez Eq. (7).
-                cs2_max = compute_cs2_max(
-                    w_target_ms=w_target_ms, rho=rho, mu_pps=mu,
-                    ca2=ca2, percentile=sla_percentile
-                )
-
-                if cs2_max == float('-inf') or cs2_max < 0:
-                    # Hero infeasible at this load/SLA: no real hardware
-                    # can keep W_q^(p) under budget. Penalise heavily.
-                    node_delay = 1000.0
-                else:
-                    # Effective C^2[S] used in W_q^(p) is capped at the
-                    # derived tolerance: the switch *can*, in principle,
-                    # be as variable as cs2_max and still meet the SLA.
-                    cs2_eff = cs2_max if math.isfinite(cs2_max) else 0.0
-
-                    # W_q^(p) — Perez Eq. (7), in seconds; convert to ms.
-                    es_seconds = 1.0 / mu
-                    log_factor = math.log(rho / (1.0 - sla_percentile))
-                    if log_factor <= 0:
-                        # Very-light-load regime: SLA met trivially.
-                        wq_seconds = 0.0
-                    else:
-                        wq_seconds = (es_seconds
-                                      * (1.0 / (1.0 - rho))
-                                      * ((ca2 + cs2_eff) / 2.0)
-                                      * log_factor)
-                    node_delay = (wq_seconds + es_seconds) * 1000.0
+                ca = (sigma / lam_post_fail) if (lam_post_fail > 0 and sigma > 0) else 1.0
+                cs = cs_zodiac if hw_type == "ZodiacFX" else 0.2
+                v_factor = (ca**2 + cs**2) / 2.0
+                q_delay = (rho / (1.0 - rho)) * v_factor * (1.0 / mu)
+                node_delay = (q_delay + (1.0 / mu)) * 1000.0 # ms
             else:
                 node_delay = 1000.0 # SLA Explotó
             
@@ -274,8 +200,7 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table,
         
     return total_delay / evaluated_failures, total_q_delay/evaluated_failures, total_p_delay/evaluated_failures 
 
-def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                         sla_total_ms=0.5, sla_percentile=0.99, cs_zodiac=1.2):
+def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma, cs_zodiac=1.2):
     raw_results = []
     
     degrees = dict(G.degree()).values()
@@ -311,32 +236,10 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
                     
                     if rho >= 0.99: continue 
                     
-                    # C^2[T]: QNA superposition (Whitt 1983, Eq. 33).
-                    ca2 = compute_node_ca2_from_topology(
-                        node, cand_table, node_traffic_pps, edge_traffic_pps, rho
-                    )
-
-                    # Worst-case (speculative) propagation budget is unknown at
-                    # this stage; we use the full SLA as W_target, which is the
-                    # most permissive assumption. The Tribunal stage refines
-                    # this per-failure using the actual prop_delay.
-                    cs2_max = compute_cs2_max(
-                        w_target_ms=sla_total_ms, rho=rho, mu_pps=mu,
-                        ca2=ca2, percentile=sla_percentile
-                    )
-                    cs2_eff = (cs2_max
-                               if math.isfinite(cs2_max) and cs2_max >= 0
-                               else 0.0)
-
-                    # W_q^(p) — Perez Eq. (7).
-                    log_factor = math.log(rho / (1.0 - sla_percentile)) if rho > 0 else 0.0
-                    if log_factor <= 0:
-                        q_delay = 0.0
-                    else:
-                        q_delay = (((rho / (1.0 - rho))
-                                    * ((ca2 + cs2_eff) / 2.0)
-                                    * (1.0 / mu)
-                                    * log_factor) * 1000.0)
+                    ca = (sigma / lam_max_theoretical) if (lam_max_theoretical > 0 and sigma > 0) else 1.0
+                    cs = cs_zodiac if hw.__class__.__name__ == "ZodiacFX" else 0.2
+                    v_factor = (ca**2 + cs**2) / 2.0
+                    q_delay = ((rho / (1.0 - rho)) * v_factor * (1.0 / mu)) * 1000.0
                     
                     norm_e = hw_watts / MAX_POWER
                     norm_d = min(q_delay / MAX_DELAY_MS, 1.0)
@@ -365,10 +268,7 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
                                                      
         # --- ETAPA 2: EL TRIBUNAL (Inyectando la decisión temporal) ---
         pure_delay, q_delay, p_delay = get_pure_recovery_delay(
-            G, s, h_dict, cand_table, node_traffic_pps, edge_traffic_pps, sigma,
-            current_hero_hw_map,
-            sla_total_ms=sla_total_ms, sla_percentile=sla_percentile,
-            cs_zodiac=cs_zodiac
+            G, s, h_dict, cand_table, node_traffic_pps, edge_traffic_pps, sigma, current_hero_hw_map, cs_zodiac
         )        
         
         raw_results.append({
@@ -398,16 +298,14 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
 #======================================================================================================================================================================================================
 # Optimal Alpha Computation
 #======================================================================================================================================================================================================
-def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                            sla_total_ms=0.5, sla_percentile=0.99, cs_zodiac=1.2):
+def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma, cs_zodiac=1.2):
     print("\n[ANALYSIS] Calculating analytical Pareto Knee-Point (Optimal Alpha)...")
     alphas_to_test = np.linspace(0, 1, 31)
     raw_results = []
     
     for a in alphas_to_test:
         _, w_watts, w_delay, _, _, _, _, _ = best_green_placement(
-            G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-            sla_total_ms=sla_total_ms, sla_percentile=sla_percentile, cs_zodiac=cs_zodiac
+            G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma, cs_zodiac
         )
         raw_results.append({'alpha': a, 'watts': w_watts, 'delay': w_delay})
         
@@ -442,8 +340,7 @@ def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h
 #=======================================================================================================================================================================================================
 # Exporting Data
 #=======================================================================================================================================================================================================
-def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict, cand_table, avg_packet=800,
-                                  sla_total_ms=0.5, sla_percentile=0.99):
+def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict, cand_table, avg_packet=800):
     filename = "Network_Optimization_Results.xlsx"
     sigmas_to_test = [0, 100, 250, 500, 700]
     alphas_to_test = np.linspace(0, 1, 31)
@@ -455,20 +352,17 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
     SENSITIVITY_MULTIPLIER = 0.08 
     
     print(f"\n[EXCEL ENGINE] Iniciando barrido masivo. Objetivo: {len(sigmas_to_test) * len(alphas_to_test)} simulaciones.")
-    print(f"[SLA CONFIG] Target = {sla_total_ms} ms at p = {sla_percentile} (Perez et al. 2018)")
-
+    
     print("[SENSITIVITY ANALYSIS] Ejecutando barrido de c_s para ZODIACFX...")
     fixed_sigma_for_cs_test=700
     cs_test_values=[0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0, 2.2, 2.4, 2.6, 2.8, 3.0]
     node_traffic_pps_sens, edge_traffic_pps_sens=get_traffic_profile(loader, G, dataset_folder, SENSITIVITY_MULTIPLIER, avg_packet, fixed_sigma_for_cs_test)
     
     for test_cs in cs_test_values:
-        kp_alpha_cs = calculate_optimal_alpha(G,valid_sets, node_traffic_pps_sens,edge_traffic_pps_sens,h_dict,cand_table, fixed_sigma_for_cs_test,
-                                              sla_total_ms=sla_total_ms, sla_percentile=sla_percentile, cs_zodiac=test_cs)
+        kp_alpha_cs = calculate_optimal_alpha(G,valid_sets, node_traffic_pps_sens,edge_traffic_pps_sens,h_dict,cand_table, fixed_sigma_for_cs_test, cs_zodiac=test_cs)
         
         w_set_cs, w_watts_cs, w_delay_cs, w_q_delay_cs, w_p_delay_cs, b_score_cs, w_hw_map_cs, _ = best_green_placement(
-            G, valid_sets, kp_alpha_cs, node_traffic_pps_sens, edge_traffic_pps_sens, h_dict, cand_table, fixed_sigma_for_cs_test,
-            sla_total_ms=sla_total_ms, sla_percentile=sla_percentile, cs_zodiac=test_cs)
+            G, valid_sets, kp_alpha_cs, node_traffic_pps_sens, edge_traffic_pps_sens, h_dict, cand_table, fixed_sigma_for_cs_test, cs_zodiac=test_cs)
             
         cs_sensitivity_data.append({
             'Zodiac_CS_Value': test_cs, 'Sigma_Fixed': fixed_sigma_for_cs_test,
@@ -485,9 +379,7 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
         
         temp_results = []
         for a in alphas_to_test:
-            _, w_watts, w_delay, _, _, _, _, _ = best_green_placement(
-                G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                sla_total_ms=sla_total_ms, sla_percentile=sla_percentile)
+            _, w_watts, w_delay, _, _, _, _, _ = best_green_placement(G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma)
             temp_results.append({'watts': w_watts, 'delay': w_delay})
         
         e_vals = [r['watts'] for r in temp_results]
@@ -497,13 +389,11 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
         e_range = (e_max - e_min) or 1.0
         d_range = (d_max - d_min) or 1.0
 
-        kp_alpha = calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                                           sla_total_ms=sla_total_ms, sla_percentile=sla_percentile)
+        kp_alpha = calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma)
         
         for alpha in alphas_to_test:
             w_set, w_watts, w_delay, w_q_delay, w_p_delay, b_score, w_hw_map, _ = best_green_placement(
-                G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                sla_total_ms=sla_total_ms, sla_percentile=sla_percentile
+                G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma
             )
             
             norm_e = (w_watts - e_min) / e_range
@@ -582,12 +472,6 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
 if __name__ == "__main__": 
     logging.basicConfig(level=logging.INFO, format='%(message)s')
     
-    # Load SLA parameters from config.json (with safe defaults).
-    _cfg = get_config()
-    SLA_TOTAL_MS   = float(_cfg.get('sla_total_ms', 0.5))
-    SLA_PERCENTILE = float(_cfg.get('sla_percentile', 0.99))
-    print(f"[CONFIG] URLLC SLA target = {SLA_TOTAL_MS} ms @ p = {SLA_PERCENTILE}")
-
     loader = get_active_topology() 
     
     BURST_MULTIPLIER = 1   
@@ -610,14 +494,10 @@ if __name__ == "__main__":
     cand_table = get_valid_candidates(G, G.nodes(), h_dict)
     valid_sets = find_minimum_set(cand_table, G.nodes())
 
-    optimal_alpha = calculate_optimal_alpha(
-        G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, SIGMA_FACTOR,
-        sla_total_ms=SLA_TOTAL_MS, sla_percentile=SLA_PERCENTILE
-    )
+    optimal_alpha = calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, SIGMA_FACTOR)
 
     w_set, w_watts, w_delay, w_q_delay, w_p_delay, b_score, w_hw_map, raw_results = best_green_placement(
-        G, valid_sets, optimal_alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, SIGMA_FACTOR,
-        sla_total_ms=SLA_TOTAL_MS, sla_percentile=SLA_PERCENTILE
+        G, valid_sets, optimal_alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, SIGMA_FACTOR
     )    
     
     h_nec, h_zodiac, h_hp, p_nec, p_zodiac, p_hp, passive_power = 0, 0, 0, 0, 0, 0, 0.0
@@ -654,5 +534,4 @@ if __name__ == "__main__":
     print(f" [⚖] ALPHA SCORE      : {b_score:.4f}")
     print("="*60 + "\n")
 
-    export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict, cand_table, AVG_PACKET_SIZE,
-                                  sla_total_ms=SLA_TOTAL_MS, sla_percentile=SLA_PERCENTILE)
+    export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict, cand_table, AVG_PACKET_SIZE)

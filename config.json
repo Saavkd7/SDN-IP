@@ -1,6 +1,4 @@
 {
   "topology": "Top/abilene.xml",
-  "dataset": "Dataset/TestSet/Abilene",
-  "sla_total_ms": 0.5,
-  "sla_percentile": 0.99
+  "dataset": "Dataset/TestSet/Abilene"
 }
