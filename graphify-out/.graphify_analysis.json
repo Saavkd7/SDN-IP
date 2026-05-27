@@ -1,0 +1,421 @@
+{
+  "communities": {
+    "0": [
+      "arrival_coefficient_py",
+      "hybrid_network_arrival_coefficient_collect_node_flows",
+      "hybrid_network_arrival_coefficient_compute_node_ca2",
+      "hybrid_network_arrival_coefficient_compute_node_ca2_from_topology",
+      "hybrid_network_arrival_coefficient_rationale_1",
+      "hybrid_network_arrival_coefficient_rationale_154",
+      "hybrid_network_arrival_coefficient_rationale_167",
+      "hybrid_network_arrival_coefficient_rationale_244",
+      "hybrid_network_arrival_coefficient_rationale_82",
+      "hybrid_network_mcs1_best_green_placement",
+      "hybrid_network_mcs1_build_failure_dict",
+      "hybrid_network_mcs1_calculate_optimal_alpha",
+      "hybrid_network_mcs1_export_research_data_to_excel",
+      "hybrid_network_mcs1_find_minimum_set",
+      "hybrid_network_mcs1_get_active_dataset",
+      "hybrid_network_mcs1_get_active_topology",
+      "hybrid_network_mcs1_get_affected_destinations",
+      "hybrid_network_mcs1_get_config",
+      "hybrid_network_mcs1_get_pure_recovery_delay",
+      "hybrid_network_mcs1_get_traffic_profile",
+      "hybrid_network_mcs1_get_valid_candidates",
+      "hybrid_network_mcs1_rationale_159",
+      "hybrid_network_mcs1_rationale_22",
+      "hybrid_network_mcs_best_green_placement",
+      "hybrid_network_mcs_get_pure_recovery_delay",
+      "hybrid_network_mcs_rationale_160",
+      "hybrid_network_service_coefficient_compute_cs2_max",
+      "hybrid_network_service_coefficient_compute_w_target_local",
+      "hybrid_network_service_coefficient_is_hardware_viable",
+      "hybrid_network_service_coefficient_rationale_1",
+      "hybrid_network_service_coefficient_rationale_112",
+      "hybrid_network_service_coefficient_rationale_183",
+      "hybrid_network_service_coefficient_rationale_86",
+      "mcs1_py",
+      "service_coefficient_py"
+    ],
+    "1": [
+      "incoroporando_ryu_mcst_best_green_placement",
+      "incoroporando_ryu_mcst_build_failure_dict",
+      "incoroporando_ryu_mcst_calculate_optimal_alpha",
+      "incoroporando_ryu_mcst_export_research_data_to_excel",
+      "incoroporando_ryu_mcst_find_minimum_set",
+      "incoroporando_ryu_mcst_get_active_dataset",
+      "incoroporando_ryu_mcst_get_active_topology",
+      "incoroporando_ryu_mcst_get_affected_destinations",
+      "incoroporando_ryu_mcst_get_config",
+      "incoroporando_ryu_mcst_get_path_score",
+      "incoroporando_ryu_mcst_get_pure_recovery_delay",
+      "incoroporando_ryu_mcst_get_traffic_profile",
+      "incoroporando_ryu_mcst_get_valid_candidates",
+      "incoroporando_ryu_mcst_py",
+      "incoroporando_ryu_mcst_rationale_154",
+      "incoroporando_ryu_mcst_rationale_175",
+      "incoroporando_ryu_mcst_rationale_188",
+      "incoroporando_ryu_mcst_rationale_251",
+      "incoroporando_ryu_mcst_rationale_305",
+      "incoroporando_ryu_mcst_rationale_342",
+      "incoroporando_ryu_mcst_rationale_37",
+      "incoroporando_ryu_mcst_rationale_386",
+      "incoroporando_ryu_mcst_rationale_431",
+      "incoroporando_ryu_mcst_rationale_480",
+      "incoroporando_ryu_mcst_recovery_path"
+    ],
+    "2": [
+      "green_models_py",
+      "hybrid_network_1_assign_green_weights",
+      "hybrid_network_green_models_get_max_power",
+      "hybrid_network_green_models_get_worst_delay_threshold",
+      "hybrid_network_green_models_greennormalizer",
+      "hybrid_network_green_models_nec_pf5240",
+      "hybrid_network_green_models_rationale_1",
+      "hybrid_network_green_models_rationale_13",
+      "hybrid_network_green_models_rationale_32",
+      "hybrid_network_green_models_sdndevice",
+      "hybrid_network_green_models_zodiacfx",
+      "hybrid_network_green_models_zodiacfx_get_base_power",
+      "hybrid_network_green_models_zodiacfx_get_capacity",
+      "hybrid_network_green_models_zodiacfx_get_port_power",
+      "hybrid_network_green_models_zodiacfx_init",
+      "incoroporando_ryu_mcs_assign_green_weights",
+      "incoroporando_ryu_mcst_assign_green_weights"
+    ],
+    "3": [
+      "incoroporando_ryu_mcs_best_green_placement",
+      "incoroporando_ryu_mcs_build_failure_dict",
+      "incoroporando_ryu_mcs_calculate_optimal_alpha",
+      "incoroporando_ryu_mcs_export_research_data_to_excel",
+      "incoroporando_ryu_mcs_find_minimum_set",
+      "incoroporando_ryu_mcs_get_active_dataset",
+      "incoroporando_ryu_mcs_get_active_topology",
+      "incoroporando_ryu_mcs_get_affected_destinations",
+      "incoroporando_ryu_mcs_get_config",
+      "incoroporando_ryu_mcs_get_path_score",
+      "incoroporando_ryu_mcs_get_pure_recovery_delay",
+      "incoroporando_ryu_mcs_get_traffic_profile",
+      "incoroporando_ryu_mcs_get_valid_candidates",
+      "incoroporando_ryu_mcs_py",
+      "incoroporando_ryu_mcs_rationale_338",
+      "incoroporando_ryu_mcs_rationale_50",
+      "incoroporando_ryu_mcs_recovery_path"
+    ],
+    "4": [
+      "1_py",
+      "hybrid_network_1_best_green_placement",
+      "hybrid_network_1_build_failure_dict",
+      "hybrid_network_1_calculate_optimal_alpha",
+      "hybrid_network_1_export_research_data_to_excel",
+      "hybrid_network_1_find_minimum_set",
+      "hybrid_network_1_get_active_dataset",
+      "hybrid_network_1_get_active_topology",
+      "hybrid_network_1_get_affected_destinations",
+      "hybrid_network_1_get_config",
+      "hybrid_network_1_get_path_score",
+      "hybrid_network_1_get_pure_recovery_delay",
+      "hybrid_network_1_get_traffic_profile",
+      "hybrid_network_1_get_valid_candidates",
+      "hybrid_network_1_rationale_44",
+      "hybrid_network_1_recovery_path"
+    ],
+    "5": [
+      "hybrid_network_traffic_injectoor_rationale_12",
+      "hybrid_network_traffic_injectoor_rationale_34",
+      "hybrid_network_traffic_injectoor_rationale_50",
+      "hybrid_network_traffic_injectoor_trafficinjector_init",
+      "hybrid_network_traffic_injectoor_trafficinjector_inject_traffic",
+      "hybrid_network_traffic_injectoor_trafficinjector_pandas_validation_pipeline",
+      "hybrid_network_traffic_injectoor_trafficinjector_parse",
+      "hybrid_network_traffic_injectoor_trafficinjector_parse_xml_raw",
+      "hybrid_network_traffic_injector_trafficinjector_init",
+      "hybrid_network_traffic_injector_trafficinjector_inject_traffic",
+      "hybrid_network_traffic_injector_trafficinjector_pandas_validation_pipeline",
+      "hybrid_network_traffic_injector_trafficinjector_parse",
+      "hybrid_network_traffic_injector_trafficinjector_parse_xml_raw",
+      "traffic_injector_py"
+    ],
+    "6": [
+      "abilene_topo_abilene",
+      "concept_mcs_algorithm",
+      "incoroporando_ryu_run_mn_check_flow_rules",
+      "incoroporando_ryu_run_mn_mytopology",
+      "incoroporando_ryu_run_mn_mytopology_init",
+      "incoroporando_ryu_run_mn_py",
+      "incoroporando_ryu_run_mn_rationale_22",
+      "mcs_affected_destinations",
+      "mcs_candidates",
+      "mcs_find_minimum_set",
+      "run_network_mininet_script",
+      "ryu_controller_ryu_app",
+      "topo",
+      "vuppalapati2022_paper"
+    ],
+    "7": [
+      "hybrid_network_vis_utils_plot_hardware_transition",
+      "hybrid_network_vis_utils_plot_hero_gravity_map",
+      "hybrid_network_vis_utils_plot_pareto_chord_geometry",
+      "hybrid_network_vis_utils_plot_pareto_front",
+      "hybrid_network_vis_utils_plot_sla_immunity_scaling",
+      "hybrid_network_vis_utils_plot_stress_heatmap",
+      "hybrid_network_vis_utils_rationale_102",
+      "hybrid_network_vis_utils_rationale_120",
+      "hybrid_network_vis_utils_rationale_160",
+      "hybrid_network_vis_utils_rationale_204",
+      "hybrid_network_vis_utils_rationale_28",
+      "hybrid_network_vis_utils_rationale_67",
+      "vis_utils_py"
+    ],
+    "8": [
+      "incoroporando_ryu_ryu_flow_stats_reply_handler",
+      "incoroporando_ryu_ryu_get_topology_data",
+      "incoroporando_ryu_ryu_link_delete_handler",
+      "incoroporando_ryu_ryu_mcs",
+      "incoroporando_ryu_ryu_mcs_get_name",
+      "incoroporando_ryu_ryu_mcs_init",
+      "incoroporando_ryu_ryu_mcs_log_with_timestamp",
+      "incoroporando_ryu_ryu_mcs_request_all_flow_stats",
+      "incoroporando_ryu_ryu_packet_in_handler",
+      "incoroporando_ryu_ryu_py",
+      "incoroporando_ryu_ryu_rationale_219",
+      "incoroporando_ryu_ryu_rationale_52",
+      "incoroporando_ryu_ryu_switch_features_handler"
+    ],
+    "9": [
+      "cs_py",
+      "cs_zodiac_py",
+      "hybrid_network_cs_rationale_30",
+      "hybrid_network_cs_rationale_5",
+      "hybrid_network_cs_softwareswitchjittermodel",
+      "hybrid_network_cs_softwareswitchjittermodel_get_dynamic_cs2",
+      "hybrid_network_cs_softwareswitchjittermodel_init",
+      "hybrid_network_cs_zodiac_rationale_31",
+      "hybrid_network_cs_zodiac_softwareswitchjittermodel",
+      "hybrid_network_cs_zodiac_softwareswitchjittermodel_get_dynamic_cs2",
+      "hybrid_network_cs_zodiac_softwareswitchjittermodel_init"
+    ],
+    "10": [
+      "hybrid_network_mcs_build_failure_dict",
+      "hybrid_network_mcs_calculate_optimal_alpha",
+      "hybrid_network_mcs_export_research_data_to_excel",
+      "hybrid_network_mcs_get_active_dataset",
+      "hybrid_network_mcs_get_active_topology",
+      "hybrid_network_mcs_get_affected_destinations",
+      "hybrid_network_mcs_get_config",
+      "hybrid_network_mcs_get_traffic_profile",
+      "hybrid_network_mcs_get_valid_candidates",
+      "hybrid_network_mcs_rationale_22",
+      "mcs_py"
+    ],
+    "11": [
+      "hybrid_network_sndlib_loader_rationale_262",
+      "hybrid_network_sndlib_loader_sndlibxmlparser",
+      "hybrid_network_sndlib_loader_sndlibxmlparser_calculate_distance_km",
+      "hybrid_network_sndlib_loader_sndlibxmlparser_calculate_full_network_load",
+      "hybrid_network_sndlib_loader_sndlibxmlparser_compute_per_flow_ca2_from_dataset",
+      "hybrid_network_sndlib_loader_sndlibxmlparser_get_graph",
+      "hybrid_network_sndlib_loader_sndlibxmlparser_get_peak_traffic_from_folder",
+      "hybrid_network_sndlib_loader_sndlibxmlparser_init",
+      "sndlib_loader_py"
+    ],
+    "12": [
+      "hybrid_network_topology_abilene",
+      "hybrid_network_topology_geant",
+      "hybrid_network_topology_geant_build",
+      "hybrid_network_topology_geant_get_graph",
+      "hybrid_network_topology_geant_init",
+      "hybrid_network_topology_grid30_multilevel",
+      "hybrid_network_topology_mesh30_resilient",
+      "hybrid_network_topology_wheeltopo",
+      "topology_py"
+    ],
+    "13": [
+      "hybrid_network_sndlib_loadert_rationale_125",
+      "hybrid_network_sndlib_loadert_sndlibxmlparser",
+      "hybrid_network_sndlib_loadert_sndlibxmlparser_calculate_distance_km",
+      "hybrid_network_sndlib_loadert_sndlibxmlparser_calculate_full_network_load",
+      "hybrid_network_sndlib_loadert_sndlibxmlparser_get_graph",
+      "hybrid_network_sndlib_loadert_sndlibxmlparser_get_peak_traffic_from_folder",
+      "hybrid_network_sndlib_loadert_sndlibxmlparser_init",
+      "sndlib_loadert_py"
+    ],
+    "14": [
+      "config_json",
+      "hybrid_network_config_dataset",
+      "hybrid_network_config_sla_percentile",
+      "hybrid_network_config_sla_total_ms",
+      "hybrid_network_config_topology"
+    ],
+    "15": [
+      "abilene_network",
+      "abilenetopo_image",
+      "pareto_optimization",
+      "q1_act4_stressheatmap_image",
+      "q1_act5_paretogeometry_image"
+    ],
+    "16": [
+      "get_graph_py",
+      "hybrid_network_get_graph_generate_q1_visuals",
+      "hybrid_network_get_graph_rationale_19"
+    ],
+    "17": [
+      "concept_arpl",
+      "mcs_best_candidate"
+    ],
+    "18": [
+      "q1_act6_sla_immunity_image",
+      "sla_management"
+    ],
+    "19": [
+      "hybrid_network_green_models_rationale_58"
+    ],
+    "20": [
+      "hybrid_network_green_models_rationale_63"
+    ],
+    "21": [
+      "max_cs_py"
+    ],
+    "22": [
+      "incoroporando_ryu_ryu_rationale_228"
+    ]
+  },
+  "cohesion": {
+    "0": 0.08571428571428572,
+    "1": 0.13,
+    "2": 0.20588235294117646,
+    "3": 0.23529411764705882,
+    "4": 0.25833333333333336,
+    "5": 0.18681318681318682,
+    "6": 0.16483516483516483,
+    "7": 0.15384615384615385,
+    "8": 0.2948717948717949,
+    "9": 0.18181818181818182,
+    "10": 0.2727272727272727,
+    "11": 0.2777777777777778,
+    "12": 0.5,
+    "13": 0.32142857142857145,
+    "14": 0.4,
+    "15": 0.4,
+    "16": 0.6666666666666666,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0
+  },
+  "gods": [
+    {
+      "id": "incoroporando_ryu_mcs_recovery_path",
+      "label": "recovery_path()",
+      "degree": 11
+    },
+    {
+      "id": "hybrid_network_1_recovery_path",
+      "label": "recovery_path()",
+      "degree": 10
+    },
+    {
+      "id": "hybrid_network_green_models_zodiacfx",
+      "label": "ZodiacFX",
+      "degree": 10
+    },
+    {
+      "id": "hybrid_network_green_models_nec_pf5240",
+      "label": "NEC_PF5240",
+      "degree": 10
+    },
+    {
+      "id": "incoroporando_ryu_mcst_recovery_path",
+      "label": "recovery_path()",
+      "degree": 10
+    },
+    {
+      "id": "hybrid_network_arrival_coefficient_compute_node_ca2_from_topology",
+      "label": "compute_node_ca2_from_topology()",
+      "degree": 8
+    },
+    {
+      "id": "hybrid_network_sndlib_loader_sndlibxmlparser",
+      "label": "SNDLibXMLParser",
+      "degree": 7
+    },
+    {
+      "id": "hybrid_network_sndlib_loadert_sndlibxmlparser",
+      "label": "SNDLibXMLParser",
+      "degree": 6
+    },
+    {
+      "id": "hybrid_network_green_models_sdndevice",
+      "label": "SDNDevice",
+      "degree": 6
+    },
+    {
+      "id": "hybrid_network_mcs_get_pure_recovery_delay",
+      "label": "get_pure_recovery_delay()",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "affected_destinations",
+      "target": "Minimum Candidate Selection (MCS) Algorithm",
+      "source_files": [
+        "MCS.py",
+        "README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "implements",
+      "why": "crosses file types (code \u2194 doc); connects across different repos/directories; peripheral node `affected_destinations` unexpectedly reaches hub `Minimum Candidate Selection (MCS) Algorithm`"
+    },
+    {
+      "source": "candidates",
+      "target": "Minimum Candidate Selection (MCS) Algorithm",
+      "source_files": [
+        "MCS.py",
+        "README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "implements",
+      "why": "crosses file types (code \u2194 doc); connects across different repos/directories; peripheral node `candidates` unexpectedly reaches hub `Minimum Candidate Selection (MCS) Algorithm`"
+    },
+    {
+      "source": "find_minimum_set",
+      "target": "Minimum Candidate Selection (MCS) Algorithm",
+      "source_files": [
+        "MCS.py",
+        "README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "implements",
+      "why": "crosses file types (code \u2194 doc); connects across different repos/directories; peripheral node `find_minimum_set` unexpectedly reaches hub `Minimum Candidate Selection (MCS) Algorithm`"
+    },
+    {
+      "source": "Minimum Candidate Selection (MCS) Algorithm",
+      "target": "Minimum Candidate Selection Algorithm for Hybrid IP/SDN Networks With Single Link Failures",
+      "source_files": [
+        "README.md",
+        "Papers/1. Minimum_Candidate_Selection_Algorithm_for_Hybrid_IP_SDN_Networks_With_Single_Link_Failures.pdf"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "cites",
+      "why": "crosses file types (paper \u2194 doc); connects across different repos/directories; peripheral node `Minimum Candidate Selection Algorithm for Hybrid IP/SDN Networks With Single Link Failures` unexpectedly reaches hub `Minimum Candidate Selection (MCS) Algorithm`"
+    },
+    {
+      "source": "best_candidate",
+      "target": "Average Repair Path Length (ARPL)",
+      "source_files": [
+        "MCS.py",
+        "README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "implements",
+      "why": "crosses file types (code \u2194 doc); connects across different repos/directories"
+    }
+  ],
+  "tokens": {
+    "input": 228586,
+    "output": 2071
+  }
+}

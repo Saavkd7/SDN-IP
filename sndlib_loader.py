@@ -234,3 +234,166 @@ class SNDLibXMLParser:
             logging.info(f"   -> Link {edge}: {peak_pps:.0f} PPS")
 
         return peak_node_lambda, peak_edge_lambda
+
+    # =========================================================================
+    # PER-FLOW BURSTINESS ESTIMATION (Whitt 1983 + Tune & Roughan 2013)
+    # -------------------------------------------------------------------------
+    # Computes the empirical squared coefficient of variation
+    #     C^2[T]_i = Var(lambda_i) / Mean(lambda_i)^2
+    # for each origin-destination pair, using the temporal dispersion of
+    # demand snapshots in the dataset folder. This replaces the previous
+    # Poisson assumption (C^2[T]_i = 1.0) with a data-driven estimate.
+    #
+    # Caveats (documented for Q1 honesty):
+    # - Each XML snapshot represents a *window-averaged* demand (typically
+    #   5-15 min for Abilene, cf. Tune & Roughan 2013). The variance
+    #   computed here therefore reflects INTER-SNAPSHOT burstiness, not
+    #   sub-window inter-arrival variability. This is the standard
+    #   operational proxy when only aggregated TMs are available.
+    # - Pairs with fewer than `min_samples` observations or with mean
+    #   demand below `eps_pps` are excluded from the per-flow map and
+    #   fall back to the global default during aggregation.
+    # =========================================================================
+    def compute_per_flow_ca2_from_dataset(self, G, folder_path,
+                                          avg_packet_size_bytes=800,
+                                          min_samples=5,
+                                          eps_pps=1.0,
+                                          ca2_fallback=1.0):
+        """
+        Estimate the per-flow squared coefficient of variation C^2[T]_i
+        from the temporal series of demand snapshots in `folder_path`.
+
+        Parameters
+        ----------
+        G : networkx.Graph
+            Pruned topology graph (after k-core cleaning).
+        folder_path : str
+            Directory containing SNDLib XML snapshots (the traffic dataset).
+        avg_packet_size_bytes : float
+            Mean packet size used for the bps->pps conversion.
+        min_samples : int
+            Minimum number of snapshots required to trust the empirical
+            variance of a flow. Pairs with fewer observations fall back
+            to `ca2_fallback`.
+        eps_pps : float
+            Floor on the mean demand; pairs whose mean is below this
+            value are excluded (avoids numerical blow-up of Var/Mean^2).
+        ca2_fallback : float
+            Default C^2[T]_i to use when a pair has insufficient data
+            (Poisson baseline = 1.0).
+
+        Returns
+        -------
+        dict
+            Mapping (u, v) -> C^2[T]_i, where (u, v) is the directed
+            origin-destination pair in integer node IDs (consistent with
+            self.str_to_int). Both directions are stored independently.
+
+        Notes
+        -----
+        - The aggregated C^2[T] at a hero is computed downstream via
+          arrival_coefficient.compute_node_ca2 (Whitt 1983, Eq. 33).
+        - If `folder_path` is empty, returns an empty dict; the caller
+          should then use the default Poisson assumption.
+        """
+        search_pattern = os.path.join(folder_path, "*.xml")
+        files = sorted(glob.glob(search_pattern))
+
+        if not files:
+            logging.warning(f"[CA2] No snapshots in {folder_path}; "
+                            f"per-flow C^2[T] cannot be estimated.")
+            return {}
+
+        logging.info(f"[CA2] Estimating per-flow C^2[T] from "
+                     f"{len(files)} snapshots in {os.path.basename(folder_path)}.")
+
+        # Accumulate the temporal series of demand pps for each O-D pair.
+        # Key: (u_int, v_int) directed pair. Value: list of pps observations.
+        flow_series = {}
+
+        for file_path in files:
+            try:
+                tree = ET.parse(file_path)
+                root = tree.getroot()
+            except (ET.ParseError, FileNotFoundError) as e:
+                logging.warning(f"[CA2] Skipping snapshot {file_path}: {e}")
+                continue
+
+            unit_elem = root.find('.//snd:meta/snd:unit', self.ns)
+            unit_str = (unit_elem.text.strip().upper()
+                        if unit_elem is not None else "MBITPERSEC")
+            unit_multipliers = {
+                "BITPERSEC": 1.0,
+                "KBITPERSEC": 1_000.0,
+                "MBITPERSEC": 1_000_000.0,
+                "GBITPERSEC": 1_000_000_000.0,
+            }
+            bps_multiplier = unit_multipliers.get(unit_str, 1_000_000.0)
+
+            for demand in root.findall('.//snd:demand', self.ns):
+                src_elem = demand.find('snd:source', self.ns)
+                dst_elem = demand.find('snd:target', self.ns)
+                val_elem = demand.find('snd:demandValue', self.ns)
+                if src_elem is None or dst_elem is None or val_elem is None:
+                    continue
+                src_str, dst_str = src_elem.text, dst_elem.text
+                if (src_str not in self.str_to_int
+                        or dst_str not in self.str_to_int):
+                    continue
+                u = self.str_to_int[src_str]
+                v = self.str_to_int[dst_str]
+                if u not in G or v not in G:
+                    continue
+                try:
+                    raw = float(val_elem.text)
+                except (TypeError, ValueError):
+                    continue
+                if raw <= 0.0:
+                    continue
+                # Convert demand to pps using the canonical avg packet size.
+                # We do NOT inject `sigma` jitter here: we want the empirical
+                # demand series clean of synthetic perturbations.
+                pps = (raw * bps_multiplier) / (avg_packet_size_bytes * 8.0)
+                key = (u, v)
+                flow_series.setdefault(key, []).append(pps)
+
+        if not flow_series:
+            logging.warning("[CA2] No usable demands in dataset; "
+                            "per-flow C^2[T] map is empty.")
+            return {}
+
+        # Compute empirical Var/Mean^2 per pair with the documented guards.
+        per_flow_ca2 = {}
+        n_used, n_skipped_few, n_skipped_zero = 0, 0, 0
+        for key, series in flow_series.items():
+            if len(series) < min_samples:
+                n_skipped_few += 1
+                continue
+            mean = sum(series) / len(series)
+            if mean < eps_pps:
+                n_skipped_zero += 1
+                continue
+            # Sample variance (N-1 denominator) is the unbiased estimator.
+            var = sum((x - mean) ** 2 for x in series) / (len(series) - 1)
+            ca2 = var / (mean * mean)
+            # Numerical guard: clip to a sane range. Pure deterministic
+            # streams have C^2 = 0; heavy-tailed exponential mixtures
+            # routinely reach C^2 ~ 10-50 in Internet backbones
+            # (Tune & Roughan 2013, Fig. 8).
+            ca2 = max(0.0, min(ca2, 50.0))
+            per_flow_ca2[key] = ca2
+            n_used += 1
+
+        if per_flow_ca2:
+            vals = list(per_flow_ca2.values())
+            mean_ca2 = sum(vals) / len(vals)
+            logging.info(f"[CA2] {n_used} flows characterised; "
+                         f"{n_skipped_few} skipped (N<{min_samples}); "
+                         f"{n_skipped_zero} skipped (mean<{eps_pps} pps). "
+                         f"Mean C^2[T]_i = {mean_ca2:.3f}, "
+                         f"min = {min(vals):.3f}, max = {max(vals):.3f}.")
+        else:
+            logging.warning("[CA2] No flows passed the variance filters; "
+                            f"all callers will use ca2_fallback={ca2_fallback}.")
+
+        return per_flow_ca2

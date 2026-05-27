@@ -75,103 +75,161 @@ RHO_HARD_LIMIT = 0.99
 def collect_node_flows(node,
                        cand_table: Dict[Tuple[int, int], List[int]],
                        node_traffic_pps: Dict[int, float],
-                       edge_traffic_pps: Dict[Tuple[int, int], float]
-                       ) -> List[float]:
+                       edge_traffic_pps: Dict[Tuple[int, int], float],
+                       per_flow_ca2_map: Dict[Tuple[int, int], float] = None,
+                       default_ca2: float = DEFAULT_CA2_PER_FLOW
+                       ) -> List[Tuple[float, float]]:
     """
-    Enumerate the rates [pps] of all independent flows superposed at `node`.
+    Enumerate the (rate, C^2[T]) pairs of all independent flows
+    superposed at `node`.
 
     A hero node receives:
     - Its own baseline traffic (node_traffic_pps[node]), if non-zero.
     - One rescue flow per protected failure (edge_traffic_pps[edge]),
       one entry per (u,v) in cand_table where `node` is a valid hero.
 
-    Each rescue is treated as an independent flow contribution. This is
-    consistent with the QNA model where superposed flows are assumed
-    independent (Whitt 1983, Sec. 4.3).
+    Each entry carries its own C^2[T]_i, taken from `per_flow_ca2_map`
+    when available (empirical estimate from
+    sndlib_loader.compute_per_flow_ca2_from_dataset) or `default_ca2`
+    otherwise (Poisson baseline = 1.0).
+
+    Parameters
+    ----------
+    node : int
+        Hero node ID.
+    cand_table : dict
+        Candidate table: {(u, v): [valid_hero_nodes, ...]}.
+    node_traffic_pps : dict
+        Baseline node traffic [pps].
+    edge_traffic_pps : dict
+        Edge load [pps]; keys are sorted tuples.
+    per_flow_ca2_map : dict, optional
+        Empirical C^2[T]_i per directed O-D pair (u, v). Falls back to
+        `default_ca2` for missing keys. When None, all flows use
+        `default_ca2` (legacy Poisson behaviour).
+    default_ca2 : float
+        Fallback C^2[T]_i for flows not in `per_flow_ca2_map`.
 
     Returns
     -------
-    list of float
-        Rates of the superposed flows (pps). May be empty if the node
-        absorbs no traffic at all.
+    list of (float, float)
+        Pairs (rate_pps, ca2_per_flow) for each superposed flow.
     """
-    flow_rates: List[float] = []
+    per_flow_ca2_map = per_flow_ca2_map or {}
+    flows: List[Tuple[float, float]] = []
 
     base_lam = node_traffic_pps.get(node, 0.0)
     if base_lam > 0:
-        flow_rates.append(base_lam)
+        # The "self" stream at a node is a superposition of all O-D pairs
+        # whose shortest path traverses it. We use the mean of the
+        # available per-flow C^2 values as a node-level proxy; if the
+        # map is empty, fall back to default_ca2.
+        if per_flow_ca2_map:
+            vals = list(per_flow_ca2_map.values())
+            base_ca2 = sum(vals) / len(vals)
+        else:
+            base_ca2 = default_ca2
+        flows.append((base_lam, base_ca2))
 
     for (u, v), valid_heroes in cand_table.items():
         if node in valid_heroes:
             edge_key = tuple(sorted((u, v)))
             edge_load = edge_traffic_pps.get(edge_key, 0.0)
             if edge_load > 0:
-                flow_rates.append(edge_load)
+                # Rescue flow C^2[T]_i: try (u, v) then (v, u) then default.
+                # The O-D pair representing this rescued link is best
+                # approximated by the directed demand on either endpoint.
+                ca2_i = per_flow_ca2_map.get((u, v),
+                          per_flow_ca2_map.get((v, u), default_ca2))
+                flows.append((edge_load, ca2_i))
 
-    return flow_rates
+    return flows
+
+
+def collect_node_flow_rates(node,
+                            cand_table: Dict[Tuple[int, int], List[int]],
+                            node_traffic_pps: Dict[int, float],
+                            edge_traffic_pps: Dict[Tuple[int, int], float]
+                            ) -> List[float]:
+    """
+    Legacy helper kept for backward compatibility: returns rates only.
+    Prefer `collect_node_flows` (which carries per-flow C^2[T]).
+    """
+    pairs = collect_node_flows(node, cand_table,
+                               node_traffic_pps, edge_traffic_pps)
+    return [r for r, _ in pairs]
 
 
 def compute_node_ca2(rho: float,
-                     flow_rates: Iterable[float],
+                     flows,
                      ca2_per_flow: float = DEFAULT_CA2_PER_FLOW
                      ) -> float:
     """
-    Compute the aggregate C^2[T] at a node via QNA superposition.
+    Aggregate C^2[T] at a node via QNA superposition (Whitt 1983, Eq. 33).
 
-    Formula (Whitt 1983, Eq. 33):
-        C^2[T]_agg = w * ca2_asympt + (1 - w)
+    Formula:
         ca2_asympt = sum_i p_i * C^2[T]_i      with p_i = lambda_i/Lambda
-        w          = [1 + 4 (1-rho)^2 (nu - 1)]^(-1)
-        nu         = [ sum_i p_i^2 ]^(-1)
+        nu         = [ sum_i p_i^2 ]^(-1)                       (Eq. 30)
+        w          = [1 + 4 (1-rho)^2 (nu - 1)]^(-1)            (Eq. 29)
+        C^2[T]_agg = w * ca2_asympt + (1 - w)                   (Eq. 33)
 
     Parameters
     ----------
     rho : float
         Utilisation at the node, 0 <= rho < 1.
-    flow_rates : iterable of float
-        Rates [pps] of the superposed flows.
-    ca2_per_flow : float, optional
-        C^2[T] assumed for each individual flow (default 1.0, Poisson).
+    flows : iterable
+        Either:
+        - a sequence of (rate_pps, ca2_per_flow) tuples (preferred:
+          allows heterogeneous per-flow burstiness from the dataset), or
+        - a sequence of plain rates [pps] (legacy: each flow uses the
+          single `ca2_per_flow` scalar).
+    ca2_per_flow : float
+        Scalar C^2[T]_i used when `flows` contains plain rates.
 
     Returns
     -------
     float
-        Aggregate C^2[T] at the node. Returns ca2_per_flow as a safe
-        fallback if the input is degenerate (no flows or zero total rate).
+        Aggregate C^2[T] at the node.
     """
-    rates = [r for r in flow_rates if r > 0]
-    total = sum(rates)
+    # Normalise input: accept both (rate, ca2_i) tuples and bare rates.
+    pairs = []
+    for f in flows:
+        if isinstance(f, (tuple, list)):
+            r, c = f
+        else:
+            r, c = f, ca2_per_flow
+        if r > 0:
+            pairs.append((r, c))
 
-    # Degenerate case: no flows. Return Poisson baseline.
-    if not rates or total <= 0:
+    total = sum(r for r, _ in pairs)
+
+    # Degenerate cases.
+    if not pairs or total <= 0:
         return ca2_per_flow
+    if len(pairs) == 1:
+        # Single flow: aggregate equals that flow's C^2[T]_i.
+        return pairs[0][1]
 
-    # Single-flow case: no superposition; aggregate equals the input.
-    if len(rates) == 1:
-        return ca2_per_flow
-
-    # Mixing proportions p_i (Whitt notation).
-    p_props = [r / total for r in rates]
-
-    # Equivalent number of streams nu = 1 / sum(p_i^2)  (Whitt Eq. 30).
+    # Mixing proportions and equivalent stream count (Whitt Eq. 30).
+    p_props = [r / total for r, _ in pairs]
     sum_p_sq = sum(p * p for p in p_props)
     if sum_p_sq <= 0:
         return ca2_per_flow
     nu = 1.0 / sum_p_sq
 
-    # Hybrid weight w  (Whitt Eq. 29).
+    # Hybrid weight w (Whitt Eq. 29).
     rho_clip = max(0.0, min(rho, RHO_HARD_LIMIT))
     w_denom = 1.0 + 4.0 * ((1.0 - rho_clip) ** 2) * (nu - 1.0)
     w = 1.0 / w_denom if w_denom > 0 else 1.0
 
-    # Asymptotic-method weighted sum (Whitt Eq. 31).
-    # With ca2_per_flow constant, this collapses to ca2_per_flow itself.
-    ca2_asymptotic = sum(p * ca2_per_flow for p in p_props)
+    # Asymptotic-method weighted sum with HETEROGENEOUS C^2[T]_i
+    # (Whitt Eq. 31). When per-flow C^2[T]_i differ, this term is no
+    # longer a trivial constant: it captures the bias toward bursty
+    # streams that carry larger fraction of the load.
+    ca2_asymptotic = sum(p * c for p, (_, c) in zip(p_props, pairs))
 
     # Hybrid combination (Whitt Eq. 33).
     ca2_agg = w * ca2_asymptotic + (1.0 - w)
-
-    # Numerical guard: C^2 must be non-negative.
     return max(ca2_agg, 0.0)
 
 
@@ -180,14 +238,19 @@ def compute_node_ca2_from_topology(node,
                                    node_traffic_pps: Dict,
                                    edge_traffic_pps: Dict,
                                    rho: float,
+                                   per_flow_ca2_map: Dict = None,
                                    ca2_per_flow: float = DEFAULT_CA2_PER_FLOW
                                    ) -> float:
     """
-    Convenience wrapper: collect the flows superposed at `node` from the
-    topology + candidate table, then compute C^2[T] via QNA.
+    Convenience wrapper: collect the flows superposed at `node`, attach
+    the empirical C^2[T]_i from `per_flow_ca2_map` (when provided), and
+    compute the aggregate via Whitt 1983 Eq. (33).
 
-    See `collect_node_flows` and `compute_node_ca2` for details.
+    When `per_flow_ca2_map` is None, every flow falls back to the scalar
+    `ca2_per_flow` (legacy Poisson behaviour).
     """
     flows = collect_node_flows(node, cand_table,
-                               node_traffic_pps, edge_traffic_pps)
+                               node_traffic_pps, edge_traffic_pps,
+                               per_flow_ca2_map=per_flow_ca2_map,
+                               default_ca2=ca2_per_flow)
     return compute_node_ca2(rho, flows, ca2_per_flow=ca2_per_flow)

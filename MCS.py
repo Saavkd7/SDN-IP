@@ -155,7 +155,8 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table,
                             node_traffic_pps, edge_traffic_pps, sigma,
                             hero_hw_map,
                             sla_total_ms=0.5, sla_percentile=0.99,
-                            cs_zodiac=1.2):
+                            cs_zodiac=1.2,
+                            per_flow_ca2_map=None):
     """
     Compute the recovery delay per failure, using:
     - QNA superposition (Whitt 1983) for the arrival coefficient C^2[T].
@@ -219,9 +220,12 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table,
             rho = lam_post_fail / mu if mu > 0 else 0
             
             if 0 < rho < 0.99:
-                # C^2[T]: QNA superposition (Whitt 1983, Eq. 33).
+                # C^2[T]: QNA superposition (Whitt 1983, Eq. 33), with
+                # per-flow burstiness empirically estimated from the
+                # dataset when available (per_flow_ca2_map).
                 ca2 = compute_node_ca2_from_topology(
-                    h, cand_table, node_traffic_pps, edge_traffic_pps, rho
+                    h, cand_table, node_traffic_pps, edge_traffic_pps, rho,
+                    per_flow_ca2_map=per_flow_ca2_map
                 )
 
                 # Local SLA budget for the queue at this hero, in ms.
@@ -275,7 +279,8 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table,
     return total_delay / evaluated_failures, total_q_delay/evaluated_failures, total_p_delay/evaluated_failures 
 
 def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                         sla_total_ms=0.5, sla_percentile=0.99, cs_zodiac=1.2):
+                         sla_total_ms=0.5, sla_percentile=0.99, cs_zodiac=1.2,
+                         per_flow_ca2_map=None):
     raw_results = []
     
     degrees = dict(G.degree()).values()
@@ -311,9 +316,11 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
                     
                     if rho >= 0.99: continue 
                     
-                    # C^2[T]: QNA superposition (Whitt 1983, Eq. 33).
+                    # C^2[T]: QNA superposition (Whitt 1983, Eq. 33), with
+                    # per-flow burstiness from the empirical dataset map.
                     ca2 = compute_node_ca2_from_topology(
-                        node, cand_table, node_traffic_pps, edge_traffic_pps, rho
+                        node, cand_table, node_traffic_pps, edge_traffic_pps, rho,
+                        per_flow_ca2_map=per_flow_ca2_map
                     )
 
                     # Worst-case (speculative) propagation budget is unknown at
@@ -368,7 +375,8 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
             G, s, h_dict, cand_table, node_traffic_pps, edge_traffic_pps, sigma,
             current_hero_hw_map,
             sla_total_ms=sla_total_ms, sla_percentile=sla_percentile,
-            cs_zodiac=cs_zodiac
+            cs_zodiac=cs_zodiac,
+            per_flow_ca2_map=per_flow_ca2_map
         )        
         
         raw_results.append({
@@ -399,7 +407,8 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
 # Optimal Alpha Computation
 #======================================================================================================================================================================================================
 def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                            sla_total_ms=0.5, sla_percentile=0.99, cs_zodiac=1.2):
+                            sla_total_ms=0.5, sla_percentile=0.99, cs_zodiac=1.2,
+                            per_flow_ca2_map=None):
     print("\n[ANALYSIS] Calculating analytical Pareto Knee-Point (Optimal Alpha)...")
     alphas_to_test = np.linspace(0, 1, 31)
     raw_results = []
@@ -407,7 +416,8 @@ def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h
     for a in alphas_to_test:
         _, w_watts, w_delay, _, _, _, _, _ = best_green_placement(
             G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-            sla_total_ms=sla_total_ms, sla_percentile=sla_percentile, cs_zodiac=cs_zodiac
+            sla_total_ms=sla_total_ms, sla_percentile=sla_percentile, cs_zodiac=cs_zodiac,
+            per_flow_ca2_map=per_flow_ca2_map
         )
         raw_results.append({'alpha': a, 'watts': w_watts, 'delay': w_delay})
         
@@ -443,7 +453,8 @@ def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h
 # Exporting Data
 #=======================================================================================================================================================================================================
 def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict, cand_table, avg_packet=800,
-                                  sla_total_ms=0.5, sla_percentile=0.99):
+                                  sla_total_ms=0.5, sla_percentile=0.99,
+                                  per_flow_ca2_map=None):
     filename = "Network_Optimization_Results.xlsx"
     sigmas_to_test = [0, 100, 250, 500, 700]
     alphas_to_test = np.linspace(0, 1, 31)
@@ -464,11 +475,13 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
     
     for test_cs in cs_test_values:
         kp_alpha_cs = calculate_optimal_alpha(G,valid_sets, node_traffic_pps_sens,edge_traffic_pps_sens,h_dict,cand_table, fixed_sigma_for_cs_test,
-                                              sla_total_ms=sla_total_ms, sla_percentile=sla_percentile, cs_zodiac=test_cs)
+                                              sla_total_ms=sla_total_ms, sla_percentile=sla_percentile, cs_zodiac=test_cs,
+                                              per_flow_ca2_map=per_flow_ca2_map)
         
         w_set_cs, w_watts_cs, w_delay_cs, w_q_delay_cs, w_p_delay_cs, b_score_cs, w_hw_map_cs, _ = best_green_placement(
             G, valid_sets, kp_alpha_cs, node_traffic_pps_sens, edge_traffic_pps_sens, h_dict, cand_table, fixed_sigma_for_cs_test,
-            sla_total_ms=sla_total_ms, sla_percentile=sla_percentile, cs_zodiac=test_cs)
+            sla_total_ms=sla_total_ms, sla_percentile=sla_percentile, cs_zodiac=test_cs,
+            per_flow_ca2_map=per_flow_ca2_map)
             
         cs_sensitivity_data.append({
             'Zodiac_CS_Value': test_cs, 'Sigma_Fixed': fixed_sigma_for_cs_test,
@@ -487,7 +500,8 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
         for a in alphas_to_test:
             _, w_watts, w_delay, _, _, _, _, _ = best_green_placement(
                 G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                sla_total_ms=sla_total_ms, sla_percentile=sla_percentile)
+                sla_total_ms=sla_total_ms, sla_percentile=sla_percentile,
+                per_flow_ca2_map=per_flow_ca2_map)
             temp_results.append({'watts': w_watts, 'delay': w_delay})
         
         e_vals = [r['watts'] for r in temp_results]
@@ -498,12 +512,14 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
         d_range = (d_max - d_min) or 1.0
 
         kp_alpha = calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                                           sla_total_ms=sla_total_ms, sla_percentile=sla_percentile)
+                                           sla_total_ms=sla_total_ms, sla_percentile=sla_percentile,
+                                           per_flow_ca2_map=per_flow_ca2_map)
         
         for alpha in alphas_to_test:
             w_set, w_watts, w_delay, w_q_delay, w_p_delay, b_score, w_hw_map, _ = best_green_placement(
                 G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, sigma,
-                sla_total_ms=sla_total_ms, sla_percentile=sla_percentile
+                sla_total_ms=sla_total_ms, sla_percentile=sla_percentile,
+                per_flow_ca2_map=per_flow_ca2_map
             )
             
             norm_e = (w_watts - e_min) / e_range
@@ -602,9 +618,17 @@ if __name__ == "__main__":
         node_traffic_pps, edge_traffic_pps = get_traffic_profile(
             loader, G, dataset_folder, BURST_MULTIPLIER, AVG_PACKET_SIZE, SIGMA_FACTOR
         )
+        # Empirical per-flow burstiness from the full snapshot series.
+        # Replaces the previous C^2[T]_i = 1.0 (Poisson) assumption.
+        # See sndlib_loader.compute_per_flow_ca2_from_dataset for the
+        # Var/Mean^2 estimator (Whitt 1983 + Tune & Roughan 2013).
+        per_flow_ca2_map = loader.compute_per_flow_ca2_from_dataset(
+            G, dataset_folder, avg_packet_size_bytes=AVG_PACKET_SIZE
+        )
     else:
         print("[WARNING] Traffic folder not found. Falling back to default.")
         node_traffic_pps, edge_traffic_pps = loader.calculate_full_network_load(G=G, avg_packet_size_bytes=AVG_PACKET_SIZE, sigma=SIGMA_FACTOR)
+        per_flow_ca2_map = {}  # No dataset -> Poisson fallback per-flow.
         
     h_dict = build_failure_dict(G)
     cand_table = get_valid_candidates(G, G.nodes(), h_dict)
@@ -612,12 +636,14 @@ if __name__ == "__main__":
 
     optimal_alpha = calculate_optimal_alpha(
         G, valid_sets, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, SIGMA_FACTOR,
-        sla_total_ms=SLA_TOTAL_MS, sla_percentile=SLA_PERCENTILE
+        sla_total_ms=SLA_TOTAL_MS, sla_percentile=SLA_PERCENTILE,
+        per_flow_ca2_map=per_flow_ca2_map
     )
 
     w_set, w_watts, w_delay, w_q_delay, w_p_delay, b_score, w_hw_map, raw_results = best_green_placement(
         G, valid_sets, optimal_alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table, SIGMA_FACTOR,
-        sla_total_ms=SLA_TOTAL_MS, sla_percentile=SLA_PERCENTILE
+        sla_total_ms=SLA_TOTAL_MS, sla_percentile=SLA_PERCENTILE,
+        per_flow_ca2_map=per_flow_ca2_map
     )    
     
     h_nec, h_zodiac, h_hp, p_nec, p_zodiac, p_hp, passive_power = 0, 0, 0, 0, 0, 0, 0.0
@@ -655,4 +681,5 @@ if __name__ == "__main__":
     print("="*60 + "\n")
 
     export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict, cand_table, AVG_PACKET_SIZE,
-                                  sla_total_ms=SLA_TOTAL_MS, sla_percentile=SLA_PERCENTILE)
+                                  sla_total_ms=SLA_TOTAL_MS, sla_percentile=SLA_PERCENTILE,
+                                  per_flow_ca2_map=per_flow_ca2_map)

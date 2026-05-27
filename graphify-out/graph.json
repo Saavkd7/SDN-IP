@@ -1,0 +1,5577 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "sndlib_loaderT.py",
+      "file_type": "code",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L1",
+      "community": 13,
+      "norm_label": "sndlib_loadert.py",
+      "id": "sndlib_loadert_py"
+    },
+    {
+      "label": "SNDLibXMLParser",
+      "file_type": "code",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L9",
+      "community": 13,
+      "norm_label": "sndlibxmlparser",
+      "id": "hybrid_network_sndlib_loadert_sndlibxmlparser"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L10",
+      "community": 13,
+      "norm_label": ".__init__()",
+      "id": "hybrid_network_sndlib_loadert_sndlibxmlparser_init"
+    },
+    {
+      "label": "._calculate_distance_km()",
+      "file_type": "code",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L17",
+      "community": 13,
+      "norm_label": "._calculate_distance_km()",
+      "id": "hybrid_network_sndlib_loadert_sndlibxmlparser_calculate_distance_km"
+    },
+    {
+      "label": ".get_graph()",
+      "file_type": "code",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L31",
+      "community": 13,
+      "norm_label": ".get_graph()",
+      "id": "hybrid_network_sndlib_loadert_sndlibxmlparser_get_graph"
+    },
+    {
+      "label": ".calculate_full_network_load()",
+      "file_type": "code",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L124",
+      "community": 13,
+      "norm_label": ".calculate_full_network_load()",
+      "id": "hybrid_network_sndlib_loadert_sndlibxmlparser_calculate_full_network_load"
+    },
+    {
+      "label": ".get_peak_traffic_from_folder()",
+      "file_type": "code",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L200",
+      "community": 13,
+      "norm_label": ".get_peak_traffic_from_folder()",
+      "id": "hybrid_network_sndlib_loadert_sndlibxmlparser_get_peak_traffic_from_folder"
+    },
+    {
+      "label": "Calcuate the reald load (PPS ) simulating SPF using          explictly the attri",
+      "file_type": "rationale",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L125",
+      "community": 13,
+      "norm_label": "calcuate the reald load (pps ) simulating spf using          explictly the attri",
+      "id": "hybrid_network_sndlib_loadert_rationale_125"
+    },
+    {
+      "label": "1.py",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L1",
+      "community": 4,
+      "norm_label": "1.py",
+      "id": "1_py"
+    },
+    {
+      "label": "get_config()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L20",
+      "community": 4,
+      "norm_label": "get_config()",
+      "id": "hybrid_network_1_get_config"
+    },
+    {
+      "label": "get_active_topology()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L27",
+      "community": 4,
+      "norm_label": "get_active_topology()",
+      "id": "hybrid_network_1_get_active_topology"
+    },
+    {
+      "label": "get_active_dataset()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L33",
+      "community": 4,
+      "norm_label": "get_active_dataset()",
+      "id": "hybrid_network_1_get_active_dataset"
+    },
+    {
+      "label": "get_traffic_profile()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L43",
+      "community": 4,
+      "norm_label": "get_traffic_profile()",
+      "id": "hybrid_network_1_get_traffic_profile"
+    },
+    {
+      "label": "assign_green_weights()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L65",
+      "community": 2,
+      "norm_label": "assign_green_weights()",
+      "id": "hybrid_network_1_assign_green_weights"
+    },
+    {
+      "label": "get_affected_destinations()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L116",
+      "community": 4,
+      "norm_label": "get_affected_destinations()",
+      "id": "hybrid_network_1_get_affected_destinations"
+    },
+    {
+      "label": "build_failure_dict()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L130",
+      "community": 4,
+      "norm_label": "build_failure_dict()",
+      "id": "hybrid_network_1_build_failure_dict"
+    },
+    {
+      "label": "get_valid_candidates()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L137",
+      "community": 4,
+      "norm_label": "get_valid_candidates()",
+      "id": "hybrid_network_1_get_valid_candidates"
+    },
+    {
+      "label": "find_minimum_set()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L167",
+      "community": 4,
+      "norm_label": "find_minimum_set()",
+      "id": "hybrid_network_1_find_minimum_set"
+    },
+    {
+      "label": "get_pure_recovery_delay()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L188",
+      "community": 4,
+      "norm_label": "get_pure_recovery_delay()",
+      "id": "hybrid_network_1_get_pure_recovery_delay"
+    },
+    {
+      "label": "best_green_placement()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L260",
+      "community": 4,
+      "norm_label": "best_green_placement()",
+      "id": "hybrid_network_1_best_green_placement"
+    },
+    {
+      "label": "get_path_score()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L304",
+      "community": 4,
+      "norm_label": "get_path_score()",
+      "id": "hybrid_network_1_get_path_score"
+    },
+    {
+      "label": "recovery_path()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L336",
+      "community": 4,
+      "norm_label": "recovery_path()",
+      "id": "hybrid_network_1_recovery_path"
+    },
+    {
+      "label": "calculate_optimal_alpha()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L374",
+      "community": 4,
+      "norm_label": "calculate_optimal_alpha()",
+      "id": "hybrid_network_1_calculate_optimal_alpha"
+    },
+    {
+      "label": "export_research_data_to_excel()",
+      "file_type": "code",
+      "source_file": "1.py",
+      "source_location": "L411",
+      "community": 4,
+      "norm_label": "export_research_data_to_excel()",
+      "id": "hybrid_network_1_export_research_data_to_excel"
+    },
+    {
+      "label": "Extrae el tr\u00e1fico base (Nodos y Enlaces) y le inyecta el realismo de las micro-r",
+      "file_type": "rationale",
+      "source_file": "1.py",
+      "source_location": "L44",
+      "community": 4,
+      "norm_label": "extrae el trafico base (nodos y enlaces) y le inyecta el realismo de las micro-r",
+      "id": "hybrid_network_1_rationale_44"
+    },
+    {
+      "label": "arrival_coefficient.py",
+      "file_type": "code",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "arrival_coefficient.py",
+      "id": "arrival_coefficient_py"
+    },
+    {
+      "label": "collect_node_flows()",
+      "file_type": "code",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L75",
+      "community": 0,
+      "norm_label": "collect_node_flows()",
+      "id": "hybrid_network_arrival_coefficient_collect_node_flows"
+    },
+    {
+      "label": "compute_node_ca2()",
+      "file_type": "code",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L163",
+      "community": 0,
+      "norm_label": "compute_node_ca2()",
+      "id": "hybrid_network_arrival_coefficient_compute_node_ca2"
+    },
+    {
+      "label": "compute_node_ca2_from_topology()",
+      "file_type": "code",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L236",
+      "community": 0,
+      "norm_label": "compute_node_ca2_from_topology()",
+      "id": "hybrid_network_arrival_coefficient_compute_node_ca2_from_topology"
+    },
+    {
+      "label": "arrival_coefficient.py ======================  Estimation of the squared coeffic",
+      "file_type": "rationale",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "arrival_coefficient.py ======================  estimation of the squared coeffic",
+      "id": "hybrid_network_arrival_coefficient_rationale_1"
+    },
+    {
+      "label": "Enumerate the (rate, C^2[T]) pairs of all independent flows     superposed at `n",
+      "file_type": "rationale",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L82",
+      "community": 0,
+      "norm_label": "enumerate the (rate, c^2[t]) pairs of all independent flows     superposed at `n",
+      "id": "hybrid_network_arrival_coefficient_rationale_82"
+    },
+    {
+      "label": "Legacy helper kept for backward compatibility: returns rates only.     Prefer `c",
+      "file_type": "rationale",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L154",
+      "community": 0,
+      "norm_label": "legacy helper kept for backward compatibility: returns rates only.     prefer `c",
+      "id": "hybrid_network_arrival_coefficient_rationale_154"
+    },
+    {
+      "label": "Aggregate C^2[T] at a node via QNA superposition (Whitt 1983, Eq. 33).      Form",
+      "file_type": "rationale",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L167",
+      "community": 0,
+      "norm_label": "aggregate c^2[t] at a node via qna superposition (whitt 1983, eq. 33).      form",
+      "id": "hybrid_network_arrival_coefficient_rationale_167"
+    },
+    {
+      "label": "Convenience wrapper: collect the flows superposed at `node`, attach     the empi",
+      "file_type": "rationale",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L244",
+      "community": 0,
+      "norm_label": "convenience wrapper: collect the flows superposed at `node`, attach     the empi",
+      "id": "hybrid_network_arrival_coefficient_rationale_244"
+    },
+    {
+      "label": "config.json",
+      "file_type": "code",
+      "source_file": "config.json",
+      "source_location": "L1",
+      "community": 14,
+      "norm_label": "config.json",
+      "id": "config_json"
+    },
+    {
+      "label": "topology",
+      "file_type": "code",
+      "source_file": "config.json",
+      "source_location": "L2",
+      "community": 14,
+      "norm_label": "topology",
+      "id": "hybrid_network_config_topology"
+    },
+    {
+      "label": "dataset",
+      "file_type": "code",
+      "source_file": "config.json",
+      "source_location": "L3",
+      "community": 14,
+      "norm_label": "dataset",
+      "id": "hybrid_network_config_dataset"
+    },
+    {
+      "label": "sla_total_ms",
+      "file_type": "code",
+      "source_file": "config.json",
+      "source_location": "L4",
+      "community": 14,
+      "norm_label": "sla_total_ms",
+      "id": "hybrid_network_config_sla_total_ms"
+    },
+    {
+      "label": "sla_percentile",
+      "file_type": "code",
+      "source_file": "config.json",
+      "source_location": "L5",
+      "community": 14,
+      "norm_label": "sla_percentile",
+      "id": "hybrid_network_config_sla_percentile"
+    },
+    {
+      "label": "cs.py",
+      "file_type": "code",
+      "source_file": "cs.py",
+      "source_location": "L1",
+      "community": 9,
+      "norm_label": "cs.py",
+      "id": "cs_py"
+    },
+    {
+      "label": "SoftwareSwitchJitterModel",
+      "file_type": "code",
+      "source_file": "cs.py",
+      "source_location": "L4",
+      "community": 9,
+      "norm_label": "softwareswitchjittermodel",
+      "id": "hybrid_network_cs_softwareswitchjittermodel"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "cs.py",
+      "source_location": "L11",
+      "community": 9,
+      "norm_label": ".__init__()",
+      "id": "hybrid_network_cs_softwareswitchjittermodel_init"
+    },
+    {
+      "label": ".get_dynamic_cs2()",
+      "file_type": "code",
+      "source_file": "cs.py",
+      "source_location": "L29",
+      "community": 9,
+      "norm_label": ".get_dynamic_cs2()",
+      "id": "hybrid_network_cs_softwareswitchjittermodel_get_dynamic_cs2"
+    },
+    {
+      "label": "Modelo Emp\u00edrico de Varianza de Servicio para Switches de Clase Software.     Imp",
+      "file_type": "rationale",
+      "source_file": "cs.py",
+      "source_location": "L5",
+      "community": 9,
+      "norm_label": "modelo empirico de varianza de servicio para switches de clase software.     imp",
+      "id": "hybrid_network_cs_rationale_5"
+    },
+    {
+      "label": "Retorna el C^2[S] esperado para una utilizaci\u00f3n dada usando interpolaci\u00f3n log-li",
+      "file_type": "rationale",
+      "source_file": "cs.py",
+      "source_location": "L30",
+      "community": 9,
+      "norm_label": "retorna el c^2[s] esperado para una utilizacion dada usando interpolacion log-li",
+      "id": "hybrid_network_cs_rationale_30"
+    },
+    {
+      "label": "CS_zodiac.py",
+      "file_type": "code",
+      "source_file": "CS_zodiac.py",
+      "source_location": "L1",
+      "community": 9,
+      "norm_label": "cs_zodiac.py",
+      "id": "cs_zodiac_py"
+    },
+    {
+      "label": "SoftwareSwitchJitterModel",
+      "file_type": "code",
+      "source_file": "CS_zodiac.py",
+      "source_location": "L4",
+      "community": 9,
+      "norm_label": "softwareswitchjittermodel",
+      "id": "hybrid_network_cs_zodiac_softwareswitchjittermodel"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "CS_zodiac.py",
+      "source_location": "L12",
+      "community": 9,
+      "norm_label": ".__init__()",
+      "id": "hybrid_network_cs_zodiac_softwareswitchjittermodel_init"
+    },
+    {
+      "label": ".get_dynamic_cs2()",
+      "file_type": "code",
+      "source_file": "CS_zodiac.py",
+      "source_location": "L30",
+      "community": 9,
+      "norm_label": ".get_dynamic_cs2()",
+      "id": "hybrid_network_cs_zodiac_softwareswitchjittermodel_get_dynamic_cs2"
+    },
+    {
+      "label": "Retorna el C^2[S] esperado para una utilizaci\u00f3n dada usando interpolaci\u00f3n log-li",
+      "file_type": "rationale",
+      "source_file": "CS_zodiac.py",
+      "source_location": "L31",
+      "community": 9,
+      "norm_label": "retorna el c^2[s] esperado para una utilizacion dada usando interpolacion log-li",
+      "id": "hybrid_network_cs_zodiac_rationale_31"
+    },
+    {
+      "label": "get_graph.py",
+      "file_type": "code",
+      "source_file": "get_graph.py",
+      "source_location": "L1",
+      "community": 16,
+      "norm_label": "get_graph.py",
+      "id": "get_graph_py"
+    },
+    {
+      "label": "generate_q1_visuals()",
+      "file_type": "code",
+      "source_file": "get_graph.py",
+      "source_location": "L18",
+      "community": 16,
+      "norm_label": "generate_q1_visuals()",
+      "id": "hybrid_network_get_graph_generate_q1_visuals"
+    },
+    {
+      "label": "Recibe el DataFrame directamente desde export_research_data_to_excel     para ev",
+      "file_type": "rationale",
+      "source_file": "get_graph.py",
+      "source_location": "L19",
+      "community": 16,
+      "norm_label": "recibe el dataframe directamente desde export_research_data_to_excel     para ev",
+      "id": "hybrid_network_get_graph_rationale_19"
+    },
+    {
+      "label": "topology.py",
+      "file_type": "code",
+      "source_file": "topology.py",
+      "source_location": "L1",
+      "community": 12,
+      "norm_label": "topology.py",
+      "id": "topology_py"
+    },
+    {
+      "label": "Geant",
+      "file_type": "code",
+      "source_file": "topology.py",
+      "source_location": "L12",
+      "community": 12,
+      "norm_label": "geant",
+      "id": "hybrid_network_topology_geant"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "topology.py",
+      "source_location": "L13",
+      "community": 12,
+      "norm_label": ".__init__()",
+      "id": "hybrid_network_topology_geant_init"
+    },
+    {
+      "label": ".build()",
+      "file_type": "code",
+      "source_file": "topology.py",
+      "source_location": "L16",
+      "community": 12,
+      "norm_label": ".build()",
+      "id": "hybrid_network_topology_geant_build"
+    },
+    {
+      "label": ".get_graph()",
+      "file_type": "code",
+      "source_file": "topology.py",
+      "source_location": "L47",
+      "community": 12,
+      "norm_label": ".get_graph()",
+      "id": "hybrid_network_topology_geant_get_graph"
+    },
+    {
+      "label": "Abilene",
+      "file_type": "code",
+      "source_file": "topology.py",
+      "source_location": "L60",
+      "community": 12,
+      "norm_label": "abilene",
+      "id": "hybrid_network_topology_abilene"
+    },
+    {
+      "label": "WheelTopo",
+      "file_type": "code",
+      "source_file": "topology.py",
+      "source_location": "L107",
+      "community": 12,
+      "norm_label": "wheeltopo",
+      "id": "hybrid_network_topology_wheeltopo"
+    },
+    {
+      "label": "Grid30_MultiLevel",
+      "file_type": "code",
+      "source_file": "topology.py",
+      "source_location": "L148",
+      "community": 12,
+      "norm_label": "grid30_multilevel",
+      "id": "hybrid_network_topology_grid30_multilevel"
+    },
+    {
+      "label": "Mesh30_Resilient",
+      "file_type": "code",
+      "source_file": "topology.py",
+      "source_location": "L202",
+      "community": 12,
+      "norm_label": "mesh30_resilient",
+      "id": "hybrid_network_topology_mesh30_resilient"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L11",
+      "community": 5,
+      "norm_label": ".__init__()",
+      "id": "hybrid_network_traffic_injectoor_trafficinjector_init"
+    },
+    {
+      "label": ".parse()",
+      "file_type": "code",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L33",
+      "community": 5,
+      "norm_label": ".parse()",
+      "id": "hybrid_network_traffic_injectoor_trafficinjector_parse"
+    },
+    {
+      "label": ".inject_traffic()",
+      "file_type": "code",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L49",
+      "community": 5,
+      "norm_label": ".inject_traffic()",
+      "id": "hybrid_network_traffic_injectoor_trafficinjector_inject_traffic"
+    },
+    {
+      "label": "._pandas_validation_pipeline()",
+      "file_type": "code",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L100",
+      "community": 5,
+      "norm_label": "._pandas_validation_pipeline()",
+      "id": "hybrid_network_traffic_injectoor_trafficinjector_pandas_validation_pipeline"
+    },
+    {
+      "label": "._parse_xml_raw()",
+      "file_type": "code",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L153",
+      "community": 5,
+      "norm_label": "._parse_xml_raw()",
+      "id": "hybrid_network_traffic_injectoor_trafficinjector_parse_xml_raw"
+    },
+    {
+      "label": ":param net: Objeto Mininet.",
+      "file_type": "rationale",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L12",
+      "community": 5,
+      "norm_label": ":param net: objeto mininet.",
+      "id": "hybrid_network_traffic_injectoor_rationale_12"
+    },
+    {
+      "label": "M\u00e9todo Maestro: Lee, Valida (Topolog\u00eda/Nulls) y Escala.",
+      "file_type": "rationale",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L34",
+      "community": 5,
+      "norm_label": "metodo maestro: lee, valida (topologia/nulls) y escala.",
+      "id": "hybrid_network_traffic_injectoor_rationale_34"
+    },
+    {
+      "label": "Ejecuta la inyecci\u00f3n en Mininet.",
+      "file_type": "rationale",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L50",
+      "community": 5,
+      "norm_label": "ejecuta la inyeccion en mininet.",
+      "id": "hybrid_network_traffic_injectoor_rationale_50"
+    },
+    {
+      "label": "traffic_injector.py",
+      "file_type": "code",
+      "source_file": "traffic_injector.py",
+      "source_location": "L1",
+      "community": 5,
+      "norm_label": "traffic_injector.py",
+      "id": "traffic_injector_py"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "traffic_injector.py",
+      "source_location": "L11",
+      "community": 5,
+      "norm_label": ".__init__()",
+      "id": "hybrid_network_traffic_injector_trafficinjector_init"
+    },
+    {
+      "label": ".parse()",
+      "file_type": "code",
+      "source_file": "traffic_injector.py",
+      "source_location": "L21",
+      "community": 5,
+      "norm_label": ".parse()",
+      "id": "hybrid_network_traffic_injector_trafficinjector_parse"
+    },
+    {
+      "label": ".inject_traffic()",
+      "file_type": "code",
+      "source_file": "traffic_injector.py",
+      "source_location": "L29",
+      "community": 5,
+      "norm_label": ".inject_traffic()",
+      "id": "hybrid_network_traffic_injector_trafficinjector_inject_traffic"
+    },
+    {
+      "label": "._pandas_validation_pipeline()",
+      "file_type": "code",
+      "source_file": "traffic_injector.py",
+      "source_location": "L169",
+      "community": 5,
+      "norm_label": "._pandas_validation_pipeline()",
+      "id": "hybrid_network_traffic_injector_trafficinjector_pandas_validation_pipeline"
+    },
+    {
+      "label": "._parse_xml_raw()",
+      "file_type": "code",
+      "source_file": "traffic_injector.py",
+      "source_location": "L182",
+      "community": 5,
+      "norm_label": "._parse_xml_raw()",
+      "id": "hybrid_network_traffic_injector_trafficinjector_parse_xml_raw"
+    },
+    {
+      "label": "vis_utils.py",
+      "file_type": "code",
+      "source_file": "vis_utils.py",
+      "source_location": "L1",
+      "community": 7,
+      "norm_label": "vis_utils.py",
+      "id": "vis_utils_py"
+    },
+    {
+      "label": "plot_pareto_chord_geometry()",
+      "file_type": "code",
+      "source_file": "vis_utils.py",
+      "source_location": "L27",
+      "community": 7,
+      "norm_label": "plot_pareto_chord_geometry()",
+      "id": "hybrid_network_vis_utils_plot_pareto_chord_geometry"
+    },
+    {
+      "label": "plot_sla_immunity_scaling()",
+      "file_type": "code",
+      "source_file": "vis_utils.py",
+      "source_location": "L66",
+      "community": 7,
+      "norm_label": "plot_sla_immunity_scaling()",
+      "id": "hybrid_network_vis_utils_plot_sla_immunity_scaling"
+    },
+    {
+      "label": "plot_pareto_front()",
+      "file_type": "code",
+      "source_file": "vis_utils.py",
+      "source_location": "L101",
+      "community": 7,
+      "norm_label": "plot_pareto_front()",
+      "id": "hybrid_network_vis_utils_plot_pareto_front"
+    },
+    {
+      "label": "plot_hardware_transition()",
+      "file_type": "code",
+      "source_file": "vis_utils.py",
+      "source_location": "L119",
+      "community": 7,
+      "norm_label": "plot_hardware_transition()",
+      "id": "hybrid_network_vis_utils_plot_hardware_transition"
+    },
+    {
+      "label": "plot_hero_gravity_map()",
+      "file_type": "code",
+      "source_file": "vis_utils.py",
+      "source_location": "L159",
+      "community": 7,
+      "norm_label": "plot_hero_gravity_map()",
+      "id": "hybrid_network_vis_utils_plot_hero_gravity_map"
+    },
+    {
+      "label": "plot_stress_heatmap()",
+      "file_type": "code",
+      "source_file": "vis_utils.py",
+      "source_location": "L203",
+      "community": 7,
+      "norm_label": "plot_stress_heatmap()",
+      "id": "hybrid_network_vis_utils_plot_stress_heatmap"
+    },
+    {
+      "label": "ACTO V: Aislamiento Geom\u00e9trico del Knee-Point (Distancia d_max)",
+      "file_type": "rationale",
+      "source_file": "vis_utils.py",
+      "source_location": "L28",
+      "community": 7,
+      "norm_label": "acto v: aislamiento geometrico del knee-point (distancia d_max)",
+      "id": "hybrid_network_vis_utils_rationale_28"
+    },
+    {
+      "label": "ACTO VI: Inmunidad del SLA y Escalado de CAPEX (Energ\u00eda)",
+      "file_type": "rationale",
+      "source_file": "vis_utils.py",
+      "source_location": "L67",
+      "community": 7,
+      "norm_label": "acto vi: inmunidad del sla y escalado de capex (energia)",
+      "id": "hybrid_network_vis_utils_rationale_67"
+    },
+    {
+      "label": "ACTO I: El Trade-off Multiobjetivo (Watts vs Delay)",
+      "file_type": "rationale",
+      "source_file": "vis_utils.py",
+      "source_location": "L102",
+      "community": 7,
+      "norm_label": "acto i: el trade-off multiobjetivo (watts vs delay)",
+      "id": "hybrid_network_vis_utils_rationale_102"
+    },
+    {
+      "label": "ACTO II: Transici\u00f3n de Hardware 100% Apilada",
+      "file_type": "rationale",
+      "source_file": "vis_utils.py",
+      "source_location": "L120",
+      "community": 7,
+      "norm_label": "acto ii: transicion de hardware 100% apilada",
+      "id": "hybrid_network_vis_utils_rationale_120"
+    },
+    {
+      "label": "ACTO III: Topolog\u00eda y Gravedad de los H\u00e9roes",
+      "file_type": "rationale",
+      "source_file": "vis_utils.py",
+      "source_location": "L160",
+      "community": 7,
+      "norm_label": "acto iii: topologia y gravedad de los heroes",
+      "id": "hybrid_network_vis_utils_rationale_160"
+    },
+    {
+      "label": "ACTO IV: Superficie de Sensibilidad (Heatmap)",
+      "file_type": "rationale",
+      "source_file": "vis_utils.py",
+      "source_location": "L204",
+      "community": 7,
+      "norm_label": "acto iv: superficie de sensibilidad (heatmap)",
+      "id": "hybrid_network_vis_utils_rationale_204"
+    },
+    {
+      "label": "green_models.py",
+      "file_type": "code",
+      "source_file": "green_models.py",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "green_models.py",
+      "id": "green_models_py"
+    },
+    {
+      "label": "SDNDevice",
+      "file_type": "code",
+      "source_file": "green_models.py",
+      "source_location": "L7",
+      "community": 2,
+      "norm_label": "sdndevice",
+      "id": "hybrid_network_green_models_sdndevice"
+    },
+    {
+      "label": "ZodiacFX",
+      "file_type": "code",
+      "source_file": "green_models.py",
+      "source_location": "L12",
+      "community": 2,
+      "norm_label": "zodiacfx",
+      "id": "hybrid_network_green_models_zodiacfx"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "green_models.py",
+      "source_location": "L26",
+      "community": 2,
+      "norm_label": ".__init__()",
+      "id": "hybrid_network_green_models_zodiacfx_init"
+    },
+    {
+      "label": ".get_base_power()",
+      "file_type": "code",
+      "source_file": "green_models.py",
+      "source_location": "L27",
+      "community": 2,
+      "norm_label": ".get_base_power()",
+      "id": "hybrid_network_green_models_zodiacfx_get_base_power"
+    },
+    {
+      "label": ".get_port_power()",
+      "file_type": "code",
+      "source_file": "green_models.py",
+      "source_location": "L28",
+      "community": 2,
+      "norm_label": ".get_port_power()",
+      "id": "hybrid_network_green_models_zodiacfx_get_port_power"
+    },
+    {
+      "label": ".get_capacity()",
+      "file_type": "code",
+      "source_file": "green_models.py",
+      "source_location": "L29",
+      "community": 2,
+      "norm_label": ".get_capacity()",
+      "id": "hybrid_network_green_models_zodiacfx_get_capacity"
+    },
+    {
+      "label": "NEC_PF5240",
+      "file_type": "code",
+      "source_file": "green_models.py",
+      "source_location": "L31",
+      "community": 2,
+      "norm_label": "nec_pf5240",
+      "id": "hybrid_network_green_models_nec_pf5240"
+    },
+    {
+      "label": "GreenNormalizer",
+      "file_type": "code",
+      "source_file": "green_models.py",
+      "source_location": "L55",
+      "community": 2,
+      "norm_label": "greennormalizer",
+      "id": "hybrid_network_green_models_greennormalizer"
+    },
+    {
+      "label": "get_max_power()",
+      "file_type": "code",
+      "source_file": "green_models.py",
+      "source_location": "L57",
+      "community": 2,
+      "norm_label": "get_max_power()",
+      "id": "hybrid_network_green_models_get_max_power"
+    },
+    {
+      "label": "get_worst_delay_threshold()",
+      "file_type": "code",
+      "source_file": "green_models.py",
+      "source_location": "L62",
+      "community": 2,
+      "norm_label": "get_worst_delay_threshold()",
+      "id": "hybrid_network_green_models_get_worst_delay_threshold"
+    },
+    {
+      "label": "green_models.py Refined Hardware Profiles based on official datasheets and exper",
+      "file_type": "rationale",
+      "source_file": "green_models.py",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "green_models.py refined hardware profiles based on official datasheets and exper",
+      "id": "hybrid_network_green_models_rationale_1"
+    },
+    {
+      "label": "Zodiac FX (Low-Power / IoT Grade)     Evidence: 120MHz CPU & 100Mbps ports",
+      "file_type": "rationale",
+      "source_file": "green_models.py",
+      "source_location": "L13",
+      "community": 2,
+      "norm_label": "zodiac fx (low-power / iot grade)     evidence: 120mhz cpu & 100mbps ports",
+      "id": "hybrid_network_green_models_rationale_13"
+    },
+    {
+      "label": "NEC PF 5240 (High-Performance / ASIC Grade)     Evidence: 131 Mpps Forwarding Ra",
+      "file_type": "rationale",
+      "source_file": "green_models.py",
+      "source_location": "L32",
+      "community": 2,
+      "norm_label": "nec pf 5240 (high-performance / asic grade)     evidence: 131 mpps forwarding ra",
+      "id": "hybrid_network_green_models_rationale_32"
+    },
+    {
+      "label": "El peor consumo posible: Un NEC con todos los puertos activos.",
+      "file_type": "rationale",
+      "source_file": "green_models.py",
+      "source_location": "L58",
+      "community": 19,
+      "norm_label": "el peor consumo posible: un nec con todos los puertos activos.",
+      "id": "hybrid_network_green_models_rationale_58"
+    },
+    {
+      "label": "Umbral de 'Delay Inaceptable' para normalizaci\u00f3n.         Si un paquete tarda m\u00e1",
+      "file_type": "rationale",
+      "source_file": "green_models.py",
+      "source_location": "L63",
+      "community": 20,
+      "norm_label": "umbral de 'delay inaceptable' para normalizacion.         si un paquete tarda ma",
+      "id": "hybrid_network_green_models_rationale_63"
+    },
+    {
+      "label": "Max_cs.py",
+      "file_type": "code",
+      "source_file": "Max_cs.py",
+      "source_location": "L1",
+      "community": 21,
+      "norm_label": "max_cs.py",
+      "id": "max_cs_py"
+    },
+    {
+      "label": "MCS.py",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": "L1",
+      "community": 10,
+      "norm_label": "mcs.py",
+      "id": "mcs_py"
+    },
+    {
+      "label": "get_config()",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": "L21",
+      "community": 10,
+      "norm_label": "get_config()",
+      "id": "hybrid_network_mcs_get_config"
+    },
+    {
+      "label": "get_active_topology()",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": "L47",
+      "community": 10,
+      "norm_label": "get_active_topology()",
+      "id": "hybrid_network_mcs_get_active_topology"
+    },
+    {
+      "label": "get_active_dataset()",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": "L53",
+      "community": 10,
+      "norm_label": "get_active_dataset()",
+      "id": "hybrid_network_mcs_get_active_dataset"
+    },
+    {
+      "label": "get_traffic_profile()",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": "L66",
+      "community": 10,
+      "norm_label": "get_traffic_profile()",
+      "id": "hybrid_network_mcs_get_traffic_profile"
+    },
+    {
+      "label": "get_affected_destinations()",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": "L85",
+      "community": 10,
+      "norm_label": "get_affected_destinations()",
+      "id": "hybrid_network_mcs_get_affected_destinations"
+    },
+    {
+      "label": "build_failure_dict()",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": "L99",
+      "community": 10,
+      "norm_label": "build_failure_dict()",
+      "id": "hybrid_network_mcs_build_failure_dict"
+    },
+    {
+      "label": "get_valid_candidates()",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": "L106",
+      "community": 10,
+      "norm_label": "get_valid_candidates()",
+      "id": "hybrid_network_mcs_get_valid_candidates"
+    },
+    {
+      "label": "get_pure_recovery_delay()",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": "L154",
+      "community": 0,
+      "norm_label": "get_pure_recovery_delay()",
+      "id": "hybrid_network_mcs_get_pure_recovery_delay"
+    },
+    {
+      "label": "best_green_placement()",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": "L281",
+      "community": 0,
+      "norm_label": "best_green_placement()",
+      "id": "hybrid_network_mcs_best_green_placement"
+    },
+    {
+      "label": "calculate_optimal_alpha()",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": "L409",
+      "community": 10,
+      "norm_label": "calculate_optimal_alpha()",
+      "id": "hybrid_network_mcs_calculate_optimal_alpha"
+    },
+    {
+      "label": "export_research_data_to_excel()",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": "L455",
+      "community": 10,
+      "norm_label": "export_research_data_to_excel()",
+      "id": "hybrid_network_mcs_export_research_data_to_excel"
+    },
+    {
+      "label": "Loads configuration from config.json. Supported keys:       - topology         :",
+      "file_type": "rationale",
+      "source_file": "MCS.py",
+      "source_location": "L22",
+      "community": 10,
+      "norm_label": "loads configuration from config.json. supported keys:       - topology         :",
+      "id": "hybrid_network_mcs_rationale_22"
+    },
+    {
+      "label": "Compute the recovery delay per failure, using:     - QNA superposition (Whitt 19",
+      "file_type": "rationale",
+      "source_file": "MCS.py",
+      "source_location": "L160",
+      "community": 0,
+      "norm_label": "compute the recovery delay per failure, using:     - qna superposition (whitt 19",
+      "id": "hybrid_network_mcs_rationale_160"
+    },
+    {
+      "label": "MCS1.py",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "mcs1.py",
+      "id": "mcs1_py"
+    },
+    {
+      "label": "get_config()",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L21",
+      "community": 0,
+      "norm_label": "get_config()",
+      "id": "hybrid_network_mcs1_get_config"
+    },
+    {
+      "label": "get_active_topology()",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L47",
+      "community": 0,
+      "norm_label": "get_active_topology()",
+      "id": "hybrid_network_mcs1_get_active_topology"
+    },
+    {
+      "label": "get_active_dataset()",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L53",
+      "community": 0,
+      "norm_label": "get_active_dataset()",
+      "id": "hybrid_network_mcs1_get_active_dataset"
+    },
+    {
+      "label": "get_traffic_profile()",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L66",
+      "community": 0,
+      "norm_label": "get_traffic_profile()",
+      "id": "hybrid_network_mcs1_get_traffic_profile"
+    },
+    {
+      "label": "get_affected_destinations()",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L85",
+      "community": 0,
+      "norm_label": "get_affected_destinations()",
+      "id": "hybrid_network_mcs1_get_affected_destinations"
+    },
+    {
+      "label": "build_failure_dict()",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L99",
+      "community": 0,
+      "norm_label": "build_failure_dict()",
+      "id": "hybrid_network_mcs1_build_failure_dict"
+    },
+    {
+      "label": "get_valid_candidates()",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L106",
+      "community": 0,
+      "norm_label": "get_valid_candidates()",
+      "id": "hybrid_network_mcs1_get_valid_candidates"
+    },
+    {
+      "label": "find_minimum_set()",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L134",
+      "community": 0,
+      "norm_label": "find_minimum_set()",
+      "id": "hybrid_network_mcs1_find_minimum_set"
+    },
+    {
+      "label": "get_pure_recovery_delay()",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L154",
+      "community": 0,
+      "norm_label": "get_pure_recovery_delay()",
+      "id": "hybrid_network_mcs1_get_pure_recovery_delay"
+    },
+    {
+      "label": "best_green_placement()",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L277",
+      "community": 0,
+      "norm_label": "best_green_placement()",
+      "id": "hybrid_network_mcs1_best_green_placement"
+    },
+    {
+      "label": "calculate_optimal_alpha()",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L401",
+      "community": 0,
+      "norm_label": "calculate_optimal_alpha()",
+      "id": "hybrid_network_mcs1_calculate_optimal_alpha"
+    },
+    {
+      "label": "export_research_data_to_excel()",
+      "file_type": "code",
+      "source_file": "MCS1.py",
+      "source_location": "L445",
+      "community": 0,
+      "norm_label": "export_research_data_to_excel()",
+      "id": "hybrid_network_mcs1_export_research_data_to_excel"
+    },
+    {
+      "label": "Loads configuration from config.json. Supported keys:       - topology         :",
+      "file_type": "rationale",
+      "source_file": "MCS1.py",
+      "source_location": "L22",
+      "community": 0,
+      "norm_label": "loads configuration from config.json. supported keys:       - topology         :",
+      "id": "hybrid_network_mcs1_rationale_22"
+    },
+    {
+      "label": "Compute the recovery delay per failure, using:     - QNA superposition (Whitt 19",
+      "file_type": "rationale",
+      "source_file": "MCS1.py",
+      "source_location": "L159",
+      "community": 0,
+      "norm_label": "compute the recovery delay per failure, using:     - qna superposition (whitt 19",
+      "id": "hybrid_network_mcs1_rationale_159"
+    },
+    {
+      "label": "service_coefficient.py",
+      "file_type": "code",
+      "source_file": "service_coefficient.py",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "service_coefficient.py",
+      "id": "service_coefficient_py"
+    },
+    {
+      "label": "compute_w_target_local()",
+      "file_type": "code",
+      "source_file": "service_coefficient.py",
+      "source_location": "L84",
+      "community": 0,
+      "norm_label": "compute_w_target_local()",
+      "id": "hybrid_network_service_coefficient_compute_w_target_local"
+    },
+    {
+      "label": "compute_cs2_max()",
+      "file_type": "code",
+      "source_file": "service_coefficient.py",
+      "source_location": "L107",
+      "community": 0,
+      "norm_label": "compute_cs2_max()",
+      "id": "hybrid_network_service_coefficient_compute_cs2_max"
+    },
+    {
+      "label": "is_hardware_viable()",
+      "file_type": "code",
+      "source_file": "service_coefficient.py",
+      "source_location": "L182",
+      "community": 0,
+      "norm_label": "is_hardware_viable()",
+      "id": "hybrid_network_service_coefficient_is_hardware_viable"
+    },
+    {
+      "label": "service_coefficient.py ======================  Derivation of the *maximum tolera",
+      "file_type": "rationale",
+      "source_file": "service_coefficient.py",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "service_coefficient.py ======================  derivation of the *maximum tolera",
+      "id": "hybrid_network_service_coefficient_rationale_1"
+    },
+    {
+      "label": "Compute the local queueing-delay budget at a hero node:          W_target_local",
+      "file_type": "rationale",
+      "source_file": "service_coefficient.py",
+      "source_location": "L86",
+      "community": 0,
+      "norm_label": "compute the local queueing-delay budget at a hero node:          w_target_local",
+      "id": "hybrid_network_service_coefficient_rationale_86"
+    },
+    {
+      "label": "Maximum tolerable C^2[S] for a switch given the operating point     and the SLA",
+      "file_type": "rationale",
+      "source_file": "service_coefficient.py",
+      "source_location": "L112",
+      "community": 0,
+      "norm_label": "maximum tolerable c^2[s] for a switch given the operating point     and the sla",
+      "id": "hybrid_network_service_coefficient_rationale_112"
+    },
+    {
+      "label": "Test whether a switch with measured C^2[S] = cs2_real meets the     derived tole",
+      "file_type": "rationale",
+      "source_file": "service_coefficient.py",
+      "source_location": "L183",
+      "community": 0,
+      "norm_label": "test whether a switch with measured c^2[s] = cs2_real meets the     derived tole",
+      "id": "hybrid_network_service_coefficient_rationale_183"
+    },
+    {
+      "label": "sndlib_loader.py",
+      "file_type": "code",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L1",
+      "community": 11,
+      "norm_label": "sndlib_loader.py",
+      "id": "sndlib_loader_py"
+    },
+    {
+      "label": "SNDLibXMLParser",
+      "file_type": "code",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L9",
+      "community": 11,
+      "norm_label": "sndlibxmlparser",
+      "id": "hybrid_network_sndlib_loader_sndlibxmlparser"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L10",
+      "community": 11,
+      "norm_label": ".__init__()",
+      "id": "hybrid_network_sndlib_loader_sndlibxmlparser_init"
+    },
+    {
+      "label": "._calculate_distance_km()",
+      "file_type": "code",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L16",
+      "community": 11,
+      "norm_label": "._calculate_distance_km()",
+      "id": "hybrid_network_sndlib_loader_sndlibxmlparser_calculate_distance_km"
+    },
+    {
+      "label": ".get_graph()",
+      "file_type": "code",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L28",
+      "community": 11,
+      "norm_label": ".get_graph()",
+      "id": "hybrid_network_sndlib_loader_sndlibxmlparser_get_graph"
+    },
+    {
+      "label": ".calculate_full_network_load()",
+      "file_type": "code",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L104",
+      "community": 11,
+      "norm_label": ".calculate_full_network_load()",
+      "id": "hybrid_network_sndlib_loader_sndlibxmlparser_calculate_full_network_load"
+    },
+    {
+      "label": ".get_peak_traffic_from_folder()",
+      "file_type": "code",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L196",
+      "community": 11,
+      "norm_label": ".get_peak_traffic_from_folder()",
+      "id": "hybrid_network_sndlib_loader_sndlibxmlparser_get_peak_traffic_from_folder"
+    },
+    {
+      "label": ".compute_per_flow_ca2_from_dataset()",
+      "file_type": "code",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L257",
+      "community": 11,
+      "norm_label": ".compute_per_flow_ca2_from_dataset()",
+      "id": "hybrid_network_sndlib_loader_sndlibxmlparser_compute_per_flow_ca2_from_dataset"
+    },
+    {
+      "label": "Estimate the per-flow squared coefficient of variation C^2[T]_i         from the",
+      "file_type": "rationale",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L262",
+      "community": 11,
+      "norm_label": "estimate the per-flow squared coefficient of variation c^2[t]_i         from the",
+      "id": "hybrid_network_sndlib_loader_rationale_262"
+    },
+    {
+      "label": "MCS.py",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L1",
+      "community": 3,
+      "norm_label": "mcs.py",
+      "id": "incoroporando_ryu_mcs_py"
+    },
+    {
+      "label": "get_config()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L18",
+      "community": 3,
+      "norm_label": "get_config()",
+      "id": "incoroporando_ryu_mcs_get_config"
+    },
+    {
+      "label": "get_active_topology()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L25",
+      "community": 3,
+      "norm_label": "get_active_topology()",
+      "id": "incoroporando_ryu_mcs_get_active_topology"
+    },
+    {
+      "label": "get_active_dataset()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L31",
+      "community": 3,
+      "norm_label": "get_active_dataset()",
+      "id": "incoroporando_ryu_mcs_get_active_dataset"
+    },
+    {
+      "label": "get_traffic_profile()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L49",
+      "community": 3,
+      "norm_label": "get_traffic_profile()",
+      "id": "incoroporando_ryu_mcs_get_traffic_profile"
+    },
+    {
+      "label": "assign_green_weights()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L72",
+      "community": 2,
+      "norm_label": "assign_green_weights()",
+      "id": "incoroporando_ryu_mcs_assign_green_weights"
+    },
+    {
+      "label": "get_affected_destinations()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L125",
+      "community": 3,
+      "norm_label": "get_affected_destinations()",
+      "id": "incoroporando_ryu_mcs_get_affected_destinations"
+    },
+    {
+      "label": "build_failure_dict()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L139",
+      "community": 3,
+      "norm_label": "build_failure_dict()",
+      "id": "incoroporando_ryu_mcs_build_failure_dict"
+    },
+    {
+      "label": "get_valid_candidates()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L146",
+      "community": 3,
+      "norm_label": "get_valid_candidates()",
+      "id": "incoroporando_ryu_mcs_get_valid_candidates"
+    },
+    {
+      "label": "find_minimum_set()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L176",
+      "community": 3,
+      "norm_label": "find_minimum_set()",
+      "id": "incoroporando_ryu_mcs_find_minimum_set"
+    },
+    {
+      "label": "get_pure_recovery_delay()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L197",
+      "community": 3,
+      "norm_label": "get_pure_recovery_delay()",
+      "id": "incoroporando_ryu_mcs_get_pure_recovery_delay"
+    },
+    {
+      "label": "best_green_placement()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L259",
+      "community": 3,
+      "norm_label": "best_green_placement()",
+      "id": "incoroporando_ryu_mcs_best_green_placement"
+    },
+    {
+      "label": "get_path_score()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L305",
+      "community": 3,
+      "norm_label": "get_path_score()",
+      "id": "incoroporando_ryu_mcs_get_path_score"
+    },
+    {
+      "label": "recovery_path()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L337",
+      "community": 3,
+      "norm_label": "recovery_path()",
+      "id": "incoroporando_ryu_mcs_recovery_path"
+    },
+    {
+      "label": "calculate_optimal_alpha()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L380",
+      "community": 3,
+      "norm_label": "calculate_optimal_alpha()",
+      "id": "incoroporando_ryu_mcs_calculate_optimal_alpha"
+    },
+    {
+      "label": "export_research_data_to_excel()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L420",
+      "community": 3,
+      "norm_label": "export_research_data_to_excel()",
+      "id": "incoroporando_ryu_mcs_export_research_data_to_excel"
+    },
+    {
+      "label": "Extrae el tr\u00e1fico base (Nodos y Enlaces) y le inyecta el realismo de las micro-r",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L50",
+      "community": 3,
+      "norm_label": "extrae el trafico base (nodos y enlaces) y le inyecta el realismo de las micro-r",
+      "id": "incoroporando_ryu_mcs_rationale_50"
+    },
+    {
+      "label": "Funci\u00f3n de API para Mininet/Ryu.     [NOTA DE INVESTIGACI\u00d3N: Ryu generalmente no",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L338",
+      "community": 3,
+      "norm_label": "funcion de api para mininet/ryu.     [nota de investigacion: ryu generalmente no",
+      "id": "incoroporando_ryu_mcs_rationale_338"
+    },
+    {
+      "label": "MCST.py",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L1",
+      "community": 1,
+      "norm_label": "mcst.py",
+      "id": "incoroporando_ryu_mcst_py"
+    },
+    {
+      "label": "get_config()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L15",
+      "community": 1,
+      "norm_label": "get_config()",
+      "id": "incoroporando_ryu_mcst_get_config"
+    },
+    {
+      "label": "get_active_topology()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L22",
+      "community": 1,
+      "norm_label": "get_active_topology()",
+      "id": "incoroporando_ryu_mcst_get_active_topology"
+    },
+    {
+      "label": "get_active_dataset()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L28",
+      "community": 1,
+      "norm_label": "get_active_dataset()",
+      "id": "incoroporando_ryu_mcst_get_active_dataset"
+    },
+    {
+      "label": "get_traffic_profile()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L35",
+      "community": 1,
+      "norm_label": "get_traffic_profile()",
+      "id": "incoroporando_ryu_mcst_get_traffic_profile"
+    },
+    {
+      "label": "assign_green_weights()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L56",
+      "community": 2,
+      "norm_label": "assign_green_weights()",
+      "id": "incoroporando_ryu_mcst_assign_green_weights"
+    },
+    {
+      "label": "get_affected_destinations()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L153",
+      "community": 1,
+      "norm_label": "get_affected_destinations()",
+      "id": "incoroporando_ryu_mcst_get_affected_destinations"
+    },
+    {
+      "label": "build_failure_dict()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L174",
+      "community": 1,
+      "norm_label": "build_failure_dict()",
+      "id": "incoroporando_ryu_mcst_build_failure_dict"
+    },
+    {
+      "label": "get_valid_candidates()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L187",
+      "community": 1,
+      "norm_label": "get_valid_candidates()",
+      "id": "incoroporando_ryu_mcst_get_valid_candidates"
+    },
+    {
+      "label": "find_minimum_set()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L229",
+      "community": 1,
+      "norm_label": "find_minimum_set()",
+      "id": "incoroporando_ryu_mcst_find_minimum_set"
+    },
+    {
+      "label": "get_pure_recovery_delay()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L250",
+      "community": 1,
+      "norm_label": "get_pure_recovery_delay()",
+      "id": "incoroporando_ryu_mcst_get_pure_recovery_delay"
+    },
+    {
+      "label": "best_green_placement()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L304",
+      "community": 1,
+      "norm_label": "best_green_placement()",
+      "id": "incoroporando_ryu_mcst_best_green_placement"
+    },
+    {
+      "label": "get_path_score()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L341",
+      "community": 1,
+      "norm_label": "get_path_score()",
+      "id": "incoroporando_ryu_mcst_get_path_score"
+    },
+    {
+      "label": "recovery_path()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L385",
+      "community": 1,
+      "norm_label": "recovery_path()",
+      "id": "incoroporando_ryu_mcst_recovery_path"
+    },
+    {
+      "label": "calculate_optimal_alpha()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L430",
+      "community": 1,
+      "norm_label": "calculate_optimal_alpha()",
+      "id": "incoroporando_ryu_mcst_calculate_optimal_alpha"
+    },
+    {
+      "label": "export_research_data_to_excel()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L479",
+      "community": 1,
+      "norm_label": "export_research_data_to_excel()",
+      "id": "incoroporando_ryu_mcst_export_research_data_to_excel"
+    },
+    {
+      "label": "Extrae el tr\u00e1fico base y le inyecta el realismo de las micro-r\u00e1fagas (PAR).",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L37",
+      "community": 1,
+      "norm_label": "extrae el trafico base y le inyecta el realismo de las micro-rafagas (par).",
+      "id": "incoroporando_ryu_mcst_rationale_37"
+    },
+    {
+      "label": "Descubre qu\u00e9 nodos destino quedan afectados si el enlace (u, v) se corta.     Un",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L154",
+      "community": 1,
+      "norm_label": "descubre que nodos destino quedan afectados si el enlace (u, v) se corta.     un",
+      "id": "incoroporando_ryu_mcst_rationale_154"
+    },
+    {
+      "label": "Construye un mapa O(E) de cada cable de fibra y a qui\u00e9n deja sin internet si se",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L175",
+      "community": 1,
+      "norm_label": "construye un mapa o(e) de cada cable de fibra y a quien deja sin internet si se",
+      "id": "incoroporando_ryu_mcst_rationale_175"
+    },
+    {
+      "label": "Encuentra los 'H\u00e9roes' (candidatos) v\u00e1lidos para cada falla.     Un h\u00e9roe es v\u00e1l",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L188",
+      "community": 1,
+      "norm_label": "encuentra los 'heroes' (candidatos) validos para cada falla.     un heroe es val",
+      "id": "incoroporando_ryu_mcst_rationale_188"
+    },
+    {
+      "label": "Evaluaci\u00f3n de Retardo Real post-falla usando Kingman (G/G/1).",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L251",
+      "community": 1,
+      "norm_label": "evaluacion de retardo real post-falla usando kingman (g/g/1).",
+      "id": "incoroporando_ryu_mcst_rationale_251"
+    },
+    {
+      "label": "Elige al ganador cruzando Watts Reales vs Milisegundos Reales.",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L305",
+      "community": 1,
+      "norm_label": "elige al ganador cruzando watts reales vs milisegundos reales.",
+      "id": "incoroporando_ryu_mcst_rationale_305"
+    },
+    {
+      "label": "Ruta guiada por 'score' h\u00edbrido (Alpha).     DEVUELVE EL SCORE (Para que Alpha d",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L342",
+      "community": 1,
+      "norm_label": "ruta guiada por 'score' hibrido (alpha).     devuelve el score (para que alpha d",
+      "id": "incoroporando_ryu_mcst_rationale_342"
+    },
+    {
+      "label": "Funci\u00f3n de API para Mininet/Ryu: Retorna (heroes, failover_map, grafo).",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L386",
+      "community": 1,
+      "norm_label": "funcion de api para mininet/ryu: retorna (heroes, failover_map, grafo).",
+      "id": "incoroporando_ryu_mcst_rationale_386"
+    },
+    {
+      "label": "Simulaci\u00f3n de Pre-Vuelo: Detecta matem\u00e1ticamente el punto de inflexi\u00f3n     (Knee",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L431",
+      "community": 1,
+      "norm_label": "simulacion de pre-vuelo: detecta matematicamente el punto de inflexion     (knee",
+      "id": "incoroporando_ryu_mcst_rationale_431"
+    },
+    {
+      "label": "Genera un reporte cient\u00edfico de alta resoluci\u00f3n en Excel.     Analiza la sensibi",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L480",
+      "community": 1,
+      "norm_label": "genera un reporte cientifico de alta resolucion en excel.     analiza la sensibi",
+      "id": "incoroporando_ryu_mcst_rationale_480"
+    },
+    {
+      "label": "run_mn.py",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L1",
+      "community": 6,
+      "norm_label": "run_mn.py",
+      "id": "incoroporando_ryu_run_mn_py"
+    },
+    {
+      "label": "MyTopology",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L20",
+      "community": 6,
+      "norm_label": "mytopology",
+      "id": "incoroporando_ryu_run_mn_mytopology"
+    },
+    {
+      "label": "Topo",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "community": 6,
+      "norm_label": "topo",
+      "id": "topo"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L21",
+      "community": 6,
+      "norm_label": ".__init__()",
+      "id": "incoroporando_ryu_run_mn_mytopology_init"
+    },
+    {
+      "label": "check_flow_rules()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L62",
+      "community": 6,
+      "norm_label": "check_flow_rules()",
+      "id": "incoroporando_ryu_run_mn_check_flow_rules"
+    },
+    {
+      "label": "Recibe el Grafo G como argumento para no recalcular recovery_path",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L22",
+      "community": 6,
+      "norm_label": "recibe el grafo g como argumento para no recalcular recovery_path",
+      "id": "incoroporando_ryu_run_mn_rationale_22"
+    },
+    {
+      "label": "ryu.py",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L1",
+      "community": 8,
+      "norm_label": "ryu.py",
+      "id": "incoroporando_ryu_ryu_py"
+    },
+    {
+      "label": "MCS",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L22",
+      "community": 8,
+      "norm_label": "mcs",
+      "id": "incoroporando_ryu_ryu_mcs"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L24",
+      "community": 8,
+      "norm_label": ".__init__()",
+      "id": "incoroporando_ryu_ryu_mcs_init"
+    },
+    {
+      "label": ".get_name()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L51",
+      "community": 8,
+      "norm_label": ".get_name()",
+      "id": "incoroporando_ryu_ryu_mcs_get_name"
+    },
+    {
+      "label": ".log_with_timestamp()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L55",
+      "community": 8,
+      "norm_label": ".log_with_timestamp()",
+      "id": "incoroporando_ryu_ryu_mcs_log_with_timestamp"
+    },
+    {
+      "label": "get_topology_data()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L61",
+      "community": 8,
+      "norm_label": "get_topology_data()",
+      "id": "incoroporando_ryu_ryu_get_topology_data"
+    },
+    {
+      "label": "switch_features_handler()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L110",
+      "community": 8,
+      "norm_label": "switch_features_handler()",
+      "id": "incoroporando_ryu_ryu_switch_features_handler"
+    },
+    {
+      "label": "_packet_in_handler()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L147",
+      "community": 8,
+      "norm_label": "_packet_in_handler()",
+      "id": "incoroporando_ryu_ryu_packet_in_handler"
+    },
+    {
+      "label": ".request_all_flow_stats()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L218",
+      "community": 8,
+      "norm_label": ".request_all_flow_stats()",
+      "id": "incoroporando_ryu_ryu_mcs_request_all_flow_stats"
+    },
+    {
+      "label": "flow_stats_reply_handler()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L227",
+      "community": 8,
+      "norm_label": "flow_stats_reply_handler()",
+      "id": "incoroporando_ryu_ryu_flow_stats_reply_handler"
+    },
+    {
+      "label": "link_delete_handler()",
+      "file_type": "code",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L248",
+      "community": 8,
+      "norm_label": "link_delete_handler()",
+      "id": "incoroporando_ryu_ryu_link_delete_handler"
+    },
+    {
+      "label": "Obtiene el nombre real desde el mapa generado por el XML.",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L52",
+      "community": 8,
+      "norm_label": "obtiene el nombre real desde el mapa generado por el xml.",
+      "id": "incoroporando_ryu_ryu_rationale_52"
+    },
+    {
+      "label": "Pide el conteo de reglas a todos los switches conectados.",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L219",
+      "community": 8,
+      "norm_label": "pide el conteo de reglas a todos los switches conectados.",
+      "id": "incoroporando_ryu_ryu_rationale_219"
+    },
+    {
+      "label": "Recibe la respuesta del switch y cuenta las reglas.",
+      "file_type": "rationale",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L228",
+      "community": 22,
+      "norm_label": "recibe la respuesta del switch y cuenta las reglas.",
+      "id": "incoroporando_ryu_ryu_rationale_228"
+    },
+    {
+      "label": "Stress Heatmap (Activity 4)",
+      "file_type": "image",
+      "source_file": "Q1_Figures/Q1_Act4_StressHeatmap.png",
+      "id": "q1_act4_stressheatmap_image",
+      "community": 15,
+      "norm_label": "stress heatmap (activity 4)"
+    },
+    {
+      "label": "Pareto Geometry (Activity 5)",
+      "file_type": "image",
+      "source_file": "Q1_Figures/Q1_Act5_ParetoGeometry.png",
+      "id": "q1_act5_paretogeometry_image",
+      "community": 15,
+      "norm_label": "pareto geometry (activity 5)"
+    },
+    {
+      "label": "SLA Immunity (Activity 6)",
+      "file_type": "image",
+      "source_file": "Q1_Figures/Q1_Act6_SLA_Immunity.png",
+      "id": "q1_act6_sla_immunity_image",
+      "community": 18,
+      "norm_label": "sla immunity (activity 6)"
+    },
+    {
+      "label": "Abilene Network Topology",
+      "file_type": "image",
+      "source_file": "images/AbileneTopo.png",
+      "id": "abilenetopo_image",
+      "community": 15,
+      "norm_label": "abilene network topology"
+    },
+    {
+      "label": "Abilene Network",
+      "file_type": "concept",
+      "source_file": "images/AbileneTopo.png",
+      "id": "abilene_network",
+      "community": 15,
+      "norm_label": "abilene network"
+    },
+    {
+      "label": "Service Level Agreement (SLA) Management",
+      "file_type": "concept",
+      "source_file": "Q1_Figures/Q1_Act6_SLA_Immunity.png",
+      "id": "sla_management",
+      "community": 18,
+      "norm_label": "service level agreement (sla) management"
+    },
+    {
+      "label": "Pareto Optimization",
+      "file_type": "concept",
+      "source_file": "Q1_Figures/Q1_Act5_ParetoGeometry.png",
+      "id": "pareto_optimization",
+      "community": 15,
+      "norm_label": "pareto optimization"
+    },
+    {
+      "label": "affected_destinations",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "mcs_affected_destinations",
+      "community": 6,
+      "norm_label": "affected_destinations"
+    },
+    {
+      "label": "candidates",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "mcs_candidates",
+      "community": 6,
+      "norm_label": "candidates"
+    },
+    {
+      "label": "find_minimum_set",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "mcs_find_minimum_set",
+      "community": 6,
+      "norm_label": "find_minimum_set"
+    },
+    {
+      "label": "best_candidate",
+      "file_type": "code",
+      "source_file": "MCS.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "mcs_best_candidate",
+      "community": 17,
+      "norm_label": "best_candidate"
+    },
+    {
+      "label": "Abilene Topology",
+      "file_type": "code",
+      "source_file": "abilene_topo.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "abilene_topo_abilene",
+      "community": 6,
+      "norm_label": "abilene topology"
+    },
+    {
+      "label": "Ryu Controller",
+      "file_type": "code",
+      "source_file": "ryu_controller.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "ryu_controller_ryu_app",
+      "community": 6,
+      "norm_label": "ryu controller"
+    },
+    {
+      "label": "run_network.py",
+      "file_type": "code",
+      "source_file": "run_network.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "run_network_mininet_script",
+      "community": 6,
+      "norm_label": "run_network.py"
+    },
+    {
+      "label": "Minimum Candidate Selection Algorithm for Hybrid IP/SDN Networks With Single Link Failures",
+      "file_type": "paper",
+      "source_file": "Papers/1. Minimum_Candidate_Selection_Algorithm_for_Hybrid_IP_SDN_Networks_With_Single_Link_Failures.pdf",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "Navya Vuppalapati, T.G. Venkatesh",
+      "contributor": null,
+      "id": "vuppalapati2022_paper",
+      "community": 6,
+      "norm_label": "minimum candidate selection algorithm for hybrid ip/sdn networks with single link failures"
+    },
+    {
+      "label": "Minimum Candidate Selection (MCS) Algorithm",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "concept_mcs_algorithm",
+      "community": 6,
+      "norm_label": "minimum candidate selection (mcs) algorithm"
+    },
+    {
+      "label": "Average Repair Path Length (ARPL)",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "concept_arpl",
+      "community": 17,
+      "norm_label": "average repair path length (arpl)"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sndlib_loadert_py",
+      "target": "hybrid_network_sndlib_loadert_sndlibxmlparser"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loadert_sndlibxmlparser",
+      "target": "hybrid_network_sndlib_loadert_sndlibxmlparser_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loadert_sndlibxmlparser",
+      "target": "hybrid_network_sndlib_loadert_sndlibxmlparser_calculate_distance_km"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loadert_sndlibxmlparser",
+      "target": "hybrid_network_sndlib_loadert_sndlibxmlparser_get_graph"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L124",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loadert_sndlibxmlparser",
+      "target": "hybrid_network_sndlib_loadert_sndlibxmlparser_calculate_full_network_load"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L200",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loadert_sndlibxmlparser",
+      "target": "hybrid_network_sndlib_loadert_sndlibxmlparser_get_peak_traffic_from_folder"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L98",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loadert_sndlibxmlparser_get_graph",
+      "target": "hybrid_network_sndlib_loadert_sndlibxmlparser_calculate_distance_km"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L212",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loadert_sndlibxmlparser_get_peak_traffic_from_folder",
+      "target": "hybrid_network_sndlib_loadert_sndlibxmlparser_calculate_full_network_load"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loaderT.py",
+      "source_location": "L125",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loadert_rationale_125",
+      "target": "hybrid_network_sndlib_loadert_sndlibxmlparser_calculate_full_network_load"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_get_config"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_get_active_topology"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_get_active_dataset"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_get_traffic_profile"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_assign_green_weights"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L116",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_get_affected_destinations"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L130",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_build_failure_dict"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L137",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_get_valid_candidates"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L167",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_find_minimum_set"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L188",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_get_pure_recovery_delay"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L260",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_best_green_placement"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L304",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_get_path_score"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L336",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_recovery_path"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L374",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_calculate_optimal_alpha"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L411",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "1_py",
+      "target": "hybrid_network_1_export_research_data_to_excel"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_get_active_topology",
+      "target": "hybrid_network_1_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_get_active_dataset",
+      "target": "hybrid_network_1_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L341",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_recovery_path",
+      "target": "hybrid_network_1_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L337",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_recovery_path",
+      "target": "hybrid_network_1_get_active_topology"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L346",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_recovery_path",
+      "target": "hybrid_network_1_get_traffic_profile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L438",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_export_research_data_to_excel",
+      "target": "hybrid_network_1_get_traffic_profile"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_rationale_44",
+      "target": "hybrid_network_1_get_traffic_profile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L356",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_recovery_path",
+      "target": "hybrid_network_1_assign_green_weights"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "1.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "hybrid_network_1_assign_green_weights",
+      "target": "hybrid_network_green_models_zodiacfx"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "1.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "hybrid_network_1_assign_green_weights",
+      "target": "hybrid_network_green_models_nec_pf5240"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L133",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_build_failure_dict",
+      "target": "hybrid_network_1_get_affected_destinations"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L350",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_recovery_path",
+      "target": "hybrid_network_1_build_failure_dict"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L351",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_recovery_path",
+      "target": "hybrid_network_1_get_valid_candidates"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L352",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_recovery_path",
+      "target": "hybrid_network_1_find_minimum_set"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L279",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_best_green_placement",
+      "target": "hybrid_network_1_get_pure_recovery_delay"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L354",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_recovery_path",
+      "target": "hybrid_network_1_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L379",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_calculate_optimal_alpha",
+      "target": "hybrid_network_1_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L447",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_export_research_data_to_excel",
+      "target": "hybrid_network_1_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L365",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_recovery_path",
+      "target": "hybrid_network_1_get_path_score"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "1.py",
+      "source_location": "L444",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_1_export_research_data_to_excel",
+      "target": "hybrid_network_1_calculate_optimal_alpha"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L149",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "arrival_coefficient_py",
+      "target": "hybrid_network_arrival_coefficient_collect_node_flows"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L163",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "arrival_coefficient_py",
+      "target": "hybrid_network_arrival_coefficient_compute_node_ca2"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L236",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "arrival_coefficient_py",
+      "target": "hybrid_network_arrival_coefficient_compute_node_ca2_from_topology"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_arrival_coefficient_rationale_1",
+      "target": "arrival_coefficient_py"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L252",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_arrival_coefficient_compute_node_ca2_from_topology",
+      "target": "hybrid_network_arrival_coefficient_collect_node_flows"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_arrival_coefficient_rationale_82",
+      "target": "hybrid_network_arrival_coefficient_collect_node_flows"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L154",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_arrival_coefficient_rationale_154",
+      "target": "hybrid_network_arrival_coefficient_collect_node_flows"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L256",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_arrival_coefficient_compute_node_ca2_from_topology",
+      "target": "hybrid_network_arrival_coefficient_compute_node_ca2"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L167",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_arrival_coefficient_rationale_167",
+      "target": "hybrid_network_arrival_coefficient_compute_node_ca2"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "arrival_coefficient.py",
+      "source_location": "L244",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_arrival_coefficient_rationale_244",
+      "target": "hybrid_network_arrival_coefficient_compute_node_ca2_from_topology"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "MCS.py",
+      "source_location": "L226",
+      "weight": 1.0,
+      "source": "hybrid_network_mcs_get_pure_recovery_delay",
+      "target": "hybrid_network_arrival_coefficient_compute_node_ca2_from_topology"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "MCS.py",
+      "source_location": "L321",
+      "weight": 1.0,
+      "source": "hybrid_network_mcs_best_green_placement",
+      "target": "hybrid_network_arrival_coefficient_compute_node_ca2_from_topology"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "MCS1.py",
+      "source_location": "L223",
+      "weight": 1.0,
+      "source": "hybrid_network_mcs1_get_pure_recovery_delay",
+      "target": "hybrid_network_arrival_coefficient_compute_node_ca2_from_topology"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "MCS1.py",
+      "source_location": "L315",
+      "weight": 1.0,
+      "source": "hybrid_network_mcs1_best_green_placement",
+      "target": "hybrid_network_arrival_coefficient_compute_node_ca2_from_topology"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "config.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "config_json",
+      "target": "hybrid_network_config_topology"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "config.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "config_json",
+      "target": "hybrid_network_config_dataset"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "config.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "config_json",
+      "target": "hybrid_network_config_sla_total_ms"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "config.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "config_json",
+      "target": "hybrid_network_config_sla_percentile"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "cs.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "cs_py",
+      "target": "hybrid_network_cs_softwareswitchjittermodel"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "cs.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_cs_softwareswitchjittermodel",
+      "target": "hybrid_network_cs_softwareswitchjittermodel_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "cs.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_cs_softwareswitchjittermodel",
+      "target": "hybrid_network_cs_softwareswitchjittermodel_get_dynamic_cs2"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "cs.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_cs_rationale_5",
+      "target": "hybrid_network_cs_softwareswitchjittermodel"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "cs.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_cs_rationale_30",
+      "target": "hybrid_network_cs_softwareswitchjittermodel_get_dynamic_cs2"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "CS_zodiac.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_cs_rationale_5",
+      "target": "hybrid_network_cs_zodiac_softwareswitchjittermodel"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CS_zodiac.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "cs_zodiac_py",
+      "target": "hybrid_network_cs_zodiac_softwareswitchjittermodel"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "CS_zodiac.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_cs_zodiac_softwareswitchjittermodel",
+      "target": "hybrid_network_cs_zodiac_softwareswitchjittermodel_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "CS_zodiac.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_cs_zodiac_softwareswitchjittermodel",
+      "target": "hybrid_network_cs_zodiac_softwareswitchjittermodel_get_dynamic_cs2"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "CS_zodiac.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_cs_zodiac_rationale_31",
+      "target": "hybrid_network_cs_zodiac_softwareswitchjittermodel_get_dynamic_cs2"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "get_graph.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "get_graph_py",
+      "target": "hybrid_network_get_graph_generate_q1_visuals"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "get_graph.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_get_graph_rationale_19",
+      "target": "hybrid_network_get_graph_generate_q1_visuals"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "topology_py",
+      "target": "hybrid_network_topology_geant"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "topology_py",
+      "target": "hybrid_network_topology_abilene"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L107",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "topology_py",
+      "target": "hybrid_network_topology_wheeltopo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L148",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "topology_py",
+      "target": "hybrid_network_topology_grid30_multilevel"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L202",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "topology_py",
+      "target": "hybrid_network_topology_mesh30_resilient"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_geant",
+      "target": "hybrid_network_topology_geant_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_geant",
+      "target": "hybrid_network_topology_geant_build"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_geant",
+      "target": "hybrid_network_topology_geant_get_graph"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L61",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_abilene",
+      "target": "hybrid_network_topology_geant_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L108",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_wheeltopo",
+      "target": "hybrid_network_topology_geant_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L149",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_grid30_multilevel",
+      "target": "hybrid_network_topology_geant_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L203",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_mesh30_resilient",
+      "target": "hybrid_network_topology_geant_init"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_geant_init",
+      "target": "hybrid_network_topology_geant_build"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_abilene",
+      "target": "hybrid_network_topology_geant_build"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L96",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_abilene",
+      "target": "hybrid_network_topology_geant_get_graph"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L112",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_wheeltopo",
+      "target": "hybrid_network_topology_geant_get_graph"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L152",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_grid30_multilevel",
+      "target": "hybrid_network_topology_geant_get_graph"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "topology.py",
+      "source_location": "L206",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_topology_mesh30_resilient",
+      "target": "hybrid_network_topology_geant_get_graph"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "traffic_injector_py",
+      "target": "hybrid_network_traffic_injectoor_trafficinjector_init"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_traffic_injectoor_rationale_12",
+      "target": "hybrid_network_traffic_injectoor_trafficinjector_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "traffic_injector_py",
+      "target": "hybrid_network_traffic_injectoor_trafficinjector_parse"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L156",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_traffic_injectoor_trafficinjector_parse_xml_raw",
+      "target": "hybrid_network_traffic_injectoor_trafficinjector_parse"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_traffic_injectoor_trafficinjector_parse",
+      "target": "hybrid_network_traffic_injectoor_trafficinjector_pandas_validation_pipeline"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_traffic_injectoor_rationale_34",
+      "target": "hybrid_network_traffic_injectoor_trafficinjector_parse"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "traffic_injector_py",
+      "target": "hybrid_network_traffic_injectoor_trafficinjector_inject_traffic"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_traffic_injectoor_rationale_50",
+      "target": "hybrid_network_traffic_injectoor_trafficinjector_inject_traffic"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L100",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "traffic_injector_py",
+      "target": "hybrid_network_traffic_injectoor_trafficinjector_pandas_validation_pipeline"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injectoor.py",
+      "source_location": "L153",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "traffic_injector_py",
+      "target": "hybrid_network_traffic_injectoor_trafficinjector_parse_xml_raw"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injector.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "traffic_injector_py",
+      "target": "hybrid_network_traffic_injector_trafficinjector_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injector.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "traffic_injector_py",
+      "target": "hybrid_network_traffic_injector_trafficinjector_parse"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injector.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "traffic_injector_py",
+      "target": "hybrid_network_traffic_injector_trafficinjector_inject_traffic"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injector.py",
+      "source_location": "L169",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "traffic_injector_py",
+      "target": "hybrid_network_traffic_injector_trafficinjector_pandas_validation_pipeline"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injector.py",
+      "source_location": "L182",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "traffic_injector_py",
+      "target": "hybrid_network_traffic_injector_trafficinjector_parse_xml_raw"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L13",
+      "weight": 0.8,
+      "confidence_score": 0.5,
+      "source": "incoroporando_ryu_run_mn_mytopology",
+      "target": "traffic_injector_py"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injector.py",
+      "source_location": "L185",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_traffic_injector_trafficinjector_parse_xml_raw",
+      "target": "hybrid_network_traffic_injector_trafficinjector_parse"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "traffic_injector.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_traffic_injector_trafficinjector_parse",
+      "target": "hybrid_network_traffic_injector_trafficinjector_pandas_validation_pipeline"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vis_utils.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "vis_utils_py",
+      "target": "hybrid_network_vis_utils_plot_pareto_chord_geometry"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vis_utils.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "vis_utils_py",
+      "target": "hybrid_network_vis_utils_plot_sla_immunity_scaling"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vis_utils.py",
+      "source_location": "L101",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "vis_utils_py",
+      "target": "hybrid_network_vis_utils_plot_pareto_front"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vis_utils.py",
+      "source_location": "L119",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "vis_utils_py",
+      "target": "hybrid_network_vis_utils_plot_hardware_transition"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vis_utils.py",
+      "source_location": "L159",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "vis_utils_py",
+      "target": "hybrid_network_vis_utils_plot_hero_gravity_map"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vis_utils.py",
+      "source_location": "L203",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "vis_utils_py",
+      "target": "hybrid_network_vis_utils_plot_stress_heatmap"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "vis_utils.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_vis_utils_rationale_28",
+      "target": "hybrid_network_vis_utils_plot_pareto_chord_geometry"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "vis_utils.py",
+      "source_location": "L67",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_vis_utils_rationale_67",
+      "target": "hybrid_network_vis_utils_plot_sla_immunity_scaling"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "vis_utils.py",
+      "source_location": "L102",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_vis_utils_rationale_102",
+      "target": "hybrid_network_vis_utils_plot_pareto_front"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "vis_utils.py",
+      "source_location": "L120",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_vis_utils_rationale_120",
+      "target": "hybrid_network_vis_utils_plot_hardware_transition"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "vis_utils.py",
+      "source_location": "L160",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_vis_utils_rationale_160",
+      "target": "hybrid_network_vis_utils_plot_hero_gravity_map"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "vis_utils.py",
+      "source_location": "L204",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_vis_utils_rationale_204",
+      "target": "hybrid_network_vis_utils_plot_stress_heatmap"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "green_models_py",
+      "target": "hybrid_network_green_models_sdndevice"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "green_models_py",
+      "target": "hybrid_network_green_models_zodiacfx"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "green_models_py",
+      "target": "hybrid_network_green_models_nec_pf5240"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "green_models_py",
+      "target": "hybrid_network_green_models_greennormalizer"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "green_models_py",
+      "target": "hybrid_network_green_models_get_max_power"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "green_models_py",
+      "target": "hybrid_network_green_models_get_worst_delay_threshold"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_rationale_1",
+      "target": "green_models_py"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_sdndevice",
+      "target": "hybrid_network_green_models_zodiacfx_get_base_power"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_sdndevice",
+      "target": "hybrid_network_green_models_zodiacfx_get_port_power"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_sdndevice",
+      "target": "hybrid_network_green_models_zodiacfx_get_capacity"
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_zodiacfx",
+      "target": "hybrid_network_green_models_sdndevice"
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_nec_pf5240",
+      "target": "hybrid_network_green_models_sdndevice"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_zodiacfx",
+      "target": "hybrid_network_green_models_zodiacfx_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_zodiacfx",
+      "target": "hybrid_network_green_models_zodiacfx_get_base_power"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_zodiacfx",
+      "target": "hybrid_network_green_models_zodiacfx_get_port_power"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_zodiacfx",
+      "target": "hybrid_network_green_models_zodiacfx_get_capacity"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_rationale_13",
+      "target": "hybrid_network_green_models_zodiacfx"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "incoroporando_ryu_mcs_assign_green_weights",
+      "target": "hybrid_network_green_models_zodiacfx"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "incoroporando_ryu_mcst_assign_green_weights",
+      "target": "hybrid_network_green_models_zodiacfx"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_nec_pf5240",
+      "target": "hybrid_network_green_models_zodiacfx_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_nec_pf5240",
+      "target": "hybrid_network_green_models_zodiacfx_get_base_power"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_nec_pf5240",
+      "target": "hybrid_network_green_models_zodiacfx_get_port_power"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_nec_pf5240",
+      "target": "hybrid_network_green_models_zodiacfx_get_capacity"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "green_models.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_green_models_rationale_32",
+      "target": "hybrid_network_green_models_nec_pf5240"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "incoroporando_ryu_mcs_assign_green_weights",
+      "target": "hybrid_network_green_models_nec_pf5240"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "incoroporando_ryu_mcst_assign_green_weights",
+      "target": "hybrid_network_green_models_nec_pf5240"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs_py",
+      "target": "hybrid_network_mcs_get_config"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs_py",
+      "target": "hybrid_network_mcs_get_active_topology"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L53",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs_py",
+      "target": "hybrid_network_mcs_get_active_dataset"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs_py",
+      "target": "hybrid_network_mcs_get_traffic_profile"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs_py",
+      "target": "hybrid_network_mcs_get_affected_destinations"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L99",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs_py",
+      "target": "hybrid_network_mcs_build_failure_dict"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L106",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs_py",
+      "target": "hybrid_network_mcs_get_valid_candidates"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L134",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs_py",
+      "target": "mcs_find_minimum_set"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L154",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs_py",
+      "target": "hybrid_network_mcs_get_pure_recovery_delay"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L281",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs_py",
+      "target": "hybrid_network_mcs_best_green_placement"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L409",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs_py",
+      "target": "hybrid_network_mcs_calculate_optimal_alpha"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L455",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs_py",
+      "target": "hybrid_network_mcs_export_research_data_to_excel"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs_get_active_topology",
+      "target": "hybrid_network_mcs_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs_get_active_dataset",
+      "target": "hybrid_network_mcs_get_config"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs_rationale_22",
+      "target": "hybrid_network_mcs_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L474",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs_export_research_data_to_excel",
+      "target": "hybrid_network_mcs_get_traffic_profile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L102",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs_build_failure_dict",
+      "target": "hybrid_network_mcs_get_affected_destinations"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L374",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs_best_green_placement",
+      "target": "hybrid_network_mcs_get_pure_recovery_delay"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L160",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs_rationale_160",
+      "target": "hybrid_network_mcs_get_pure_recovery_delay"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "MCS.py",
+      "source_location": "L232",
+      "weight": 1.0,
+      "source": "hybrid_network_mcs_get_pure_recovery_delay",
+      "target": "hybrid_network_service_coefficient_compute_w_target_local"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "MCS.py",
+      "source_location": "L235",
+      "weight": 1.0,
+      "source": "hybrid_network_mcs_get_pure_recovery_delay",
+      "target": "hybrid_network_service_coefficient_compute_cs2_max"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L417",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs_calculate_optimal_alpha",
+      "target": "hybrid_network_mcs_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L481",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs_export_research_data_to_excel",
+      "target": "hybrid_network_mcs_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "MCS.py",
+      "source_location": "L330",
+      "weight": 1.0,
+      "source": "hybrid_network_mcs_best_green_placement",
+      "target": "hybrid_network_service_coefficient_compute_cs2_max"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS.py",
+      "source_location": "L477",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs_export_research_data_to_excel",
+      "target": "hybrid_network_mcs_calculate_optimal_alpha"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs1_py",
+      "target": "hybrid_network_mcs1_get_config"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs1_py",
+      "target": "hybrid_network_mcs1_get_active_topology"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L53",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs1_py",
+      "target": "hybrid_network_mcs1_get_active_dataset"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs1_py",
+      "target": "hybrid_network_mcs1_get_traffic_profile"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs1_py",
+      "target": "hybrid_network_mcs1_get_affected_destinations"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L99",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs1_py",
+      "target": "hybrid_network_mcs1_build_failure_dict"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L106",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs1_py",
+      "target": "hybrid_network_mcs1_get_valid_candidates"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L134",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs1_py",
+      "target": "hybrid_network_mcs1_find_minimum_set"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L154",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs1_py",
+      "target": "hybrid_network_mcs1_get_pure_recovery_delay"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L277",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs1_py",
+      "target": "hybrid_network_mcs1_best_green_placement"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L401",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs1_py",
+      "target": "hybrid_network_mcs1_calculate_optimal_alpha"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L445",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "mcs1_py",
+      "target": "hybrid_network_mcs1_export_research_data_to_excel"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs1_get_active_topology",
+      "target": "hybrid_network_mcs1_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs1_get_active_dataset",
+      "target": "hybrid_network_mcs1_get_config"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs1_rationale_22",
+      "target": "hybrid_network_mcs1_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L463",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs1_export_research_data_to_excel",
+      "target": "hybrid_network_mcs1_get_traffic_profile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L102",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs1_build_failure_dict",
+      "target": "hybrid_network_mcs1_get_affected_destinations"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L367",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs1_best_green_placement",
+      "target": "hybrid_network_mcs1_get_pure_recovery_delay"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L159",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs1_rationale_159",
+      "target": "hybrid_network_mcs1_get_pure_recovery_delay"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "MCS1.py",
+      "source_location": "L228",
+      "weight": 1.0,
+      "source": "hybrid_network_mcs1_get_pure_recovery_delay",
+      "target": "hybrid_network_service_coefficient_compute_w_target_local"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "MCS1.py",
+      "source_location": "L231",
+      "weight": 1.0,
+      "source": "hybrid_network_mcs1_get_pure_recovery_delay",
+      "target": "hybrid_network_service_coefficient_compute_cs2_max"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L408",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs1_calculate_optimal_alpha",
+      "target": "hybrid_network_mcs1_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L469",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs1_export_research_data_to_excel",
+      "target": "hybrid_network_mcs1_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "MCS1.py",
+      "source_location": "L323",
+      "weight": 1.0,
+      "source": "hybrid_network_mcs1_best_green_placement",
+      "target": "hybrid_network_service_coefficient_compute_cs2_max"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "MCS1.py",
+      "source_location": "L466",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_mcs1_export_research_data_to_excel",
+      "target": "hybrid_network_mcs1_calculate_optimal_alpha"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "service_coefficient.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "service_coefficient_py",
+      "target": "hybrid_network_service_coefficient_compute_w_target_local"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "service_coefficient.py",
+      "source_location": "L107",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "service_coefficient_py",
+      "target": "hybrid_network_service_coefficient_compute_cs2_max"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "service_coefficient.py",
+      "source_location": "L182",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "service_coefficient_py",
+      "target": "hybrid_network_service_coefficient_is_hardware_viable"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "service_coefficient.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_service_coefficient_rationale_1",
+      "target": "service_coefficient_py"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "service_coefficient.py",
+      "source_location": "L86",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_service_coefficient_rationale_86",
+      "target": "hybrid_network_service_coefficient_compute_w_target_local"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "service_coefficient.py",
+      "source_location": "L112",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_service_coefficient_rationale_112",
+      "target": "hybrid_network_service_coefficient_compute_cs2_max"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "service_coefficient.py",
+      "source_location": "L183",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_service_coefficient_rationale_183",
+      "target": "hybrid_network_service_coefficient_is_hardware_viable"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sndlib_loader_py",
+      "target": "hybrid_network_sndlib_loader_sndlibxmlparser"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loader_sndlibxmlparser",
+      "target": "hybrid_network_sndlib_loader_sndlibxmlparser_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loader_sndlibxmlparser",
+      "target": "hybrid_network_sndlib_loader_sndlibxmlparser_calculate_distance_km"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loader_sndlibxmlparser",
+      "target": "hybrid_network_sndlib_loader_sndlibxmlparser_get_graph"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L104",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loader_sndlibxmlparser",
+      "target": "hybrid_network_sndlib_loader_sndlibxmlparser_calculate_full_network_load"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L196",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loader_sndlibxmlparser",
+      "target": "hybrid_network_sndlib_loader_sndlibxmlparser_get_peak_traffic_from_folder"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L257",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loader_sndlibxmlparser",
+      "target": "hybrid_network_sndlib_loader_sndlibxmlparser_compute_per_flow_ca2_from_dataset"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loader_sndlibxmlparser_get_graph",
+      "target": "hybrid_network_sndlib_loader_sndlibxmlparser_calculate_distance_km"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L206",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loader_sndlibxmlparser_get_peak_traffic_from_folder",
+      "target": "hybrid_network_sndlib_loader_sndlibxmlparser_calculate_full_network_load"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "sndlib_loader.py",
+      "source_location": "L262",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hybrid_network_sndlib_loader_rationale_262",
+      "target": "hybrid_network_sndlib_loader_sndlibxmlparser_compute_per_flow_ca2_from_dataset"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_get_config"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_get_active_topology"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_get_active_dataset"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_get_traffic_profile"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_assign_green_weights"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L125",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_get_affected_destinations"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L139",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_build_failure_dict"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L146",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_get_valid_candidates"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L176",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_find_minimum_set"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L197",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_get_pure_recovery_delay"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L259",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_best_green_placement"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L305",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_get_path_score"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L337",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_recovery_path"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L380",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_calculate_optimal_alpha"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L420",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_py",
+      "target": "incoroporando_ryu_mcs_export_research_data_to_excel"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_get_active_topology",
+      "target": "incoroporando_ryu_mcs_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_get_active_dataset",
+      "target": "incoroporando_ryu_mcs_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L347",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_recovery_path",
+      "target": "incoroporando_ryu_mcs_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L343",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_recovery_path",
+      "target": "incoroporando_ryu_mcs_get_active_topology"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L352",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_recovery_path",
+      "target": "incoroporando_ryu_mcs_get_traffic_profile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L439",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_export_research_data_to_excel",
+      "target": "incoroporando_ryu_mcs_get_traffic_profile"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_rationale_50",
+      "target": "incoroporando_ryu_mcs_get_traffic_profile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L362",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_recovery_path",
+      "target": "incoroporando_ryu_mcs_assign_green_weights"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L142",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_build_failure_dict",
+      "target": "incoroporando_ryu_mcs_get_affected_destinations"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L356",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_recovery_path",
+      "target": "incoroporando_ryu_mcs_build_failure_dict"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L357",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_recovery_path",
+      "target": "incoroporando_ryu_mcs_get_valid_candidates"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L358",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_recovery_path",
+      "target": "incoroporando_ryu_mcs_find_minimum_set"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L279",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_best_green_placement",
+      "target": "incoroporando_ryu_mcs_get_pure_recovery_delay"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L360",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_recovery_path",
+      "target": "incoroporando_ryu_mcs_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L387",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_calculate_optimal_alpha",
+      "target": "incoroporando_ryu_mcs_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L444",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_export_research_data_to_excel",
+      "target": "incoroporando_ryu_mcs_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L371",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_recovery_path",
+      "target": "incoroporando_ryu_mcs_get_path_score"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L338",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_rationale_338",
+      "target": "incoroporando_ryu_mcs_recovery_path"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCS.py",
+      "source_location": "L455",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcs_export_research_data_to_excel",
+      "target": "incoroporando_ryu_mcs_calculate_optimal_alpha"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_get_config"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_get_active_topology"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_get_active_dataset"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_get_traffic_profile"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L56",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_assign_green_weights"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L153",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_get_affected_destinations"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L174",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_build_failure_dict"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L187",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_get_valid_candidates"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L229",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_find_minimum_set"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L250",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_get_pure_recovery_delay"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L304",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_best_green_placement"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L341",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_get_path_score"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L385",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_recovery_path"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L430",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_calculate_optimal_alpha"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L479",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_py",
+      "target": "incoroporando_ryu_mcst_export_research_data_to_excel"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_get_active_topology",
+      "target": "incoroporando_ryu_mcst_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_get_active_dataset",
+      "target": "incoroporando_ryu_mcst_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L391",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_recovery_path",
+      "target": "incoroporando_ryu_mcst_get_config"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L387",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_recovery_path",
+      "target": "incoroporando_ryu_mcst_get_active_topology"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L507",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_export_research_data_to_excel",
+      "target": "incoroporando_ryu_mcst_get_traffic_profile"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_rationale_37",
+      "target": "incoroporando_ryu_mcst_get_traffic_profile"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L409",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_recovery_path",
+      "target": "incoroporando_ryu_mcst_assign_green_weights"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L181",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_build_failure_dict",
+      "target": "incoroporando_ryu_mcst_get_affected_destinations"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L154",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_rationale_154",
+      "target": "incoroporando_ryu_mcst_get_affected_destinations"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L401",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_recovery_path",
+      "target": "incoroporando_ryu_mcst_build_failure_dict"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L175",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_rationale_175",
+      "target": "incoroporando_ryu_mcst_build_failure_dict"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L402",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_recovery_path",
+      "target": "incoroporando_ryu_mcst_get_valid_candidates"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L188",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_rationale_188",
+      "target": "incoroporando_ryu_mcst_get_valid_candidates"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L403",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_recovery_path",
+      "target": "incoroporando_ryu_mcst_find_minimum_set"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L317",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_best_green_placement",
+      "target": "incoroporando_ryu_mcst_get_pure_recovery_delay"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L251",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_rationale_251",
+      "target": "incoroporando_ryu_mcst_get_pure_recovery_delay"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L406",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_recovery_path",
+      "target": "incoroporando_ryu_mcst_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L442",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_calculate_optimal_alpha",
+      "target": "incoroporando_ryu_mcst_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L512",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_export_research_data_to_excel",
+      "target": "incoroporando_ryu_mcst_best_green_placement"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L305",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_rationale_305",
+      "target": "incoroporando_ryu_mcst_best_green_placement"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L419",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_recovery_path",
+      "target": "incoroporando_ryu_mcst_get_path_score"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L342",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_rationale_342",
+      "target": "incoroporando_ryu_mcst_get_path_score"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L386",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_rationale_386",
+      "target": "incoroporando_ryu_mcst_recovery_path"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L509",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_export_research_data_to_excel",
+      "target": "incoroporando_ryu_mcst_calculate_optimal_alpha"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L431",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_rationale_431",
+      "target": "incoroporando_ryu_mcst_calculate_optimal_alpha"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/MCST.py",
+      "source_location": "L480",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_mcst_rationale_480",
+      "target": "incoroporando_ryu_mcst_export_research_data_to_excel"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_run_mn_py",
+      "target": "incoroporando_ryu_run_mn_mytopology"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_run_mn_py",
+      "target": "incoroporando_ryu_run_mn_check_flow_rules"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_run_mn_py",
+      "target": "run_network_mininet_script"
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_run_mn_mytopology",
+      "target": "topo"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_run_mn_mytopology",
+      "target": "incoroporando_ryu_run_mn_mytopology_init"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L89",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "run_network_mininet_script",
+      "target": "incoroporando_ryu_run_mn_mytopology"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_run_mn_rationale_22",
+      "target": "incoroporando_ryu_run_mn_mytopology_init"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/run_mn.py",
+      "source_location": "L124",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "run_network_mininet_script",
+      "target": "incoroporando_ryu_run_mn_check_flow_rules"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_py",
+      "target": "incoroporando_ryu_ryu_mcs"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L61",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_py",
+      "target": "incoroporando_ryu_ryu_get_topology_data"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L110",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_py",
+      "target": "incoroporando_ryu_ryu_switch_features_handler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L147",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_py",
+      "target": "incoroporando_ryu_ryu_packet_in_handler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L227",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_py",
+      "target": "incoroporando_ryu_ryu_flow_stats_reply_handler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L248",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_py",
+      "target": "incoroporando_ryu_ryu_link_delete_handler"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_mcs",
+      "target": "incoroporando_ryu_ryu_mcs_init"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_mcs",
+      "target": "incoroporando_ryu_ryu_mcs_get_name"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_mcs",
+      "target": "incoroporando_ryu_ryu_mcs_log_with_timestamp"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L218",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_mcs",
+      "target": "incoroporando_ryu_ryu_mcs_request_all_flow_stats"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_mcs_init",
+      "target": "incoroporando_ryu_ryu_mcs_get_name"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_mcs_init",
+      "target": "incoroporando_ryu_ryu_mcs_log_with_timestamp"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_get_topology_data",
+      "target": "incoroporando_ryu_ryu_mcs_get_name"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L131",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_switch_features_handler",
+      "target": "incoroporando_ryu_ryu_mcs_get_name"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L231",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_flow_stats_reply_handler",
+      "target": "incoroporando_ryu_ryu_mcs_get_name"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L256",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_link_delete_handler",
+      "target": "incoroporando_ryu_ryu_mcs_get_name"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_rationale_52",
+      "target": "incoroporando_ryu_ryu_mcs_get_name"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_get_topology_data",
+      "target": "incoroporando_ryu_ryu_mcs_log_with_timestamp"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L131",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_switch_features_handler",
+      "target": "incoroporando_ryu_ryu_mcs_log_with_timestamp"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L220",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_mcs_request_all_flow_stats",
+      "target": "incoroporando_ryu_ryu_mcs_log_with_timestamp"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L237",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_flow_stats_reply_handler",
+      "target": "incoroporando_ryu_ryu_mcs_log_with_timestamp"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L260",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_link_delete_handler",
+      "target": "incoroporando_ryu_ryu_mcs_log_with_timestamp"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "INCOROPORANDO RYU/ryu.py",
+      "source_location": "L219",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "incoroporando_ryu_ryu_rationale_219",
+      "target": "incoroporando_ryu_ryu_mcs_request_all_flow_stats"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "Q1_Figures/Q1_Act4_StressHeatmap.png",
+      "source": "q1_act4_stressheatmap_image",
+      "target": "abilene_network"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.7,
+      "source_file": "Q1_Figures/Q1_Act4_StressHeatmap.png",
+      "source": "q1_act4_stressheatmap_image",
+      "target": "q1_act5_paretogeometry_image"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Q1_Figures/Q1_Act5_ParetoGeometry.png",
+      "source": "q1_act5_paretogeometry_image",
+      "target": "pareto_optimization"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Q1_Figures/Q1_Act6_SLA_Immunity.png",
+      "source": "q1_act6_sla_immunity_image",
+      "target": "sla_management"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "images/AbileneTopo.png",
+      "source": "abilenetopo_image",
+      "target": "abilene_network"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "mcs_affected_destinations",
+      "target": "concept_mcs_algorithm"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "mcs_candidates",
+      "target": "concept_mcs_algorithm"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "mcs_find_minimum_set",
+      "target": "concept_mcs_algorithm"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "mcs_best_candidate",
+      "target": "concept_arpl"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "run_network_mininet_script",
+      "target": "abilene_topo_abilene"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "abilene_topo_abilene",
+      "target": "vuppalapati2022_paper"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "ryu_controller_ryu_app",
+      "target": "concept_mcs_algorithm"
+    },
+    {
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "concept_mcs_algorithm",
+      "target": "vuppalapati2022_paper"
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "fd4c660cfb98c3c6c7c7d02c539746f7c0cc1f07"
+}
