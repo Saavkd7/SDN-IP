@@ -77,7 +77,8 @@ def collect_node_flows(node,
                        node_traffic_pps: Dict[int, float],
                        edge_traffic_pps: Dict[Tuple[int, int], float],
                        per_flow_ca2_map: Dict[Tuple[int, int], float] = None,
-                       default_ca2: float = DEFAULT_CA2_PER_FLOW
+                       default_ca2: float = DEFAULT_CA2_PER_FLOW,
+                       per_node_ca2_map: Dict = None
                        ) -> List[Tuple[float, float]]:
     """
     Enumerate the (rate, C^2[T]) pairs of all independent flows
@@ -120,11 +121,12 @@ def collect_node_flows(node,
 
     base_lam = node_traffic_pps.get(node, 0.0)
     if base_lam > 0:
-        # The "self" stream at a node is a superposition of all O-D pairs
-        # whose shortest path traverses it. We use the mean of the
-        # available per-flow C^2 values as a node-level proxy; if the
-        # map is empty, fall back to default_ca2.
-        if per_flow_ca2_map:
+        if per_node_ca2_map is not None and node in per_node_ca2_map:
+            # Node-specific C²[T]: mean over flows whose SPF path traverses
+            # this node (built once by build_node_ca2_map in MCS.py).
+            base_ca2 = per_node_ca2_map[node]
+        elif per_flow_ca2_map:
+            # Fallback: global mean over all flows — imprecise but safe.
             vals = list(per_flow_ca2_map.values())
             base_ca2 = sum(vals) / len(vals)
         else:
@@ -239,18 +241,21 @@ def compute_node_ca2_from_topology(node,
                                    edge_traffic_pps: Dict,
                                    rho: float,
                                    per_flow_ca2_map: Dict = None,
-                                   ca2_per_flow: float = DEFAULT_CA2_PER_FLOW
+                                   ca2_per_flow: float = DEFAULT_CA2_PER_FLOW,
+                                   per_node_ca2_map: Dict = None
                                    ) -> float:
     """
     Convenience wrapper: collect the flows superposed at `node`, attach
     the empirical C^2[T]_i from `per_flow_ca2_map` (when provided), and
     compute the aggregate via Whitt 1983 Eq. (33).
 
-    When `per_flow_ca2_map` is None, every flow falls back to the scalar
-    `ca2_per_flow` (legacy Poisson behaviour).
+    When `per_node_ca2_map` is provided (built by build_node_ca2_map in
+    MCS.py), the baseline flow uses node-specific C²[T] instead of the
+    global-network mean.  When None, falls back to legacy behaviour.
     """
     flows = collect_node_flows(node, cand_table,
                                node_traffic_pps, edge_traffic_pps,
                                per_flow_ca2_map=per_flow_ca2_map,
-                               default_ca2=ca2_per_flow)
+                               default_ca2=ca2_per_flow,
+                               per_node_ca2_map=per_node_ca2_map)
     return compute_node_ca2(rho, flows, ca2_per_flow=ca2_per_flow)

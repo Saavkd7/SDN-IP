@@ -4,7 +4,59 @@ import logging
 import math
 import os
 import glob
-import random
+
+# ===========================================================================
+# IMIX Traffic Profiles  (RFC 6985 — Internet Mix)
+# ===========================================================================
+# Backbone traffic is empirically bimodal (CAIDA/MAWI measurements):
+#   ~50% packets < 100 B (ACKs, DNS, control plane)
+#   ~40% packets > 1400 B (bulk TCP, video streaming)
+# A Gaussian model around 800 B misrepresents this distribution.
+# IMIX profiles define standardised packet-size mixes used in network
+# benchmarking (RFC 6985) and provide deterministic bps → pps conversion
+# — no Gaussian sampling, fully reproducible results.
+#
+# Effective average (packet-weighted):
+#   eff_avg = Σ(weight_i × size_i) / Σ(weight_i)
+#
+# Mathematical invariance: C²[T] = Var[λ]/E[λ]² is invariant under
+# linear scaling of λ (λ = demand_bps / (eff_avg × 8)), so the empirical
+# per-flow C²[T] does not depend on which IMIX profile is used.
+# Only λ magnitude (and thus ρ) changes across profiles.
+# ===========================================================================
+
+IMIX_PROFILES = {
+    'control_heavy': {
+        'sizes':   [64,  570],
+        'weights': [10,    2],
+        'description': 'Control-plane dominated: 10×64B ACK/DNS + 2×570B mixed',
+        'citation': 'RFC 6985 §5, small-packet variant',
+    },
+    'standard_imix': {
+        'sizes':   [64,  570, 1518],
+        'weights': [ 7,    4,    1],
+        'description': 'Standard Internet Mix: 7×64B + 4×570B + 1×1518B',
+        'citation': 'RFC 6985 §6',
+    },
+    'bulk_heavy': {
+        'sizes':   [ 64,  570, 1518],
+        'weights': [  1,    2,    7],
+        'description': 'Bulk-transfer dominated: 1×64B + 2×570B + 7×1518B (CDN/streaming)',
+        'citation': 'RFC 6985 §5, large-packet variant',
+    },
+}
+
+
+def imix_effective_avg(profile: dict) -> float:
+    """Packet-weighted mean packet size [bytes] for an IMIX profile (RFC 6985).
+
+    eff_avg = Σ(weight_i × size_i) / Σ(weight_i)
+
+    control_heavy → 148.3 B  |  standard_imix → 353.8 B  |  bulk_heavy → 1183.0 B
+    """
+    total_weight = sum(profile['weights'])
+    return sum(s * w for s, w in zip(profile['sizes'], profile['weights'])) / total_weight
+
 
 class SNDLibXMLParser:
     def __init__(self, xml_file):
@@ -101,13 +153,27 @@ class SNDLibXMLParser:
 
         return G
     
-    def calculate_full_network_load(self, G, traffic_file_path=None, avg_packet_size_bytes=800, sigma=0.0):
+    def calculate_full_network_load(self, G, traffic_file_path=None, imix_profile=None, avg_packet_size_bytes=800):
+        """Convert OD demands (Mbps) to pps using a deterministic IMIX effective average.
+
+        Parameters
+        ----------
+        imix_profile : dict or None
+            One of the IMIX_PROFILES entries.  When provided, uses
+            imix_effective_avg(profile) as the packet size — deterministic,
+            no random sampling.  Falls back to avg_packet_size_bytes if None.
+        """
         target_file = traffic_file_path if traffic_file_path else self.xml_file
         if not os.path.exists(target_file):
             logging.error(f"[LOADER] Archivo de tráfico ausente: {target_file}")
             return {}, {}
-        
-        logging.info(f"[LOADER] simulating SPF upon: {os.path.basename(target_file)} | Sigma: {sigma}")
+
+        pkt_size = (imix_effective_avg(imix_profile)
+                    if imix_profile is not None
+                    else float(avg_packet_size_bytes))
+        logging.info(f"[LOADER] simulating SPF upon: {os.path.basename(target_file)} | "
+                     f"pkt_size={pkt_size:.1f} B "
+                     f"({'IMIX:' + imix_profile.get('citation','') if imix_profile else 'fixed'})")
 
         try:
             tree = ET.parse(target_file)
@@ -158,13 +224,7 @@ class SNDLibXMLParser:
             if u not in G or v not in G:
                 continue
 
-            if sigma > 0:
-                pkt_size = random.gauss(avg_packet_size_bytes, sigma)
-                pkt_size = max(64.0, min(1500.0, pkt_size))
-            else:
-                pkt_size = float(avg_packet_size_bytes)
-            
-            # CONVERSIÓN PURA: Convierte cualquier magnitud original a PPS exactos
+            # Deterministic bps → pps via IMIX effective average (RFC 6985).
             pps = (raw_demand_val * bps_multiplier) / (pkt_size * 8.0)
             
             try:
@@ -193,47 +253,65 @@ class SNDLibXMLParser:
         
         return node_lambda, edge_lambda 
        
-    def get_peak_traffic_from_folder(self, G, folder_path, avg_packet_size_bytes=800, sigma=0.0):
-        peak_node_lambda = {n: 0.0 for n in G.nodes()}
-        peak_edge_lambda = {tuple(sorted((u, v))): 0.0 for u, v in G.edges()}
+    def get_peak_traffic_from_folder(self, G, folder_path, imix_profile=None, avg_packet_size_bytes=800):
+        """
+        Traffic load from the single most-loaded snapshot in `folder_path`.
 
+        The previous implementation took componentwise maxima across all
+        snapshots, producing a chimera traffic state (peak of node A from
+        snapshot T1, peak of node B from T2, etc.) that never occurred
+        simultaneously and violates flow conservation.
+
+        This version selects the snapshot that maximises total edge load
+        (sum of all edge pps) — a physically coherent traffic state that
+        represents the network's worst observed operating point.  All node
+        and edge values are drawn from the same snapshot, preserving the
+        flow-conservation relationships of that instant.
+        """
         search_pattern = os.path.join(folder_path, "*.xml")
         files = glob.glob(search_pattern)
-        
+
         if not files:
             logging.error(f"EMPTY DIRECTORY TRAFFIC: {folder_path}")
-            logging.warning("Running FallBack: Calculating From the Toplogy file.")
-            return self.calculate_full_network_load(G, self.xml_file, avg_packet_size_bytes, sigma)
+            logging.warning("Running FallBack: Calculating From the Topology file.")
+            return self.calculate_full_network_load(G, self.xml_file, imix_profile, avg_packet_size_bytes)
 
-        logging.info(f"Processing {len(files)} Traffic Matrices (SPF Routing) to extracting historic peak ...")
+        logging.info(f"Processing {len(files)} snapshots — selecting peak-load snapshot ...")
+
+        best_node_lambda = None
+        best_edge_lambda = None
+        best_total_load  = -1.0
+        best_file        = None
 
         for i, file_path in enumerate(files):
-            curr_nodes, curr_edges = self.calculate_full_network_load(G, file_path, avg_packet_size_bytes, sigma)
+            curr_nodes, curr_edges = self.calculate_full_network_load(
+                G, file_path, imix_profile, avg_packet_size_bytes
+            )
+            total_load = sum(curr_edges.values())
 
-            for n, pps in curr_nodes.items():
-                if pps > peak_node_lambda.get(n, 0):
-                    peak_node_lambda[n] = pps
+            if total_load > best_total_load:
+                best_total_load  = total_load
+                best_node_lambda = curr_nodes
+                best_edge_lambda = curr_edges
+                best_file        = file_path
 
-            for edge, pps in curr_edges.items():
-                if pps > peak_edge_lambda.get(edge, 0):
-                    peak_edge_lambda[edge] = pps
+            if i % 5 == 0 and i > 0:
+                logging.info(f"   > Processed {i}/{len(files)} snapshots ...")
 
-            if i % 5 == 0 and i > 0: 
-                logging.info(f"   > Procesados {i}/{len(files)} snapshots...")
+        logging.info(f"--- PEAK SNAPSHOT: {os.path.basename(best_file)} ---")
+        logging.info(f"    Total edge load: {best_total_load:.0f} PPS (coherent traffic state)")
 
-        top_hottest_nodes = sorted(peak_node_lambda.items(), key=lambda x: x[1], reverse=True)[:3]
-        top_hottest_edges = sorted(peak_edge_lambda.items(), key=lambda x: x[1], reverse=True)[:3]
-        
-        logging.info("--- EXTRACTION COMPLETED ---")
-        logging.info("Nodes with the highest load historic (High Watermark):")
-        for node, peak_pps in top_hottest_nodes:
-            logging.info(f"   -> Node {node}: {peak_pps:.0f} PPS")
-            
-        logging.info("Links with the highest load historic (High Watermark):")
-        for edge, peak_pps in top_hottest_edges:
-            logging.info(f"   -> Link {edge}: {peak_pps:.0f} PPS")
+        top_nodes = sorted(best_node_lambda.items(), key=lambda x: x[1], reverse=True)[:3]
+        top_edges = sorted(best_edge_lambda.items(), key=lambda x: x[1], reverse=True)[:3]
 
-        return peak_node_lambda, peak_edge_lambda
+        logging.info("Nodes with highest load in peak snapshot:")
+        for node, pps in top_nodes:
+            logging.info(f"   -> Node {node}: {pps:.0f} PPS")
+        logging.info("Links with highest load in peak snapshot:")
+        for edge, pps in top_edges:
+            logging.info(f"   -> Link {edge}: {pps:.0f} PPS")
+
+        return best_node_lambda, best_edge_lambda
 
     # =========================================================================
     # PER-FLOW BURSTINESS ESTIMATION (Whitt 1983 + Tune & Roughan 2013)
@@ -350,9 +428,10 @@ class SNDLibXMLParser:
                     continue
                 if raw <= 0.0:
                     continue
-                # Convert demand to pps using the canonical avg packet size.
-                # We do NOT inject `sigma` jitter here: we want the empirical
-                # demand series clean of synthetic perturbations.
+                # C²[T] = Var[λ]/E[λ]² is invariant under linear scaling of λ,
+                # so the choice of packet size cancels in the ratio.
+                # We use a fixed canonical value (800 B) for log clarity;
+                # switching to any IMIX eff_avg gives identical C²[T] results.
                 pps = (raw * bps_multiplier) / (avg_packet_size_bytes * 8.0)
                 key = (u, v)
                 flow_series.setdefault(key, []).append(pps)

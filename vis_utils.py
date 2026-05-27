@@ -1,227 +1,362 @@
-# ==========================================
-# ARCHIVO: vis_utils.py
-# ==========================================
+"""
+vis_utils.py
+=============
+Publication-quality figures for the Hybrid IP/SDN Green Placement paper.
+All labels and titles in English for IEEE conference submission.
+
+Data model (Master_Data columns):
+  Burst_Multiplier, IMIX_Profile, Alpha, Watts_Total, Delay_ms,
+  Q_Delay_ms, P_Delay_ms, Norm_Energy, Norm_Delay, Pareto_Distance,
+  NEC_Heroes_Count, HP_Heroes_Count, Zodiac_Heroes_Count,
+  NEC_Passive_Count, HP_Passive_Count, Zodiac_Passive_Count,
+  WinnerSet_Names, Optimal_Alpha, Is_Pareto_Knee
+"""
+
 import matplotlib.pyplot as plt
-import seaborn as sns
+import matplotlib.patches as mpatches
 import networkx as nx
 import numpy as np
+import pandas as pd
+import ast
 import os
+from collections import Counter
 
-# Configuración estética estricta para Q1 Journals
 plt.rcParams.update({
-    'font.family': 'serif', 
-    'font.size': 12, 
-    'figure.dpi': 300,
-    'axes.grid': True,
-    'grid.alpha': 0.3
+    'font.family':    'serif',
+    'font.size':      10,
+    'axes.titlesize': 11,
+    'axes.labelsize': 10,
+    'legend.fontsize': 8,
+    'figure.dpi':     300,
+    'axes.grid':      True,
+    'grid.alpha':     0.25,
+    'axes.linewidth': 1.0,
+    'lines.linewidth': 1.8,
+    'lines.markersize': 6,
 })
 
 OUTPUT_DIR = "Q1_Figures"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
+# Consistent style across all figures
+IMIX_STYLES = {
+    'control_heavy': {'color': '#1f77b4', 'marker': 'o', 'ls': '-',
+                      'label': 'Control-Heavy (148 B, RFC 6985)'},
+    'standard_imix': {'color': '#ff7f0e', 'marker': 's', 'ls': '--',
+                      'label': 'Standard IMIX (354 B, RFC 6985)'},
+    'bulk_heavy':    {'color': '#2ca02c', 'marker': '^', 'ls': ':',
+                      'label': 'Bulk-Heavy (1183 B, RFC 6985)'},
+}
 
-# ==========================================
-# AÑADIR A vis_utils.py
-# ==========================================
+BURST_COLORS = {1: '#d62728', 3: '#ff7f0e', 5: '#2ca02c', 10: '#1f77b4', 25: '#9467bd'}
 
-def plot_pareto_chord_geometry(df, target_sigma=700):
-    """ACTO V: Aislamiento Geométrico del Knee-Point (Distancia d_max)"""
-    sub_df = df[df['Sigma'] == target_sigma].copy()
-    if sub_df.empty: return
 
-    # Normalización local para representación geométrica [0, 1]
-    e_min, e_max = sub_df['Watts_Total'].min(), sub_df['Watts_Total'].max()
-    d_min, d_max = sub_df['Delay_ms'].min(), sub_df['Delay_ms'].max()
-    
-    sub_df['e_norm'] = (sub_df['Watts_Total'] - e_min) / (e_max - e_min + 1e-9)
-    sub_df['d_norm'] = (sub_df['Delay_ms'] - d_min) / (d_max - d_min + 1e-9)
+# ---------------------------------------------------------------------------
+# Figure 1: Pareto Front — Normalized Energy vs. Normalized Delay
+# ---------------------------------------------------------------------------
+def plot_pareto_front(df, bursts_to_show=None):
+    """
+    Normalized Pareto frontier for each IMIX profile across selected burst
+    levels.  One subplot per burst level; 3 colored curves per subplot.
+    """
+    if bursts_to_show is None:
+        bursts_to_show = sorted(df['Burst_Multiplier'].unique())
 
-    plt.figure(figsize=(7, 6))
-    # 1. Dibujar el Acorde (Chord)
-    plt.plot([1, 0], [0, 1], 'k--', alpha=0.6, label='Chord ($x + y - 1 = 0$)')
-    
-    # 2. Dibujar la Frontera de Pareto real
-    plt.scatter(sub_df['e_norm'], sub_df['d_norm'], c='blue', alpha=0.3, label='Pareto Frontier')
-    
-    # 3. Resaltar el Knee-Point (Is_Pareto_Knee == YES)
-    knee = sub_df[sub_df['Is_Pareto_Knee'] == 'YES'].iloc[0]
-    plt.plot(knee['e_norm'], knee['d_norm'], 'ro', markersize=10, label=f'Optimal Knee-Point ($\\alpha$={knee["Alpha"]})')
-    
-    # 4. Dibujar la distancia perpendicular al acorde
-    # El punto en el acorde más cercano a (xe, yd) es ( (1 + xe - yd)/2 , (1 - xe + yd)/2 )
-    xe, yd = knee['e_norm'], knee['d_norm']
-    px, py = (1 + xe - yd)/2, (1 - xe + yd)/2
-    plt.plot([xe, px], [yd, py], 'r-', linewidth=2)
-    plt.text((xe+px)/2, (yd+py)/2 + 0.05, '$d_{max}$', color='red', fontweight='bold', ha='center')
+    n_cols = min(3, len(bursts_to_show))
+    n_rows = (len(bursts_to_show) + n_cols - 1) // n_cols
+    fig, axes = plt.subplots(n_rows, n_cols,
+                             figsize=(4.5 * n_cols, 3.8 * n_rows),
+                             squeeze=False)
 
-    plt.title(f'Geometric Knee-Point Isolation ($\sigma$={target_sigma})')
-    plt.xlabel('Normalized Energy ($\hat{E}_S$)')
-    plt.ylabel('Normalized Delay ($\hat{D}_S$)')
-    plt.xlim([-0.05, 1.05]); plt.ylim([-0.05, 1.05])
-    plt.legend(); plt.grid(True, alpha=0.2)
-    plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, 'Q1_Act5_ParetoGeometry.png'))
-    plt.close()
+    for idx, burst in enumerate(bursts_to_show):
+        ax = axes[idx // n_cols][idx % n_cols]
+        sub = df[df['Burst_Multiplier'] == burst]
 
-def plot_sla_immunity_scaling(df):
-    """ACTO VI: Inmunidad del SLA y Escalado de CAPEX (Energía)"""
-    # Filtrar solo los puntos óptimos (Knee Points) para cada Sigma
-    kp_df = df[df['Is_Pareto_Knee'] == 'YES'].sort_values('Sigma')
-    
-    fig, ax_power = plt.subplots(figsize=(8, 5))
-    color_p, color_d = 'tab:orange', 'tab:blue'
+        for profile, style in IMIX_STYLES.items():
+            pdata = sub[sub['IMIX_Profile'] == profile].sort_values('Alpha')
+            if pdata.empty:
+                continue
+            ax.plot(pdata['Norm_Energy'], pdata['Norm_Delay'],
+                    color=style['color'], marker=style['marker'],
+                    ls=style['ls'], label=style['label'], alpha=0.85)
+            knees = pdata[pdata['Is_Pareto_Knee'] == 'YES']
+            if not knees.empty:
+                ax.scatter(knees['Norm_Energy'], knees['Norm_Delay'],
+                           color=style['color'], s=80, zorder=5,
+                           edgecolors='black', linewidths=0.8)
 
-    # Eje Izquierdo: Consumo de Potencia Total (Watts)
-    ax_power.set_xlabel('Traffic Variance ($\sigma$)')
-    ax_power.set_ylabel('Total Network Power (W)', color=color_p)
-    ax_power.plot(kp_df['Sigma'], kp_df['Watts_Total'], marker='s', color=color_p, linewidth=3, label='Power (CAPEX)')
-    ax_power.tick_params(axis='y', labelcolor=color_p)
-    
-    # Eje Derecho: Retardo de Recuperación (ms)
-    ax_delay = ax_power.twinx()
-    ax_delay.set_ylabel('Recovery Delay (ms)', color=color_d)
-    ax_delay.plot(kp_df['Sigma'], kp_df['Delay_ms'], marker='o', color=color_d, linewidth=3, label='Delay (SLA)')
-    ax_delay.tick_params(axis='y', labelcolor=color_d)
-    ax_delay.set_ylim([0, max(kp_df['Delay_ms']) * 2]) # Espacio para la anotación
+        # Chord (anti-diagonal)
+        ax.plot([0, 1], [1, 0], 'k--', lw=0.8, alpha=0.4, label='Anti-diagonal')
+        ax.set_xlim(-0.02, 1.05)
+        ax.set_ylim(-0.02, 1.05)
+        ax.set_xlabel('Normalized Energy $\\hat{E}$')
+        ax.set_ylabel('Normalized Delay $\\hat{D}$')
+        ax.set_title(f'Burst {burst}×')
+        if idx == 0:
+            ax.legend(loc='upper right', fontsize=7)
 
-    # Anotación científica de Inmunidad
-    mid_idx = len(kp_df) // 2
-    ax_delay.annotate('SLA Immunity\n(Controlled Delay)', 
-                     xy=(kp_df['Sigma'].iloc[mid_idx], kp_df['Delay_ms'].iloc[mid_idx]), 
-                     xytext=(kp_df['Sigma'].iloc[mid_idx], kp_df['Delay_ms'].iloc[mid_idx] + 2),
-                     arrowprops=dict(facecolor='black', shrink=0.05, width=1),
-                     ha='center', color=color_d, fontsize=11, fontweight='bold')
+    # Hide unused subplots
+    for idx in range(len(bursts_to_show), n_rows * n_cols):
+        axes[idx // n_cols][idx % n_cols].set_visible(False)
 
-    plt.title('Performance Robustness: Energy Scales, SLA Remains Immune')
+    fig.suptitle('Pareto Frontier: Energy vs. Recovery Delay\n'
+                 'Hybrid IP/SDN Green Placement (Abilene Topology)',
+                 fontsize=12, y=1.01)
     fig.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, 'Q1_Act6_SLA_Immunity.png'))
-    plt.close()
+    _save(fig, 'Fig1_Pareto_Front.pdf')
 
 
-def plot_pareto_front(df):
-    """ACTO I: El Trade-off Multiobjetivo (Watts vs Delay)"""
-    plt.figure(figsize=(8, 6))
-    
-    scatter = sns.scatterplot(
-        data=df, x='Watts_Total', y='Delay_ms', 
-        hue='Sigma', size='Alpha', palette='viridis', 
-        sizes=(20, 150), edgecolor='black', alpha=0.8
+# ---------------------------------------------------------------------------
+# Figure 2: Hardware Tier Transition vs. Burst Multiplier
+# ---------------------------------------------------------------------------
+def plot_hardware_transition(df):
+    """
+    Stacked-bar chart of hardware tier composition (heroes + passive nodes)
+    at each burst level, aggregated at the Pareto knee-point.
+    One column of subplots per IMIX profile.
+    """
+    knee_df = df[df['Is_Pareto_Knee'] == 'YES'].copy()
+    profiles = list(IMIX_STYLES.keys())
+    bursts   = sorted(df['Burst_Multiplier'].unique())
+    x        = np.arange(len(bursts))
+    width    = 0.35
+
+    fig, axes = plt.subplots(1, len(profiles), figsize=(5 * len(profiles), 4.5), sharey=True)
+    if len(profiles) == 1:
+        axes = [axes]
+
+    hw_cols_heroes  = ['NEC_Heroes_Count',  'HP_Heroes_Count',  'Zodiac_Heroes_Count']
+    hw_cols_passive = ['NEC_Passive_Count', 'HP_Passive_Count', 'Zodiac_Passive_Count']
+    hw_labels  = ['NEC PF5240', 'HP 3800', 'ZodiacFX']
+    hero_colors   = ['#d62728', '#1f77b4', '#2ca02c']
+    passive_colors= ['#ff9896', '#aec7e8', '#98df8a']
+
+    for ax, profile in zip(axes, profiles):
+        pdata = knee_df[knee_df['IMIX_Profile'] == profile]
+        grp   = pdata.groupby('Burst_Multiplier')[hw_cols_heroes + hw_cols_passive].mean()
+        grp   = grp.reindex(bursts).fillna(0)
+
+        bottom_h = np.zeros(len(bursts))
+        bottom_p = np.zeros(len(bursts))
+        for i, (hcol, pcol, lbl, hc, pc) in enumerate(
+                zip(hw_cols_heroes, hw_cols_passive, hw_labels, hero_colors, passive_colors)):
+            h_vals = grp[hcol].values
+            p_vals = grp[pcol].values
+            ax.bar(x - width/2, h_vals, width, bottom=bottom_h,
+                   color=hc, label=f'{lbl} (Hero)' if profile == profiles[0] else '', alpha=0.9)
+            ax.bar(x + width/2, p_vals, width, bottom=bottom_p,
+                   color=pc, label=f'{lbl} (Passive)' if profile == profiles[0] else '', alpha=0.7,
+                   hatch='//')
+            bottom_h += h_vals
+            bottom_p += p_vals
+
+        ax.set_xticks(x)
+        ax.set_xticklabels([f'{b}×' for b in bursts])
+        ax.set_xlabel('Burst Multiplier')
+        ax.set_title(IMIX_STYLES[profile]['label'])
+        if ax is axes[0]:
+            ax.set_ylabel('Node Count')
+
+    axes[0].legend(loc='upper left', fontsize=7, ncol=2)
+    fig.suptitle('Hardware Tier Composition at Pareto Knee-Point\n'
+                 'Hero Nodes (left bars) vs. Passive Nodes (right bars, hatched)',
+                 fontsize=11)
+    fig.tight_layout()
+    _save(fig, 'Fig2_Hardware_Transition.pdf')
+
+
+# ---------------------------------------------------------------------------
+# Figure 3: Queueing vs. Propagation Delay Breakdown
+# ---------------------------------------------------------------------------
+def plot_delay_breakdown(df):
+    """
+    Semi-log plot of Q_Delay and P_Delay at the Pareto knee-point vs burst
+    multiplier.  One subplot per IMIX profile.
+    Shows when queueing transitions from negligible to dominant.
+    """
+    knee_df  = df[df['Is_Pareto_Knee'] == 'YES'].copy()
+    profiles = list(IMIX_STYLES.keys())
+    bursts   = sorted(df['Burst_Multiplier'].unique())
+
+    fig, axes = plt.subplots(1, len(profiles), figsize=(5 * len(profiles), 4), sharey=True)
+    if len(profiles) == 1:
+        axes = [axes]
+
+    for ax, profile in zip(axes, profiles):
+        style = IMIX_STYLES[profile]
+        pdata = knee_df[knee_df['IMIX_Profile'] == profile]
+        grp   = pdata.groupby('Burst_Multiplier')[['Q_Delay_ms', 'P_Delay_ms']].mean()
+        grp   = grp.reindex(bursts).fillna(0)
+
+        ax.semilogy(bursts, grp['P_Delay_ms'], color=style['color'],
+                    marker=style['marker'], ls='-',  label='Propagation delay')
+        ax.semilogy(bursts, grp['Q_Delay_ms'].replace(0, 1e-6),
+                    color=style['color'], marker=style['marker'],
+                    ls='--', label='Queueing delay')
+        ax.set_xticks(bursts)
+        ax.set_xticklabels([f'{b}×' for b in bursts])
+        ax.set_xlabel('Burst Multiplier')
+        ax.set_title(style['label'])
+        if ax is axes[0]:
+            ax.set_ylabel('Delay (ms, log scale)')
+        ax.legend(fontsize=8)
+
+    fig.suptitle('Queueing vs. Propagation Delay at Pareto Knee-Point\n'
+                 'G/G/1 Allen-Cunneen model (Whitt 1983 QNA)',
+                 fontsize=11)
+    fig.tight_layout()
+    _save(fig, 'Fig3_Delay_Breakdown.pdf')
+
+
+# ---------------------------------------------------------------------------
+# Figure 4: Energy Sensitivity Surface (Heatmap)
+# ---------------------------------------------------------------------------
+def plot_energy_sensitivity_surface(df):
+    """
+    Heatmap of total network power (W) at the Pareto knee-point as a function
+    of burst multiplier (rows) and IMIX profile (columns).
+    """
+    knee_df = df[df['Is_Pareto_Knee'] == 'YES'].copy()
+    pivot   = knee_df.pivot_table(
+        index='Burst_Multiplier', columns='IMIX_Profile',
+        values='Watts_Total', aggfunc='mean'
     )
-    
-    plt.title('Pareto Front: Energy Consumption vs. Network Latency')
-    plt.xlabel('Total Power Consumption (Watts)')
-    plt.ylabel('Average Delay (ms)')
-    plt.legend(bbox_to_anchor=(1.05, 1), loc='upper left')
-    plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, 'Q1_Act1_Pareto.png'))
-    plt.close()
+    col_order = [p for p in IMIX_STYLES if p in pivot.columns]
+    pivot = pivot[col_order]
 
-def plot_hardware_transition(df, target_alpha=0.4):
-    """ACTO II: Transición de Hardware 100% Apilada"""
-    # Tolerancia flotante para buscar el Alpha
-    sub_df = df[np.isclose(df['Alpha'], target_alpha)].sort_values('Sigma')
-    
-    if sub_df.empty:
-        print(f"[WARNING] No hay datos en el CSV para Alpha={target_alpha}")
-        return
+    fig, ax = plt.subplots(figsize=(6, 4))
+    im = ax.imshow(pivot.values, aspect='auto', cmap='YlOrRd', origin='upper')
 
-    sigmas = sub_df['Sigma'].values
-    nec_h = sub_df['NEC_Heros_Count'].values
-    zod_h = sub_df['Zodiac_Heros_Count'].values
-    nec_p = sub_df['NEC_Passive_Count'].values
-    zod_p = sub_df['Zodiac_Passive_Count'].values
-    
-    totals = nec_h + zod_h + nec_p + zod_p
-    # Evitar divisiones por cero con un pequeño epsilon si total es 0
-    totals = np.where(totals == 0, 1e-9, totals) 
-    
-    nec_h_pct = (nec_h / totals) * 100
-    zod_h_pct = (zod_h / totals) * 100
-    nec_p_pct = (nec_p / totals) * 100
-    zod_p_pct = (zod_p / totals) * 100
-    
-    plt.figure(figsize=(9, 5))
-    plt.stackplot(
-        sigmas, nec_h_pct, zod_h_pct, nec_p_pct, zod_p_pct,
-        labels=['NEC Heros', 'Zodiac Heros', 'NEC Passive', 'Zodiac Passive'],
-        colors=['#d73027', '#fc8d59', '#91bfdb', '#4575b4'], alpha=0.8
-    )
-    
-    plt.title(f'Hardware Phase Transition under Traffic Stress ($\\alpha$={target_alpha})')
-    plt.xlabel('Traffic Burst Intensity ($\\sigma$)')
-    plt.ylabel('Hardware Distribution (%)')
-    plt.legend(loc='upper left', bbox_to_anchor=(1.02, 1))
-    plt.margins(x=0, y=0)
-    plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, 'Q1_Act2_HardwareTransition.png'))
-    plt.close()
+    ax.set_xticks(range(len(col_order)))
+    ax.set_xticklabels([IMIX_STYLES[p]['label'].split('(')[0].strip() for p in col_order],
+                       rotation=15, ha='right')
+    ax.set_yticks(range(len(pivot.index)))
+    ax.set_yticklabels([f'{b}×' for b in pivot.index])
+    ax.set_xlabel('IMIX Profile')
+    ax.set_ylabel('Burst Multiplier')
+    ax.set_title('Network Energy at Pareto Knee-Point (W)')
 
+    for i in range(len(pivot.index)):
+        for j in range(len(col_order)):
+            val = pivot.values[i, j]
+            ax.text(j, i, f'{val:.0f}', ha='center', va='center',
+                    fontsize=9, color='black' if val < pivot.values.max() * 0.7 else 'white')
+
+    fig.colorbar(im, ax=ax, label='Total Network Power (W)')
+    fig.tight_layout()
+    _save(fig, 'Fig4_Energy_Surface.pdf')
+
+
+# ---------------------------------------------------------------------------
+# Figure 5: Pareto Knee-Point Geometry (chord distance)
+# ---------------------------------------------------------------------------
+def plot_pareto_geometry(df, target_burst=10):
+    """
+    Normalized Pareto frontier at a specific burst level showing the
+    geometric knee-point isolation (maximum perpendicular distance to chord).
+    One subplot per IMIX profile.
+    """
+    sub      = df[df['Burst_Multiplier'] == target_burst]
+    profiles = list(IMIX_STYLES.keys())
+
+    fig, axes = plt.subplots(1, len(profiles), figsize=(4.5 * len(profiles), 4.2))
+    if len(profiles) == 1:
+        axes = [axes]
+
+    for ax, profile in zip(axes, profiles):
+        style = IMIX_STYLES[profile]
+        pdata = sub[sub['IMIX_Profile'] == profile].sort_values('Alpha')
+        if pdata.empty:
+            continue
+
+        ax.plot(pdata['Norm_Energy'], pdata['Norm_Delay'],
+                color=style['color'], marker=style['marker'],
+                ls='-', alpha=0.7, label='Pareto frontier')
+        ax.plot([0, 1], [1, 0], 'k--', lw=0.9, alpha=0.5, label='Anti-diagonal chord')
+
+        knees = pdata[pdata['Is_Pareto_Knee'] == 'YES']
+        if not knees.empty:
+            xe = knees['Norm_Energy'].iloc[0]
+            yd = knees['Norm_Delay'].iloc[0]
+            ax.scatter([xe], [yd], color='red', s=80, zorder=6,
+                       edgecolors='black', lw=0.8, label=f'Knee ($\\alpha$={knees["Optimal_Alpha"].iloc[0]:.2f})')
+            # Perpendicular foot on chord  x+y=1
+            px, py = (1 + xe - yd) / 2, (1 - xe + yd) / 2
+            ax.annotate('', xy=(px, py), xytext=(xe, yd),
+                        arrowprops=dict(arrowstyle='->', color='red', lw=1.2))
+            mid_x, mid_y = (xe + px) / 2, (yd + py) / 2
+            ax.text(mid_x + 0.03, mid_y, '$d_{\\max}$', color='red', fontsize=9)
+
+        ax.set_xlim(-0.05, 1.1)
+        ax.set_ylim(-0.05, 1.1)
+        ax.set_xlabel('Normalized Energy $\\hat{E}$')
+        ax.set_ylabel('Normalized Delay $\\hat{D}$')
+        ax.set_title(f'{style["label"].split("(")[0].strip()}\nBurst {target_burst}×')
+        ax.legend(fontsize=7)
+
+    fig.suptitle('Geometric Knee-Point Isolation on the Pareto Frontier\n'
+                 'Maximum perpendicular distance to anti-diagonal chord',
+                 fontsize=11)
+    fig.tight_layout()
+    _save(fig, f'Fig5_Pareto_Geometry_burst{target_burst}x.pdf')
+
+
+# ---------------------------------------------------------------------------
+# Figure 6: Hero Node Gravity Map (topology)
+# ---------------------------------------------------------------------------
 def plot_hero_gravity_map(df, G):
-    """ACTO III: Topología y Gravedad de los Héroes"""
-    plt.figure(figsize=(10, 8))
-    
+    """
+    Network topology with node size/color proportional to hero selection
+    frequency across all burst levels, IMIX profiles, and alpha values.
+    """
+    all_heroes = []
+    for entry in df['WinnerSet_Names']:
+        try:
+            names = ast.literal_eval(entry) if isinstance(entry, str) else entry
+            all_heroes.extend(names)
+        except Exception:
+            pass
+
+    hero_counts = Counter(all_heroes)
+    max_count   = max(hero_counts.values()) if hero_counts else 1
+
     try:
         pos = nx.get_node_attributes(G, 'pos')
-        if not pos: raise ValueError
-    except:
+        if not pos:
+            raise ValueError
+    except Exception:
         pos = nx.spring_layout(G, seed=42)
-        
-    all_heroes = []
-    for hero_list in df['WinnerSet_Names']:
-        if isinstance(hero_list, list):
-            all_heroes.extend(hero_list)
-        
-    from collections import Counter
-    hero_counts = Counter(all_heroes)
-    max_count = max(hero_counts.values()) if hero_counts else 1
-    
-    node_colors = []
-    node_sizes = []
-    
-    for n in G.nodes():
-        name = G.nodes[n].get('name', str(n))
-        freq = hero_counts.get(name, 0)
-        node_colors.append(freq)
-        node_sizes.append(300 + (freq / max_count) * 1200)
 
-    nx.draw_networkx_edges(G, pos, edge_color='gray', alpha=0.5)
+    node_names  = {n: G.nodes[n].get('name', str(n)) for n in G.nodes()}
+    freq_values = [hero_counts.get(node_names[n], 0) for n in G.nodes()]
+    node_sizes  = [300 + (f / max_count) * 1500 for f in freq_values]
+
+    fig, ax = plt.subplots(figsize=(8, 6))
+    nx.draw_networkx_edges(G, pos, ax=ax, edge_color='gray', alpha=0.45, width=1.2)
     nodes = nx.draw_networkx_nodes(
-        G, pos, node_color=node_colors, node_size=node_sizes, 
-        cmap=plt.cm.Reds, edgecolors='black'
+        G, pos, ax=ax,
+        node_color=freq_values, node_size=node_sizes,
+        cmap=plt.cm.YlOrRd, edgecolors='black', linewidths=0.8,
+        vmin=0, vmax=max_count
     )
-    
-    labels = {n: G.nodes[n].get('name', str(n)) for n in G.nodes()}
-    nx.draw_networkx_labels(G, pos, labels=labels, font_size=8, font_family='serif')
-    
-    plt.colorbar(nodes, label='Hero Selection Frequency (Gravity)')
-    plt.title('Topological Gravity: Anchor Nodes in Hybrid Networks')
-    plt.axis('off')
-    plt.tight_layout()
-    plt.savefig(os.path.join(OUTPUT_DIR, 'Q1_Act3_HeroGravity.png'))
-    plt.close()
+    nx.draw_networkx_labels(G, pos, labels=node_names, ax=ax, font_size=7, font_family='serif')
 
-def plot_stress_heatmap(df):
-    """ACTO IV: Superficie de Sensibilidad (Heatmap)"""
-    plt.figure(figsize=(8, 6))
-    
-    try:
-        pivot_table = df.pivot_table(index='Alpha', columns='Sigma', values='Watts_Total', aggfunc='mean')
-        
-        sns.heatmap(
-            pivot_table, annot=True, fmt=".0f", cmap="YlOrRd", 
-            cbar_kws={'label': 'Total Power Consumption (Watts)'}, linewidths=.5
-        )
-        
-        plt.title('System Energy Sensitivity Surface')
-        plt.xlabel('Traffic Burst Intensity ($\\sigma$)')
-        plt.ylabel('Routing Policy ($\\alpha$)')
-        plt.gca().invert_yaxis()
-        plt.tight_layout()
-        plt.savefig(os.path.join(OUTPUT_DIR, 'Q1_Act4_StressHeatmap.png'))
-    except Exception as e:
-        print(f"[ERROR] Fallo al generar el Heatmap. Verifica que el CSV no tenga duplicados Sigma/Alpha. Detalles: {e}")
-    finally:
-        plt.close()
-        
-        
-    
+    sm = plt.cm.ScalarMappable(cmap=plt.cm.YlOrRd,
+                               norm=plt.Normalize(vmin=0, vmax=max_count))
+    sm.set_array([])
+    fig.colorbar(sm, ax=ax, label='Hero Selection Frequency', shrink=0.8)
+    ax.set_title('Topological Anchor Nodes: Hero Selection Gravity Map\n'
+                 'Abilene Backbone — Hybrid IP/SDN Placement', fontsize=11)
+    ax.axis('off')
+    fig.tight_layout()
+    _save(fig, 'Fig6_Hero_Gravity_Map.pdf')
+
+
+# ---------------------------------------------------------------------------
+# Internal helper
+# ---------------------------------------------------------------------------
+def _save(fig, filename):
+    path = os.path.join(OUTPUT_DIR, filename)
+    fig.savefig(path, bbox_inches='tight', dpi=300)
+    plt.close(fig)
+    print(f"[VIS] Saved: {path}")

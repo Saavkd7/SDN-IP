@@ -40,7 +40,8 @@ References
 
 class SDNDevice:
     """Abstract base for all SDN switch hardware profiles."""
-    CS2 = 0.0  # Squared CV of service time — override in subclass
+    CS2          = 0.0    # Squared CV of service time — override in subclass
+    PORT_BW_GBPS = 0.0    # Physical port speed [Gbps] — override in subclass
 
     def get_base_power(self) -> float:
         raise NotImplementedError
@@ -54,8 +55,25 @@ class SDNDevice:
         raise NotImplementedError
 
     def get_capacity(self) -> float:
-        """Maximum service rate mu [pps]."""
+        """Software/ASIC packet processing ceiling [pps].  Use effective_mu() for
+        Layer-1-aware capacity that accounts for physical port bandwidth."""
         raise NotImplementedError
+
+    def effective_mu(self, degree: int = 1, eff_avg_bytes: float = 800.0) -> float:
+        """Layer-1-gated effective capacity [pps].
+
+        effective_μ = min(μ_sw,  degree × PORT_BW / (eff_avg × 8))
+
+        Rationale: the ASIC packet rate (μ_sw) is measured at 64-byte minimum
+        frames.  For larger IMIX profiles the physical port bandwidth becomes
+        the binding constraint before the ASIC saturates.  Example:
+          ZodiacFX, degree=4, bulk_heavy (1183 B):
+            BW limit = 4 × 100 Mbps / (1183 × 8 b) = 42,265 pps  < μ_sw=100k
+          HP3800, degree=4, bulk_heavy:
+            BW limit = 4 × 1 Gbps  / (1183 × 8 b) = 422,650 pps  < μ_sw=65.2 Mpps
+        """
+        bw_pps = (degree * self.PORT_BW_GBPS * 1e9) / (eff_avg_bytes * 8.0)
+        return min(self.get_capacity(), bw_pps)
 
 
 # =============================================================================
@@ -95,10 +113,11 @@ class ZodiacFX(SDNDevice):
     P_BASE = 15.0 W  (5 V × 3 A USB supply; nominal board consumption).
     P_PORT = 0.15 W  per active port — see port_power_justification.py.
     """
-    P_BASE = 15.0        # Chassis idle power [W]
-    P_PORT = 0.15        # Per-port incremental power [W/port]
-    MU     = 100_000.0   # Service capacity [pps]
-    CS2    = 1.2         # C²[S]: conservative bound, software switch under stress
+    P_BASE       = 15.0        # Chassis idle power [W]
+    P_PORT       = 0.15        # Per-port incremental power [W/port]
+    MU           = 100_000.0   # ASIC/software packet rate ceiling [pps]
+    CS2          = 1.2         # C²[S]: conservative bound, software switch under stress
+    PORT_BW_GBPS = 0.1         # 100 Mbps per OpenFlow port — Zodiac FX datasheet
 
     E_FLOW_MOD  = 0.001455   # Control-plane: energy per FlowMod [W/event]
     E_PACKET_IN = 0.000775   # Control-plane: energy per PacketIn [W/event]
@@ -112,8 +131,8 @@ class ZodiacFX(SDNDevice):
     def get_port_power(self, degree: int = 1) -> float:
         return self.P_PORT * degree
 
-    def get_dynamic_power(self, lam: float) -> float:
-        rho = min(lam / self.MU, 0.99)
+    def get_dynamic_power(self, lam: float, degree: int = 1, eff_avg_bytes: float = 800.0) -> float:
+        rho = min(lam / self.effective_mu(degree, eff_avg_bytes), 0.99)
         return rho * self.P_BASE * 0.15
 
     def get_capacity(self) -> float:
@@ -150,10 +169,11 @@ class HP3800(SDNDevice):
     P_PORT = 0.3387 W  linearly interpolated from ZodiacFX (100 kpps → 0.15 W)
              and NEC_PF5240 (131 Mpps → 0.5295 W) — see port_power_justification.py.
     """
-    P_BASE = 26.0              # Chassis idle power [W]  (from HP J9576A spec)
-    P_PORT = 0.3387            # Per-port incremental power [W/port]  (interpolated)
-    MU     = 65_200_000.0      # Service capacity [pps]  — 65.2 Mpps
-    CS2    = 0.05              # Squared CV of service time (conservative ASIC estimate)
+    P_BASE       = 26.0          # Chassis idle power [W]  (from HP J9576A spec)
+    P_PORT       = 0.3387        # Per-port incremental power [W/port]  (interpolated)
+    MU           = 65_200_000.0  # ASIC packet rate ceiling [pps]  — 65.2 Mpps
+    CS2          = 0.05          # Squared CV of service time (conservative ASIC estimate)
+    PORT_BW_GBPS = 1.0           # 1 GbE standard ports — HP J9576A datasheet (48× 1G)
 
     def __init__(self, node_id=None):
         self.node_id = node_id
@@ -164,8 +184,8 @@ class HP3800(SDNDevice):
     def get_port_power(self, degree: int = 1) -> float:
         return self.P_PORT * degree
 
-    def get_dynamic_power(self, lam: float) -> float:
-        rho = min(lam / self.MU, 0.99)
+    def get_dynamic_power(self, lam: float, degree: int = 1, eff_avg_bytes: float = 800.0) -> float:
+        rho = min(lam / self.effective_mu(degree, eff_avg_bytes), 0.99)
         return rho * self.P_BASE * 0.15
 
     def get_capacity(self) -> float:
@@ -197,10 +217,11 @@ class NEC_PF5240(SDNDevice):
     P_BASE = 118.33 W  exact chassis measurement (Papers/NECSpecifications.pdf).
     P_PORT = 0.5295 W  exact per-port measurement from the same source.
     """
-    P_BASE = 118.33          # Measured chassis power [W]
-    P_PORT = 0.5295          # Measured per-port power [W/port]
-    MU     = 131_000_000.0   # Wire-speed ASIC capacity [pps]
-    CS2    = 0.002           # Measured: (161ns / 3785ns)² — Dürr & Köhler 2014, Table 5
+    P_BASE       = 118.33        # Measured chassis power [W]
+    P_PORT       = 0.5295        # Measured per-port power [W/port]
+    MU           = 131_000_000.0 # Wire-speed ASIC ceiling [pps]
+    CS2          = 0.002         # Measured: (161ns / 3785ns)² — Dürr & Köhler 2014, Table 5
+    PORT_BW_GBPS = 10.0          # 10 GbE carrier ports — NEC PF5240 specifications
 
     E_FLOW_MOD  = 0.000029   # Very efficient hardware FlowMod [W/event]
     E_PACKET_IN = 0.000711   # Control-plane PacketIn processing [W/event]
@@ -214,8 +235,8 @@ class NEC_PF5240(SDNDevice):
     def get_port_power(self, degree: int = 1) -> float:
         return self.P_PORT * degree
 
-    def get_dynamic_power(self, lam: float) -> float:
-        rho = min(lam / self.MU, 0.99)
+    def get_dynamic_power(self, lam: float, degree: int = 1, eff_avg_bytes: float = 800.0) -> float:
+        rho = min(lam / self.effective_mu(degree, eff_avg_bytes), 0.99)
         return rho * self.P_BASE * 0.15
 
     def get_capacity(self) -> float:
@@ -227,35 +248,34 @@ class NEC_PF5240(SDNDevice):
 # =============================================================================
 class HardwareFactory:
     """
-    Selects the appropriate switch class based on traffic demand.
+    Selects the appropriate switch class based on Layer-1-gated effective capacity.
 
-    Tier assignment (by MU):
-      lam  <=  ZodiacFX.MU   (100 kpps)  →  ZodiacFX    (IoT-grade, ultra-low-power)
-      lam  <=  HP3800.MU     (65.2 Mpps) →  HP3800      (mid-range enterprise ASIC)
-      lam  >   HP3800.MU                 →  NEC_PF5240  (wire-speed carrier ASIC)
+    effective_μ = min(μ_sw,  degree × PORT_BW / (eff_avg × 8))
 
-    For hero-node selection, get_viable_devices() returns ALL classes whose
-    capacity exceeds lam so the optimiser can evaluate the Pareto trade-off
-    among feasible options.
+    Both the ASIC packet rate AND the physical port bandwidth are checked.
+    For large IMIX profiles (bulk_heavy, eff_avg≈1183B) the bandwidth
+    constraint is typically binding before the ASIC saturates.
     """
 
     @staticmethod
-    def get_device(lam: float, node_id=None) -> SDNDevice:
-        """Return the *cheapest* (lowest tier) device that can carry lam."""
-        if lam <= ZodiacFX.MU:
-            return ZodiacFX(node_id)
-        elif lam <= HP3800.MU:
-            return HP3800(node_id)
-        else:
-            return NEC_PF5240(node_id)
+    def get_device(lam: float, degree: int = 1, eff_avg_bytes: float = 800.0,
+                   node_id=None) -> SDNDevice:
+        """Return the cheapest tier whose effective_mu(degree, eff_avg) > lam."""
+        for cls in (ZodiacFX, HP3800, NEC_PF5240):
+            inst = cls(node_id)
+            if inst.effective_mu(degree, eff_avg_bytes) > lam:
+                return inst
+        return NEC_PF5240(node_id)  # fallback: highest tier
 
     @staticmethod
-    def get_viable_devices(lam: float, node_id=None):
-        """Return all device instances whose capacity mu > lam (stable queue)."""
+    def get_viable_devices(lam: float, degree: int = 1, eff_avg_bytes: float = 800.0,
+                           node_id=None):
+        """Return all tiers whose effective_mu(degree, eff_avg) > lam (stable queue)."""
         viable = []
         for cls in (ZodiacFX, HP3800, NEC_PF5240):
-            if cls.MU > lam:
-                viable.append(cls(node_id))
+            inst = cls(node_id)
+            if inst.effective_mu(degree, eff_avg_bytes) > lam:
+                viable.append(inst)
         return viable
 
 

@@ -17,33 +17,30 @@ import numpy as np
 
 def generate_q1_visuals(df, G):
     """
-    Recibe el DataFrame directamente desde export_research_data_to_excel
-    para evitar errores de parsing de tipos.
+    Receives the Master_Data DataFrame from export_research_data_to_excel
+    and generates all 6 publication-quality figures for the IEEE submission.
     """
-    print(f"\n[VIS] Iniciando el pipeline de visualización Q1.")
-    
-    # Actos existentes
-    print("[VIS] -> Renderizando Acto I: Frente de Pareto...")
+    print(f"\n[VIS] Starting IEEE figure pipeline — {len(df)} data rows.")
+
+    print("[VIS] Fig 1: Pareto front (Normalized Energy vs. Delay) ...")
     vis_utils.plot_pareto_front(df)
-    
-    print("[VIS] -> Renderizando Acto II: Transición de Hardware...")
-    # Usamos el alpha más común en los Knee Points si es posible
-    vis_utils.plot_hardware_transition(df, target_alpha=0.4) 
-    
-    print("[VIS] -> Renderizando Acto III: Mapa de Gravedad de Héroes...")
+
+    print("[VIS] Fig 2: Hardware tier transition vs. burst multiplier ...")
+    vis_utils.plot_hardware_transition(df)
+
+    print("[VIS] Fig 3: Queueing vs. propagation delay breakdown ...")
+    vis_utils.plot_delay_breakdown(df)
+
+    print("[VIS] Fig 4: Energy sensitivity surface (heatmap) ...")
+    vis_utils.plot_energy_sensitivity_surface(df)
+
+    print("[VIS] Fig 5: Geometric knee-point isolation ...")
+    vis_utils.plot_pareto_geometry(df, target_burst=10)
+
+    print("[VIS] Fig 6: Hero node gravity map ...")
     vis_utils.plot_hero_gravity_map(df, G)
-    
-    print("[VIS] -> Renderizando Acto IV: Heatmap de Estrés Térmico...")
-    vis_utils.plot_stress_heatmap(df)
-    
-    # --- NUEVOS ACTOS ---
-    print("[VIS] -> Renderizando Acto V: Geometría del Knee-Point...")
-    vis_utils.plot_pareto_chord_geometry(df, target_sigma=700)
-    
-    print("[VIS] -> Renderizando Acto VI: Inmunidad del SLA...")
-    vis_utils.plot_sla_immunity_scaling(df)
-    
-    print(f"[SUCCESS] Se han generado 6 figuras en: {vis_utils.OUTPUT_DIR}/")
+
+    print(f"[SUCCESS] 6 figures saved to: {vis_utils.OUTPUT_DIR}/")
 
 # --- PUNTO DE EJECUCIÓN FINAL ---
 # --- PUNTO DE EJECUCIÓN FINAL CORREGIDO ---
