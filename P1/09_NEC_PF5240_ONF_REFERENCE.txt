@@ -1,0 +1,6 @@
+NEC Corporation (2014).
+"ProgrammableFlow 1/10GbE Hybrid OpenFlow Switch PF5240"
+Open Networking Foundation SDN Products Registry.
+Part no. B02035-W0Ra1: 48×1GbE UTP + 4×10GbE SFP+, 176 Gbps switching fabric.
+URL: https://opennetworking.org/sdn-resources/sdn-products/
+     nec-programmableflow-r-1-10gbe-hybrid-openflow-switch-pf5240/

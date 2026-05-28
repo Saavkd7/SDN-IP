@@ -1,0 +1,2090 @@
+
+[INFO] Scanning real traffic patterns from: Nobel-Germany
+[IMIX] Standard Internet Mix: 7×64B + 4×570B + 1×1518B  [RFC 6985 §6]
+[IMIX] effective_avg=353.8 B  →  Layer-1-gated capacity enforced
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=353.8 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 1011281 PPS. AVG: 195321 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 257 flows. Max Node load: 1025081 PPS. AVG: 218294 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 968673 PPS. AVG: 202298 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 1015967 PPS. AVG: 197167 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 947445 PPS. AVG: 184783 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 951985 PPS. AVG: 201560 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 941940 PPS. AVG: 194331 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 910831 PPS. AVG: 194000 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 899613 PPS. AVG: 178224 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 254 flows. Max Node load: 870575 PPS. AVG: 171978 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 870161 PPS. AVG: 167725 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 185 flows. Max Node load: 428387 PPS. AVG: 90039 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 1118198 PPS. AVG: 204954 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 885423 PPS. AVG: 171021 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 245 flows. Max Node load: 891674 PPS. AVG: 168428 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 863687 PPS. AVG: 161114 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 876995 PPS. AVG: 164216 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 844352 PPS. AVG: 158569 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 832895 PPS. AVG: 155892 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 829759 PPS. AVG: 156197 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 788472 PPS. AVG: 149094 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 831675 PPS. AVG: 156556 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 860797 PPS. AVG: 163995 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 821209 PPS. AVG: 157271 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 820530 PPS. AVG: 157652 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 813991 PPS. AVG: 154926 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 841167 PPS. AVG: 157685 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 845899 PPS. AVG: 158491 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 807848 PPS. AVG: 152191 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 802499 PPS. AVG: 152620 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 255 flows. Max Node load: 861212 PPS. AVG: 170257 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 815406 PPS. AVG: 153121 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 765416 PPS. AVG: 142785 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 254 flows. Max Node load: 763030 PPS. AVG: 144607 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 758096 PPS. AVG: 143413 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 765256 PPS. AVG: 142359 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 807753 PPS. AVG: 152384 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 769349 PPS. AVG: 142987 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 255 flows. Max Node load: 773753 PPS. AVG: 142733 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 782992 PPS. AVG: 144099 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 770267 PPS. AVG: 144666 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 759926 PPS. AVG: 142247 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 747412 PPS. AVG: 140639 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 748827 PPS. AVG: 141224 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 752530 PPS. AVG: 143263 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 747007 PPS. AVG: 141478 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 708582 PPS. AVG: 136323 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 730840 PPS. AVG: 137073 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 706967 PPS. AVG: 136232 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 705013 PPS. AVG: 137384 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 245 flows. Max Node load: 712939 PPS. AVG: 139498 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 737377 PPS. AVG: 143534 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 2362288 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 1025081 PPS
+   -> Node 17: 569409 PPS
+   -> Node 1: 352457 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 339973 PPS
+   -> Link (2, 16): 264795 PPS
+   -> Link (6, 17): 233139 PPS
+[CA2] Estimating per-flow C^2[T] from 52 snapshots in Nobel-Germany.
+[CA2] 206 flows characterised; 10 skipped (N<5); 56 skipped (mean<1.0 pps). Mean C^2[T]_i = 3.008, min = 0.006, max = 46.858.
+
+[ANALYSIS] Calculating analytical Pareto Knee-Point (Optimal Alpha)...
+[WINNER] Optimal Knee-Point Alpha analytically locked at: 0.03333333333333333
+
+============================================================
+   FINAL SIMULATION: PAR=1x | IMIX=Standard Internet Mix: 7×64B + 4×570B + 1×1518B
+============================================================
+ [★] OPTIMAL ALPHA    : 0.03333333333333333 (Pareto Knee-Point)
+ [★] WINNER HERO SET  : ['Hannover', 'Frankfurt', 'Norden', 'Nuernberg']
+ [🛠] HERO HW MIX     : 0 NEC, 4 HP, 0 Zodiac
+ [📡] PASSIVE HW MIX  : 0 NEC, 8 HP, 5 Zodiac
+ [🌍] TOTAL NET POWER  : 422.57 Watts
+ [⏱] AVG RESP. DELAY  : 2.44 ms
+ [⚖] ALPHA SCORE      : 0.0023
+============================================================
+
+
+[EXCEL ENGINE] Burst×IMIX Pareto sweep: 465 deterministic runs (5 bursts × 3 profiles × 31 alphas)
+[DELAY MODEL] Allen-Cunneen G/G/1: E[W_q] = rho/(1-rho) × (C²[T]+C²[S])/2 × E[S]
+[C²[S]] ZodiacFX=1.2, HP3800=0.05, NEC_PF5240=0.002 (cs_justification.py)
+[C²[T]] Empirical, IMIX- and burst-invariant — shared across all configurations
+  control_heavy   eff_avg=148.3 B  [RFC 6985 §5, small-packet variant]
+  standard_imix   eff_avg=353.8 B  [RFC 6985 §6]
+  bulk_heavy      eff_avg=1183.0 B  [RFC 6985 §5, large-packet variant]
+
+[BURST] 1× traffic intensity ...
+  > Profile: control_heavy  (eff_avg=148.3 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=148.3 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 2412303 PPS. AVG: 465919 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 257 flows. Max Node load: 2445222 PPS. AVG: 520717 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 2310667 PPS. AVG: 482559 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 2423482 PPS. AVG: 470321 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2260029 PPS. AVG: 440780 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2270859 PPS. AVG: 480800 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2246898 PPS. AVG: 463556 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 2172689 PPS. AVG: 462767 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2145930 PPS. AVG: 425135 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 2076664 PPS. AVG: 410236 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2075676 PPS. AVG: 400089 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 185 flows. Max Node load: 1021872 PPS. AVG: 214777 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 2667342 PPS. AVG: 488895 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2112082 PPS. AVG: 407952 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 2126992 PPS. AVG: 401768 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 2060234 PPS. AVG: 384320 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2091978 PPS. AVG: 391719 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 2014111 PPS. AVG: 378251 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1986782 PPS. AVG: 371863 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1979302 PPS. AVG: 372592 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 1880817 PPS. AVG: 355647 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 1983871 PPS. AVG: 373448 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 2053339 PPS. AVG: 391192 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1958907 PPS. AVG: 375154 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1957286 PPS. AVG: 376063 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1941688 PPS. AVG: 369559 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 2006513 PPS. AVG: 376141 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 2017801 PPS. AVG: 378064 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1927036 PPS. AVG: 363036 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1914275 PPS. AVG: 364058 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 2054330 PPS. AVG: 406130 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1945064 PPS. AVG: 365254 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 1825818 PPS. AVG: 340597 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 1820127 PPS. AVG: 344945 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1808356 PPS. AVG: 342096 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1825437 PPS. AVG: 339582 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1926808 PPS. AVG: 363496 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1835200 PPS. AVG: 341080 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 1845706 PPS. AVG: 340475 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 1867744 PPS. AVG: 343732 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 1837389 PPS. AVG: 345086 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1812722 PPS. AVG: 339316 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1782871 PPS. AVG: 335480 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1786248 PPS. AVG: 336874 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1795079 PPS. AVG: 341739 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1781905 PPS. AVG: 337480 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1690247 PPS. AVG: 325185 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1743341 PPS. AVG: 326972 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 1686394 PPS. AVG: 324967 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1681733 PPS. AVG: 327715 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 1700641 PPS. AVG: 332759 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1758934 PPS. AVG: 342384 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 5634986 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 2445222 PPS
+   -> Node 17: 1358265 PPS
+   -> Node 1: 840749 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 810968 PPS
+   -> Link (2, 16): 631641 PPS
+   -> Link (6, 17): 556128 PPS
+    [WINNER] Knee-point alpha: 0.03
+  > Profile: standard_imix  (eff_avg=353.8 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=353.8 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 1011281 PPS. AVG: 195321 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 257 flows. Max Node load: 1025081 PPS. AVG: 218294 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 968673 PPS. AVG: 202298 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 1015967 PPS. AVG: 197167 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 947445 PPS. AVG: 184783 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 951985 PPS. AVG: 201560 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 941940 PPS. AVG: 194331 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 910831 PPS. AVG: 194000 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 899613 PPS. AVG: 178224 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 254 flows. Max Node load: 870575 PPS. AVG: 171978 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 870161 PPS. AVG: 167725 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 185 flows. Max Node load: 428387 PPS. AVG: 90039 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 1118198 PPS. AVG: 204954 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 885423 PPS. AVG: 171021 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 245 flows. Max Node load: 891674 PPS. AVG: 168428 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 863687 PPS. AVG: 161114 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 876995 PPS. AVG: 164216 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 844352 PPS. AVG: 158569 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 832895 PPS. AVG: 155892 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 829759 PPS. AVG: 156197 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 788472 PPS. AVG: 149094 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 831675 PPS. AVG: 156556 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 860797 PPS. AVG: 163995 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 821209 PPS. AVG: 157271 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 820530 PPS. AVG: 157652 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 813991 PPS. AVG: 154926 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 841167 PPS. AVG: 157685 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 845899 PPS. AVG: 158491 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 807848 PPS. AVG: 152191 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 802499 PPS. AVG: 152620 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 255 flows. Max Node load: 861212 PPS. AVG: 170257 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 815406 PPS. AVG: 153121 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 765416 PPS. AVG: 142785 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 254 flows. Max Node load: 763030 PPS. AVG: 144607 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 758096 PPS. AVG: 143413 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 765256 PPS. AVG: 142359 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 807753 PPS. AVG: 152384 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 769349 PPS. AVG: 142987 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 255 flows. Max Node load: 773753 PPS. AVG: 142733 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 782992 PPS. AVG: 144099 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 770267 PPS. AVG: 144666 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 759926 PPS. AVG: 142247 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 747412 PPS. AVG: 140639 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 748827 PPS. AVG: 141224 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 752530 PPS. AVG: 143263 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 747007 PPS. AVG: 141478 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 708582 PPS. AVG: 136323 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 730840 PPS. AVG: 137073 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 706967 PPS. AVG: 136232 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 705013 PPS. AVG: 137384 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 245 flows. Max Node load: 712939 PPS. AVG: 139498 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 737377 PPS. AVG: 143534 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 2362288 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 1025081 PPS
+   -> Node 17: 569409 PPS
+   -> Node 1: 352457 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 339973 PPS
+   -> Link (2, 16): 264795 PPS
+   -> Link (6, 17): 233139 PPS
+    [WINNER] Knee-point alpha: 0.03
+  > Profile: bulk_heavy  (eff_avg=1183.0 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=1183.0 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 302472 PPS. AVG: 58420 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 257 flows. Max Node load: 306600 PPS. AVG: 65291 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 289729 PPS. AVG: 60507 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 303874 PPS. AVG: 58972 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 283379 PPS. AVG: 55268 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 284737 PPS. AVG: 60286 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 281733 PPS. AVG: 58124 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 272428 PPS. AVG: 58025 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 269073 PPS. AVG: 53307 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 260388 PPS. AVG: 51438 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 260264 PPS. AVG: 50166 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 185 flows. Max Node load: 128130 PPS. AVG: 26930 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 334451 PPS. AVG: 61301 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 264829 PPS. AVG: 51152 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 266698 PPS. AVG: 50377 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 258327 PPS. AVG: 48189 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 262308 PPS. AVG: 49117 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 252544 PPS. AVG: 47428 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 249118 PPS. AVG: 46627 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 248180 PPS. AVG: 46718 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 235831 PPS. AVG: 44594 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 248752 PPS. AVG: 46826 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 257463 PPS. AVG: 49051 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 245622 PPS. AVG: 47040 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 245419 PPS. AVG: 47154 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 243463 PPS. AVG: 46338 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 251592 PPS. AVG: 47163 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 253007 PPS. AVG: 47404 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 241626 PPS. AVG: 45520 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 240026 PPS. AVG: 45648 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 257587 PPS. AVG: 50924 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 243887 PPS. AVG: 45798 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 228935 PPS. AVG: 42707 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 228221 PPS. AVG: 43252 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 226745 PPS. AVG: 42894 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 228887 PPS. AVG: 42579 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 241598 PPS. AVG: 45578 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 230111 PPS. AVG: 42767 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 231428 PPS. AVG: 42691 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 234192 PPS. AVG: 43100 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 230385 PPS. AVG: 43269 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 227293 PPS. AVG: 42546 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 223550 PPS. AVG: 42065 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 223973 PPS. AVG: 42240 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 225080 PPS. AVG: 42850 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 223429 PPS. AVG: 42316 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 211936 PPS. AVG: 40774 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 218593 PPS. AVG: 40998 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 211453 PPS. AVG: 40747 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 210868 PPS. AVG: 41091 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 213239 PPS. AVG: 41724 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 220548 PPS. AVG: 42931 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 706556 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 306600 PPS
+   -> Node 17: 170309 PPS
+   -> Node 1: 105419 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 101685 PPS
+   -> Link (2, 16): 79200 PPS
+   -> Link (6, 17): 69731 PPS
+    [WINNER] Knee-point alpha: 0.03
+
+[BURST] 3× traffic intensity ...
+  > Profile: control_heavy  (eff_avg=148.3 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=148.3 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 2412303 PPS. AVG: 465919 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 257 flows. Max Node load: 2445222 PPS. AVG: 520717 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 2310667 PPS. AVG: 482559 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 2423482 PPS. AVG: 470321 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2260029 PPS. AVG: 440780 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2270859 PPS. AVG: 480800 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2246898 PPS. AVG: 463556 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 2172689 PPS. AVG: 462767 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2145930 PPS. AVG: 425135 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 2076664 PPS. AVG: 410236 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2075676 PPS. AVG: 400089 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 185 flows. Max Node load: 1021872 PPS. AVG: 214777 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 2667342 PPS. AVG: 488895 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2112082 PPS. AVG: 407952 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 2126992 PPS. AVG: 401768 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 2060234 PPS. AVG: 384320 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2091978 PPS. AVG: 391719 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 2014111 PPS. AVG: 378251 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1986782 PPS. AVG: 371863 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1979302 PPS. AVG: 372592 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 1880817 PPS. AVG: 355647 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 1983871 PPS. AVG: 373448 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 2053339 PPS. AVG: 391192 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1958907 PPS. AVG: 375154 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1957286 PPS. AVG: 376063 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1941688 PPS. AVG: 369559 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 2006513 PPS. AVG: 376141 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 2017801 PPS. AVG: 378064 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1927036 PPS. AVG: 363036 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1914275 PPS. AVG: 364058 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 2054330 PPS. AVG: 406130 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1945064 PPS. AVG: 365254 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 1825818 PPS. AVG: 340597 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 1820127 PPS. AVG: 344945 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1808356 PPS. AVG: 342096 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1825437 PPS. AVG: 339582 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1926808 PPS. AVG: 363496 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1835200 PPS. AVG: 341080 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 1845706 PPS. AVG: 340475 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 1867744 PPS. AVG: 343732 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 1837389 PPS. AVG: 345086 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1812722 PPS. AVG: 339316 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1782871 PPS. AVG: 335480 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1786248 PPS. AVG: 336874 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1795079 PPS. AVG: 341739 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1781905 PPS. AVG: 337480 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1690247 PPS. AVG: 325185 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1743341 PPS. AVG: 326972 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 1686394 PPS. AVG: 324967 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1681733 PPS. AVG: 327715 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 1700641 PPS. AVG: 332759 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1758934 PPS. AVG: 342384 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 5634986 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 2445222 PPS
+   -> Node 17: 1358265 PPS
+   -> Node 1: 840749 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 810968 PPS
+   -> Link (2, 16): 631641 PPS
+   -> Link (6, 17): 556128 PPS
+    [WINNER] Knee-point alpha: 0.20
+  > Profile: standard_imix  (eff_avg=353.8 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=353.8 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 1011281 PPS. AVG: 195321 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 257 flows. Max Node load: 1025081 PPS. AVG: 218294 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 968673 PPS. AVG: 202298 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 1015967 PPS. AVG: 197167 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 947445 PPS. AVG: 184783 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 951985 PPS. AVG: 201560 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 941940 PPS. AVG: 194331 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 910831 PPS. AVG: 194000 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 899613 PPS. AVG: 178224 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 254 flows. Max Node load: 870575 PPS. AVG: 171978 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 870161 PPS. AVG: 167725 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 185 flows. Max Node load: 428387 PPS. AVG: 90039 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 1118198 PPS. AVG: 204954 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 885423 PPS. AVG: 171021 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 245 flows. Max Node load: 891674 PPS. AVG: 168428 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 863687 PPS. AVG: 161114 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 876995 PPS. AVG: 164216 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 844352 PPS. AVG: 158569 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 832895 PPS. AVG: 155892 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 829759 PPS. AVG: 156197 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 788472 PPS. AVG: 149094 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 831675 PPS. AVG: 156556 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 860797 PPS. AVG: 163995 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 821209 PPS. AVG: 157271 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 820530 PPS. AVG: 157652 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 813991 PPS. AVG: 154926 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 841167 PPS. AVG: 157685 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 845899 PPS. AVG: 158491 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 807848 PPS. AVG: 152191 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 802499 PPS. AVG: 152620 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 255 flows. Max Node load: 861212 PPS. AVG: 170257 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 815406 PPS. AVG: 153121 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 765416 PPS. AVG: 142785 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 254 flows. Max Node load: 763030 PPS. AVG: 144607 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 758096 PPS. AVG: 143413 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 765256 PPS. AVG: 142359 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 807753 PPS. AVG: 152384 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 769349 PPS. AVG: 142987 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 255 flows. Max Node load: 773753 PPS. AVG: 142733 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 782992 PPS. AVG: 144099 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 770267 PPS. AVG: 144666 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 759926 PPS. AVG: 142247 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 747412 PPS. AVG: 140639 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 748827 PPS. AVG: 141224 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 752530 PPS. AVG: 143263 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 747007 PPS. AVG: 141478 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 708582 PPS. AVG: 136323 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 730840 PPS. AVG: 137073 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 706967 PPS. AVG: 136232 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 705013 PPS. AVG: 137384 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 245 flows. Max Node load: 712939 PPS. AVG: 139498 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 737377 PPS. AVG: 143534 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 2362288 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 1025081 PPS
+   -> Node 17: 569409 PPS
+   -> Node 1: 352457 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 339973 PPS
+   -> Link (2, 16): 264795 PPS
+   -> Link (6, 17): 233139 PPS
+    [WINNER] Knee-point alpha: 0.20
+  > Profile: bulk_heavy  (eff_avg=1183.0 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=1183.0 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 302472 PPS. AVG: 58420 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 257 flows. Max Node load: 306600 PPS. AVG: 65291 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 289729 PPS. AVG: 60507 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 303874 PPS. AVG: 58972 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 283379 PPS. AVG: 55268 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 284737 PPS. AVG: 60286 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 281733 PPS. AVG: 58124 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 272428 PPS. AVG: 58025 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 269073 PPS. AVG: 53307 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 260388 PPS. AVG: 51438 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 260264 PPS. AVG: 50166 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 185 flows. Max Node load: 128130 PPS. AVG: 26930 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 334451 PPS. AVG: 61301 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 264829 PPS. AVG: 51152 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 266698 PPS. AVG: 50377 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 258327 PPS. AVG: 48189 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 262308 PPS. AVG: 49117 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 252544 PPS. AVG: 47428 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 249118 PPS. AVG: 46627 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 248180 PPS. AVG: 46718 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 235831 PPS. AVG: 44594 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 248752 PPS. AVG: 46826 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 257463 PPS. AVG: 49051 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 245622 PPS. AVG: 47040 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 245419 PPS. AVG: 47154 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 243463 PPS. AVG: 46338 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 251592 PPS. AVG: 47163 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 253007 PPS. AVG: 47404 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 241626 PPS. AVG: 45520 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 240026 PPS. AVG: 45648 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 257587 PPS. AVG: 50924 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 243887 PPS. AVG: 45798 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 228935 PPS. AVG: 42707 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 228221 PPS. AVG: 43252 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 226745 PPS. AVG: 42894 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 228887 PPS. AVG: 42579 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 241598 PPS. AVG: 45578 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 230111 PPS. AVG: 42767 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 231428 PPS. AVG: 42691 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 234192 PPS. AVG: 43100 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 230385 PPS. AVG: 43269 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 227293 PPS. AVG: 42546 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 223550 PPS. AVG: 42065 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 223973 PPS. AVG: 42240 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 225080 PPS. AVG: 42850 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 223429 PPS. AVG: 42316 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 211936 PPS. AVG: 40774 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 218593 PPS. AVG: 40998 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 211453 PPS. AVG: 40747 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 210868 PPS. AVG: 41091 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 213239 PPS. AVG: 41724 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 220548 PPS. AVG: 42931 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 706556 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 306600 PPS
+   -> Node 17: 170309 PPS
+   -> Node 1: 105419 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 101685 PPS
+   -> Link (2, 16): 79200 PPS
+   -> Link (6, 17): 69731 PPS
+    [WINNER] Knee-point alpha: 0.20
+
+[BURST] 5× traffic intensity ...
+  > Profile: control_heavy  (eff_avg=148.3 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=148.3 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 2412303 PPS. AVG: 465919 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 257 flows. Max Node load: 2445222 PPS. AVG: 520717 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 2310667 PPS. AVG: 482559 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 2423482 PPS. AVG: 470321 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2260029 PPS. AVG: 440780 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2270859 PPS. AVG: 480800 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2246898 PPS. AVG: 463556 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 2172689 PPS. AVG: 462767 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2145930 PPS. AVG: 425135 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 2076664 PPS. AVG: 410236 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2075676 PPS. AVG: 400089 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 185 flows. Max Node load: 1021872 PPS. AVG: 214777 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 2667342 PPS. AVG: 488895 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2112082 PPS. AVG: 407952 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 2126992 PPS. AVG: 401768 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 2060234 PPS. AVG: 384320 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2091978 PPS. AVG: 391719 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 2014111 PPS. AVG: 378251 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1986782 PPS. AVG: 371863 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1979302 PPS. AVG: 372592 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 1880817 PPS. AVG: 355647 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 1983871 PPS. AVG: 373448 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 2053339 PPS. AVG: 391192 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1958907 PPS. AVG: 375154 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1957286 PPS. AVG: 376063 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1941688 PPS. AVG: 369559 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 2006513 PPS. AVG: 376141 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 2017801 PPS. AVG: 378064 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1927036 PPS. AVG: 363036 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1914275 PPS. AVG: 364058 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 2054330 PPS. AVG: 406130 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1945064 PPS. AVG: 365254 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 1825818 PPS. AVG: 340597 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 1820127 PPS. AVG: 344945 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1808356 PPS. AVG: 342096 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1825437 PPS. AVG: 339582 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1926808 PPS. AVG: 363496 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1835200 PPS. AVG: 341080 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 1845706 PPS. AVG: 340475 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 1867744 PPS. AVG: 343732 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 1837389 PPS. AVG: 345086 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1812722 PPS. AVG: 339316 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1782871 PPS. AVG: 335480 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1786248 PPS. AVG: 336874 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1795079 PPS. AVG: 341739 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1781905 PPS. AVG: 337480 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1690247 PPS. AVG: 325185 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1743341 PPS. AVG: 326972 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 1686394 PPS. AVG: 324967 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1681733 PPS. AVG: 327715 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 1700641 PPS. AVG: 332759 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1758934 PPS. AVG: 342384 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 5634986 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 2445222 PPS
+   -> Node 17: 1358265 PPS
+   -> Node 1: 840749 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 810968 PPS
+   -> Link (2, 16): 631641 PPS
+   -> Link (6, 17): 556128 PPS
+    [WINNER] Knee-point alpha: 0.03
+  > Profile: standard_imix  (eff_avg=353.8 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=353.8 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 1011281 PPS. AVG: 195321 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 257 flows. Max Node load: 1025081 PPS. AVG: 218294 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 968673 PPS. AVG: 202298 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 1015967 PPS. AVG: 197167 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 947445 PPS. AVG: 184783 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 951985 PPS. AVG: 201560 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 941940 PPS. AVG: 194331 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 910831 PPS. AVG: 194000 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 899613 PPS. AVG: 178224 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 254 flows. Max Node load: 870575 PPS. AVG: 171978 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 870161 PPS. AVG: 167725 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 185 flows. Max Node load: 428387 PPS. AVG: 90039 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 1118198 PPS. AVG: 204954 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 885423 PPS. AVG: 171021 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 245 flows. Max Node load: 891674 PPS. AVG: 168428 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 863687 PPS. AVG: 161114 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 876995 PPS. AVG: 164216 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 844352 PPS. AVG: 158569 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 832895 PPS. AVG: 155892 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 829759 PPS. AVG: 156197 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 788472 PPS. AVG: 149094 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 831675 PPS. AVG: 156556 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 860797 PPS. AVG: 163995 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 821209 PPS. AVG: 157271 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 820530 PPS. AVG: 157652 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 813991 PPS. AVG: 154926 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 841167 PPS. AVG: 157685 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 845899 PPS. AVG: 158491 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 807848 PPS. AVG: 152191 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 802499 PPS. AVG: 152620 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 255 flows. Max Node load: 861212 PPS. AVG: 170257 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 815406 PPS. AVG: 153121 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 765416 PPS. AVG: 142785 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 254 flows. Max Node load: 763030 PPS. AVG: 144607 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 758096 PPS. AVG: 143413 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 765256 PPS. AVG: 142359 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 807753 PPS. AVG: 152384 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 769349 PPS. AVG: 142987 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 255 flows. Max Node load: 773753 PPS. AVG: 142733 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 782992 PPS. AVG: 144099 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 770267 PPS. AVG: 144666 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 759926 PPS. AVG: 142247 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 747412 PPS. AVG: 140639 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 748827 PPS. AVG: 141224 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 752530 PPS. AVG: 143263 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 747007 PPS. AVG: 141478 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 708582 PPS. AVG: 136323 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 730840 PPS. AVG: 137073 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 706967 PPS. AVG: 136232 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 705013 PPS. AVG: 137384 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 245 flows. Max Node load: 712939 PPS. AVG: 139498 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 737377 PPS. AVG: 143534 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 2362288 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 1025081 PPS
+   -> Node 17: 569409 PPS
+   -> Node 1: 352457 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 339973 PPS
+   -> Link (2, 16): 264795 PPS
+   -> Link (6, 17): 233139 PPS
+    [WINNER] Knee-point alpha: 0.03
+  > Profile: bulk_heavy  (eff_avg=1183.0 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=1183.0 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 302472 PPS. AVG: 58420 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 257 flows. Max Node load: 306600 PPS. AVG: 65291 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 289729 PPS. AVG: 60507 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 303874 PPS. AVG: 58972 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 283379 PPS. AVG: 55268 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 284737 PPS. AVG: 60286 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 281733 PPS. AVG: 58124 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 272428 PPS. AVG: 58025 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 269073 PPS. AVG: 53307 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 260388 PPS. AVG: 51438 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 260264 PPS. AVG: 50166 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 185 flows. Max Node load: 128130 PPS. AVG: 26930 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 334451 PPS. AVG: 61301 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 264829 PPS. AVG: 51152 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 266698 PPS. AVG: 50377 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 258327 PPS. AVG: 48189 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 262308 PPS. AVG: 49117 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 252544 PPS. AVG: 47428 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 249118 PPS. AVG: 46627 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 248180 PPS. AVG: 46718 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 235831 PPS. AVG: 44594 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 248752 PPS. AVG: 46826 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 257463 PPS. AVG: 49051 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 245622 PPS. AVG: 47040 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 245419 PPS. AVG: 47154 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 243463 PPS. AVG: 46338 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 251592 PPS. AVG: 47163 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 253007 PPS. AVG: 47404 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 241626 PPS. AVG: 45520 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 240026 PPS. AVG: 45648 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 257587 PPS. AVG: 50924 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 243887 PPS. AVG: 45798 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 228935 PPS. AVG: 42707 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 228221 PPS. AVG: 43252 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 226745 PPS. AVG: 42894 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 228887 PPS. AVG: 42579 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 241598 PPS. AVG: 45578 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 230111 PPS. AVG: 42767 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 231428 PPS. AVG: 42691 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 234192 PPS. AVG: 43100 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 230385 PPS. AVG: 43269 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 227293 PPS. AVG: 42546 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 223550 PPS. AVG: 42065 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 223973 PPS. AVG: 42240 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 225080 PPS. AVG: 42850 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 223429 PPS. AVG: 42316 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 211936 PPS. AVG: 40774 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 218593 PPS. AVG: 40998 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 211453 PPS. AVG: 40747 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 210868 PPS. AVG: 41091 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 213239 PPS. AVG: 41724 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 220548 PPS. AVG: 42931 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 706556 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 306600 PPS
+   -> Node 17: 170309 PPS
+   -> Node 1: 105419 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 101685 PPS
+   -> Link (2, 16): 79200 PPS
+   -> Link (6, 17): 69731 PPS
+    [WINNER] Knee-point alpha: 0.03
+
+[BURST] 10× traffic intensity ...
+  > Profile: control_heavy  (eff_avg=148.3 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=148.3 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 2412303 PPS. AVG: 465919 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 257 flows. Max Node load: 2445222 PPS. AVG: 520717 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 2310667 PPS. AVG: 482559 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 2423482 PPS. AVG: 470321 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2260029 PPS. AVG: 440780 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2270859 PPS. AVG: 480800 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2246898 PPS. AVG: 463556 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 2172689 PPS. AVG: 462767 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2145930 PPS. AVG: 425135 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 2076664 PPS. AVG: 410236 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2075676 PPS. AVG: 400089 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 185 flows. Max Node load: 1021872 PPS. AVG: 214777 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 2667342 PPS. AVG: 488895 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2112082 PPS. AVG: 407952 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 2126992 PPS. AVG: 401768 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 2060234 PPS. AVG: 384320 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2091978 PPS. AVG: 391719 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 2014111 PPS. AVG: 378251 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1986782 PPS. AVG: 371863 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1979302 PPS. AVG: 372592 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 1880817 PPS. AVG: 355647 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 1983871 PPS. AVG: 373448 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 2053339 PPS. AVG: 391192 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1958907 PPS. AVG: 375154 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1957286 PPS. AVG: 376063 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1941688 PPS. AVG: 369559 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 2006513 PPS. AVG: 376141 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 2017801 PPS. AVG: 378064 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1927036 PPS. AVG: 363036 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1914275 PPS. AVG: 364058 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 2054330 PPS. AVG: 406130 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1945064 PPS. AVG: 365254 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 1825818 PPS. AVG: 340597 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 1820127 PPS. AVG: 344945 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1808356 PPS. AVG: 342096 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1825437 PPS. AVG: 339582 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1926808 PPS. AVG: 363496 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1835200 PPS. AVG: 341080 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 1845706 PPS. AVG: 340475 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 1867744 PPS. AVG: 343732 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 1837389 PPS. AVG: 345086 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1812722 PPS. AVG: 339316 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1782871 PPS. AVG: 335480 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1786248 PPS. AVG: 336874 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1795079 PPS. AVG: 341739 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1781905 PPS. AVG: 337480 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1690247 PPS. AVG: 325185 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1743341 PPS. AVG: 326972 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 1686394 PPS. AVG: 324967 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1681733 PPS. AVG: 327715 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 1700641 PPS. AVG: 332759 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1758934 PPS. AVG: 342384 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 5634986 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 2445222 PPS
+   -> Node 17: 1358265 PPS
+   -> Node 1: 840749 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 810968 PPS
+   -> Link (2, 16): 631641 PPS
+   -> Link (6, 17): 556128 PPS
+    [WINNER] Knee-point alpha: 0.93
+  > Profile: standard_imix  (eff_avg=353.8 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=353.8 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 1011281 PPS. AVG: 195321 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 257 flows. Max Node load: 1025081 PPS. AVG: 218294 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 968673 PPS. AVG: 202298 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 1015967 PPS. AVG: 197167 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 947445 PPS. AVG: 184783 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 951985 PPS. AVG: 201560 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 941940 PPS. AVG: 194331 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 910831 PPS. AVG: 194000 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 899613 PPS. AVG: 178224 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 254 flows. Max Node load: 870575 PPS. AVG: 171978 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 870161 PPS. AVG: 167725 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 185 flows. Max Node load: 428387 PPS. AVG: 90039 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 1118198 PPS. AVG: 204954 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 885423 PPS. AVG: 171021 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 245 flows. Max Node load: 891674 PPS. AVG: 168428 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 863687 PPS. AVG: 161114 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 876995 PPS. AVG: 164216 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 844352 PPS. AVG: 158569 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 832895 PPS. AVG: 155892 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 829759 PPS. AVG: 156197 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 788472 PPS. AVG: 149094 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 831675 PPS. AVG: 156556 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 860797 PPS. AVG: 163995 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 821209 PPS. AVG: 157271 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 820530 PPS. AVG: 157652 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 813991 PPS. AVG: 154926 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 841167 PPS. AVG: 157685 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 845899 PPS. AVG: 158491 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 807848 PPS. AVG: 152191 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 802499 PPS. AVG: 152620 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 255 flows. Max Node load: 861212 PPS. AVG: 170257 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 815406 PPS. AVG: 153121 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 765416 PPS. AVG: 142785 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 254 flows. Max Node load: 763030 PPS. AVG: 144607 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 758096 PPS. AVG: 143413 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 765256 PPS. AVG: 142359 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 807753 PPS. AVG: 152384 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 769349 PPS. AVG: 142987 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 255 flows. Max Node load: 773753 PPS. AVG: 142733 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 782992 PPS. AVG: 144099 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 770267 PPS. AVG: 144666 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 759926 PPS. AVG: 142247 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 747412 PPS. AVG: 140639 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 748827 PPS. AVG: 141224 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 752530 PPS. AVG: 143263 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 747007 PPS. AVG: 141478 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 708582 PPS. AVG: 136323 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 730840 PPS. AVG: 137073 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 706967 PPS. AVG: 136232 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 705013 PPS. AVG: 137384 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 245 flows. Max Node load: 712939 PPS. AVG: 139498 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 737377 PPS. AVG: 143534 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 2362288 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 1025081 PPS
+   -> Node 17: 569409 PPS
+   -> Node 1: 352457 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 339973 PPS
+   -> Link (2, 16): 264795 PPS
+   -> Link (6, 17): 233139 PPS
+    [WINNER] Knee-point alpha: 0.93
+  > Profile: bulk_heavy  (eff_avg=1183.0 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=1183.0 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 302472 PPS. AVG: 58420 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 257 flows. Max Node load: 306600 PPS. AVG: 65291 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 289729 PPS. AVG: 60507 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 303874 PPS. AVG: 58972 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 283379 PPS. AVG: 55268 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 284737 PPS. AVG: 60286 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 281733 PPS. AVG: 58124 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 272428 PPS. AVG: 58025 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 269073 PPS. AVG: 53307 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 260388 PPS. AVG: 51438 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 260264 PPS. AVG: 50166 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 185 flows. Max Node load: 128130 PPS. AVG: 26930 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 334451 PPS. AVG: 61301 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 264829 PPS. AVG: 51152 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 266698 PPS. AVG: 50377 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 258327 PPS. AVG: 48189 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 262308 PPS. AVG: 49117 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 252544 PPS. AVG: 47428 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 249118 PPS. AVG: 46627 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 248180 PPS. AVG: 46718 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 235831 PPS. AVG: 44594 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 248752 PPS. AVG: 46826 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 257463 PPS. AVG: 49051 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 245622 PPS. AVG: 47040 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 245419 PPS. AVG: 47154 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 243463 PPS. AVG: 46338 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 251592 PPS. AVG: 47163 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 253007 PPS. AVG: 47404 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 241626 PPS. AVG: 45520 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 240026 PPS. AVG: 45648 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 257587 PPS. AVG: 50924 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 243887 PPS. AVG: 45798 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 228935 PPS. AVG: 42707 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 228221 PPS. AVG: 43252 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 226745 PPS. AVG: 42894 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 228887 PPS. AVG: 42579 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 241598 PPS. AVG: 45578 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 230111 PPS. AVG: 42767 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 231428 PPS. AVG: 42691 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 234192 PPS. AVG: 43100 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 230385 PPS. AVG: 43269 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 227293 PPS. AVG: 42546 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 223550 PPS. AVG: 42065 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 223973 PPS. AVG: 42240 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 225080 PPS. AVG: 42850 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 223429 PPS. AVG: 42316 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 211936 PPS. AVG: 40774 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 218593 PPS. AVG: 40998 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 211453 PPS. AVG: 40747 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 210868 PPS. AVG: 41091 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 213239 PPS. AVG: 41724 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 220548 PPS. AVG: 42931 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 706556 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 306600 PPS
+   -> Node 17: 170309 PPS
+   -> Node 1: 105419 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 101685 PPS
+   -> Link (2, 16): 79200 PPS
+   -> Link (6, 17): 69731 PPS
+    [WINNER] Knee-point alpha: 0.93
+
+[BURST] 25× traffic intensity ...
+  > Profile: control_heavy  (eff_avg=148.3 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=148.3 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 2412303 PPS. AVG: 465919 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 257 flows. Max Node load: 2445222 PPS. AVG: 520717 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 2310667 PPS. AVG: 482559 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 2423482 PPS. AVG: 470321 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2260029 PPS. AVG: 440780 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2270859 PPS. AVG: 480800 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2246898 PPS. AVG: 463556 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 2172689 PPS. AVG: 462767 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2145930 PPS. AVG: 425135 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 2076664 PPS. AVG: 410236 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 2075676 PPS. AVG: 400089 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 185 flows. Max Node load: 1021872 PPS. AVG: 214777 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 2667342 PPS. AVG: 488895 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2112082 PPS. AVG: 407952 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 2126992 PPS. AVG: 401768 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 2060234 PPS. AVG: 384320 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 2091978 PPS. AVG: 391719 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 2014111 PPS. AVG: 378251 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1986782 PPS. AVG: 371863 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1979302 PPS. AVG: 372592 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 1880817 PPS. AVG: 355647 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 1983871 PPS. AVG: 373448 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 2053339 PPS. AVG: 391192 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1958907 PPS. AVG: 375154 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1957286 PPS. AVG: 376063 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1941688 PPS. AVG: 369559 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 2006513 PPS. AVG: 376141 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 2017801 PPS. AVG: 378064 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1927036 PPS. AVG: 363036 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1914275 PPS. AVG: 364058 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 2054330 PPS. AVG: 406130 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1945064 PPS. AVG: 365254 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 1825818 PPS. AVG: 340597 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 1820127 PPS. AVG: 344945 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1808356 PPS. AVG: 342096 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1825437 PPS. AVG: 339582 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1926808 PPS. AVG: 363496 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 1835200 PPS. AVG: 341080 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 1845706 PPS. AVG: 340475 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 1867744 PPS. AVG: 343732 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 1837389 PPS. AVG: 345086 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1812722 PPS. AVG: 339316 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1782871 PPS. AVG: 335480 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1786248 PPS. AVG: 336874 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1795079 PPS. AVG: 341739 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 1781905 PPS. AVG: 337480 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1690247 PPS. AVG: 325185 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 1743341 PPS. AVG: 326972 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 1686394 PPS. AVG: 324967 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 1681733 PPS. AVG: 327715 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 1700641 PPS. AVG: 332759 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 1758934 PPS. AVG: 342384 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 5634986 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 2445222 PPS
+   -> Node 17: 1358265 PPS
+   -> Node 1: 840749 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 810968 PPS
+   -> Link (2, 16): 631641 PPS
+   -> Link (6, 17): 556128 PPS
+    [WINNER] Knee-point alpha: 0.90
+  > Profile: standard_imix  (eff_avg=353.8 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=353.8 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 1011281 PPS. AVG: 195321 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 257 flows. Max Node load: 1025081 PPS. AVG: 218294 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 968673 PPS. AVG: 202298 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 1015967 PPS. AVG: 197167 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 947445 PPS. AVG: 184783 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 951985 PPS. AVG: 201560 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 941940 PPS. AVG: 194331 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 910831 PPS. AVG: 194000 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 899613 PPS. AVG: 178224 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 254 flows. Max Node load: 870575 PPS. AVG: 171978 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 870161 PPS. AVG: 167725 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 185 flows. Max Node load: 428387 PPS. AVG: 90039 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 1118198 PPS. AVG: 204954 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 885423 PPS. AVG: 171021 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 245 flows. Max Node load: 891674 PPS. AVG: 168428 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 863687 PPS. AVG: 161114 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 876995 PPS. AVG: 164216 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 844352 PPS. AVG: 158569 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 832895 PPS. AVG: 155892 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 829759 PPS. AVG: 156197 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 788472 PPS. AVG: 149094 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 247 flows. Max Node load: 831675 PPS. AVG: 156556 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 860797 PPS. AVG: 163995 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 821209 PPS. AVG: 157271 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 820530 PPS. AVG: 157652 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 813991 PPS. AVG: 154926 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 841167 PPS. AVG: 157685 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 845899 PPS. AVG: 158491 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 807848 PPS. AVG: 152191 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 802499 PPS. AVG: 152620 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 255 flows. Max Node load: 861212 PPS. AVG: 170257 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 815406 PPS. AVG: 153121 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 765416 PPS. AVG: 142785 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 254 flows. Max Node load: 763030 PPS. AVG: 144607 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 758096 PPS. AVG: 143413 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 765256 PPS. AVG: 142359 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 807753 PPS. AVG: 152384 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 252 flows. Max Node load: 769349 PPS. AVG: 142987 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 255 flows. Max Node load: 773753 PPS. AVG: 142733 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 253 flows. Max Node load: 782992 PPS. AVG: 144099 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 770267 PPS. AVG: 144666 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 759926 PPS. AVG: 142247 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 747412 PPS. AVG: 140639 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 748827 PPS. AVG: 141224 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 752530 PPS. AVG: 143263 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 251 flows. Max Node load: 747007 PPS. AVG: 141478 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 708582 PPS. AVG: 136323 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 248 flows. Max Node load: 730840 PPS. AVG: 137073 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 250 flows. Max Node load: 706967 PPS. AVG: 136232 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 249 flows. Max Node load: 705013 PPS. AVG: 137384 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 245 flows. Max Node load: 712939 PPS. AVG: 139498 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 246 flows. Max Node load: 737377 PPS. AVG: 143534 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 2362288 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 1025081 PPS
+   -> Node 17: 569409 PPS
+   -> Node 1: 352457 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 339973 PPS
+   -> Link (2, 16): 264795 PPS
+   -> Link (6, 17): 233139 PPS
+    [WINNER] Knee-point alpha: 0.90
+  > Profile: bulk_heavy  (eff_avg=1183.0 B) ...
+[OK] Detected Folder: Dataset/TestSet/Nobel-Germany. IMIX eff_avg=1183.0 B ...
+Processing 52 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0000.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 302472 PPS. AVG: 58420 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0005.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 257 flows. Max Node load: 306600 PPS. AVG: 65291 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0010.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 289729 PPS. AVG: 60507 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0015.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 303874 PPS. AVG: 58972 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0020.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 283379 PPS. AVG: 55268 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0025.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 284737 PPS. AVG: 60286 PPS
+   > Processed 5/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0030.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 281733 PPS. AVG: 58124 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0035.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 272428 PPS. AVG: 58025 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0040.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 269073 PPS. AVG: 53307 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0045.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 260388 PPS. AVG: 51438 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0055.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 260264 PPS. AVG: 50166 PPS
+   > Processed 10/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0100.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 185 flows. Max Node load: 128130 PPS. AVG: 26930 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0105.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 334451 PPS. AVG: 61301 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0110.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 264829 PPS. AVG: 51152 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0115.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 266698 PPS. AVG: 50377 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0120.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 258327 PPS. AVG: 48189 PPS
+   > Processed 15/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0125.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 262308 PPS. AVG: 49117 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0130.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 252544 PPS. AVG: 47428 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0135.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 249118 PPS. AVG: 46627 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0140.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 248180 PPS. AVG: 46718 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0150.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 235831 PPS. AVG: 44594 PPS
+   > Processed 20/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0155.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 247 flows. Max Node load: 248752 PPS. AVG: 46826 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0200.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 257463 PPS. AVG: 49051 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0205.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 245622 PPS. AVG: 47040 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0210.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 245419 PPS. AVG: 47154 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0215.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 243463 PPS. AVG: 46338 PPS
+   > Processed 25/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0220.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 251592 PPS. AVG: 47163 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0225.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 253007 PPS. AVG: 47404 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0230.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 241626 PPS. AVG: 45520 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0235.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 240026 PPS. AVG: 45648 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0050.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 257587 PPS. AVG: 50924 PPS
+   > Processed 30/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0145.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 243887 PPS. AVG: 45798 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0240.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 228935 PPS. AVG: 42707 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0245.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 254 flows. Max Node load: 228221 PPS. AVG: 43252 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0250.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 226745 PPS. AVG: 42894 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0255.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 228887 PPS. AVG: 42579 PPS
+   > Processed 35/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0300.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 241598 PPS. AVG: 45578 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0305.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 252 flows. Max Node load: 230111 PPS. AVG: 42767 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0310.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 255 flows. Max Node load: 231428 PPS. AVG: 42691 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0315.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 253 flows. Max Node load: 234192 PPS. AVG: 43100 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0320.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 230385 PPS. AVG: 43269 PPS
+   > Processed 40/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0325.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 227293 PPS. AVG: 42546 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0330.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 223550 PPS. AVG: 42065 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0335.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 223973 PPS. AVG: 42240 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0340.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 225080 PPS. AVG: 42850 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0345.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 251 flows. Max Node load: 223429 PPS. AVG: 42316 PPS
+   > Processed 45/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0350.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 211936 PPS. AVG: 40774 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0355.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 248 flows. Max Node load: 218593 PPS. AVG: 40998 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0400.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 250 flows. Max Node load: 211453 PPS. AVG: 40747 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0405.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 249 flows. Max Node load: 210868 PPS. AVG: 41091 PPS
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0410.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 245 flows. Max Node load: 213239 PPS. AVG: 41724 PPS
+   > Processed 50/52 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-germany17-DFN-5min-20050215-0415.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 246 flows. Max Node load: 220548 PPS. AVG: 42931 PPS
+--- PEAK SNAPSHOT: demandMatrix-germany17-DFN-5min-20050215-0005.xml ---
+    Total edge load: 706556 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 2: 306600 PPS
+   -> Node 17: 170309 PPS
+   -> Node 1: 105419 PPS
+Links with highest load in peak snapshot:
+   -> Link (2, 17): 101685 PPS
+   -> Link (2, 16): 79200 PPS
+   -> Link (6, 17): 69731 PPS
+    [WINNER] Knee-point alpha: 0.90
+
+[SUCCESS] Network_Optimization_Results.xlsx
+  465 runs: 5 bursts × 3 profiles × 31 alphas
+  Sheets: burst_1x | burst_3x | burst_5x | burst_10x | burst_25x | Pareto_Frontiers | Delay_Breakdown_QvP | Knee_Point_Evolution | Master_Data

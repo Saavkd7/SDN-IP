@@ -1,0 +1,5 @@
+Orlowski, S., Wessaly, R., Pioro, M., Tomaszewski, A. (2010).
+"SNDlib 1.0 - Survivable Network Design Library."
+Networks, Vol. 55, No. 3, pp. 276-286.
+DOI: 10.1002/net.20371
+Data available at: http://sndlib.zib.de

@@ -1,0 +1,121 @@
+======================================================================
+  KEVIN — EVALUACION DE RESULTADOS HONESTOS
+  Generado: 2026-05-28 06:55:49
+  MCS.py con delay honesto: P_Delay + Kingman_us/1000 (sin 1000ms penalty)
+======================================================================
+
+──────────────────────────────────────────────────────────────────────
+  SECCION 1: VALIDACION DEL FIX (Delay_ms = P + Kingman real)
+──────────────────────────────────────────────────────────────────────
+  Abilene        : Delay_ms max=21.36ms  [✓ LIMPIO]  Delay=P+Q max_err=0.000600ms
+  GEANT          : Delay_ms max=16.65ms  [✓ LIMPIO]  Delay=P+Q max_err=0.000000ms
+  Nobel-Germany  : Delay_ms max=3.26ms  [✓ LIMPIO]  Delay=P+Q max_err=0.000100ms
+
+──────────────────────────────────────────────────────────────────────
+  SECCION 2: KINMAN vs PROPAGACION — dominio de propagacion PROBADO
+──────────────────────────────────────────────────────────────────────
+  Topologia         P_Delay(ms)   Q_Kingman(µs)   Q/P ratio
+  Abilene                17.439          1.8613    0.01067%
+  GEANT                  12.777          0.0606    0.00047%
+  Nobel-Germany           2.440          0.8583    0.03518%
+  → Queueing = O(µs), propagacion = O(ms). 3 ordenes de magnitud.
+  → Contribucion de cola al delay total: <0.04% en todos los casos.
+
+──────────────────────────────────────────────────────────────────────
+  SECCION 3: IMIX INVARIANCE — probado matematicamente
+──────────────────────────────────────────────────────────────────────
+  Abilene        : max std entre perfiles IMIX = 0.003647ms  [✓ INVARIANTE]
+  GEANT          : max std entre perfiles IMIX = 0.000208ms  [✓ INVARIANTE]
+  Nobel-Germany  : max std entre perfiles IMIX = 0.002022ms  [✓ INVARIANTE]
+
+──────────────────────────────────────────────────────────────────────
+  SECCION 4: ESTADO POR TOPOLOGIA Y BURST (standard_imix)
+──────────────────────────────────────────────────────────────────────
+
+  Abilene:
+   Burst  alpha*      PD       Delay_rng(ms)   Watts_rng(W)         SLA_rng  Estado
+       1x    0.03  0.7022       [17.44,21.36]            368   [0.000,0.000]  ✓  valido
+       3x    0.30  0.5143       [17.44,21.36]            186   [0.000,0.000]  ✓  valido
+       5x    0.10  0.6230       [17.44,21.36]             96   [0.000,0.000]  ✓  valido
+      10x    0.47  0.1545       [17.44,21.36]             11   [0.000,0.000]  ✓  valido
+      25x    0.43  0.3640       [18.09,20.86]              5   [0.821,1.000]  ✓  valido
+
+  GEANT:
+   Burst  alpha*      PD       Delay_rng(ms)   Watts_rng(W)         SLA_rng  Estado
+       1x    0.90  0.2940       [12.06,16.65]              7   [0.000,0.014]  ✓  valido
+       3x    0.00  0.7071       [12.28,14.48]              0   [1.000,1.000]  ⚠  DEGENERATE (energia plana)
+       5x    0.00  0.7071       [12.28,14.48]              0   [1.000,1.000]  ⚠  DEGENERATE (energia plana)
+      10x    0.00  0.7071       [12.06,13.84]              0   [1.000,1.000]  ⚠  DEGENERATE (energia plana)
+      25x    0.00  0.7071       [12.06,12.98]              0   [1.000,1.000]  ⚠  DEGENERATE (energia plana)
+
+  Nobel-Germany:
+   Burst  alpha*      PD       Delay_rng(ms)   Watts_rng(W)         SLA_rng  Estado
+       1x    0.03  0.7030         [2.44,3.26]            370   [0.000,0.000]  ✓  valido
+       3x    0.20  0.6183         [2.44,3.26]            186   [0.000,0.000]  ✓  valido
+       5x    0.03  0.6786         [2.44,3.25]             96   [0.000,0.000]  ✓  valido
+      10x    0.93  0.3038         [2.44,3.25]              9   [0.000,0.000]  ✓  valido
+      25x    0.90  0.2156         [2.50,3.25]             17   [0.000,0.000]  ✓  valido
+
+──────────────────────────────────────────────────────────────────────
+  SECCION 5: ALPHA* TRAJECTORY
+──────────────────────────────────────────────────────────────────────
+  Abilene        : 1x→0.03 | 3x→0.30 | 5x→0.10 | 10x→0.47 | 25x→0.43
+  GEANT          : 1x→0.90 | 3x→0.00 | 5x→0.00 | 10x→0.00 | 25x→0.00
+  Nobel-Germany  : 1x→0.03 | 3x→0.20 | 5x→0.03 | 10x→0.93 | 25x→0.90
+
+──────────────────────────────────────────────────────────────────────
+  SECCION 6: DICTAMEN COMO REVISOR IEEE ESTRICTO
+──────────────────────────────────────────────────────────────────────
+
+  ABILENE ✓ USABLE
+  ─────────────────
+  + Delays reales: 17.4–21.4ms en todos los bursts. Sin contaminacion.
+  + SLA_viol = 0 para bursts 1x–10x. Operacion limpia.
+  + Bursts 1x–10x: rango de Watts 96–368W → Pareto frontier valido.
+  + Kingman Q/P = 0.01% → dominancia propagacion PROBADA.
+  - Burst 10x: Watts_range = 11W → frontera casi degenerada (PD=0.1545).
+  - Burst 25x: Watts_range = 5W + SLA 82–100% → frontera degenerada.
+  - Alpha* no-monotono: 0.03→0.30→0.10→0.47→0.43 (burst 5x retrocede a 0.10).
+  FRASE PARA PAPER: "Abilene opera sin violaciones SLA hasta burst 10x; a burst
+  25x la saturacion de capacidad elimina la diferenciacion energetica (5W de rango)
+  mientras alpha* converge hacia el balance energia–propagacion."
+
+  GEANT ⚠ SOLO USABLE A BURST 1x
+  ──────────────────────────────────
+  + Burst 1x: rango de delay 4.6ms, SLA=0%, Kingman Q/P=0.0005%. Valido.
+  - Burst 3x+: Watts_range=0W (degenerado), SLA_viol=100% para TODAS las configs.
+  - En saturacion total, todos los nodos requieren NEC_PF5240 → watts identicos.
+  - Pareto_Distance = 0.7071 = maximo matematico = solucion esquina, no interior.
+  - Alpha* = 0.00 para bursts 3x–25x: no hay optimizacion real.
+  CONCLUSION: GEANT representa una red backbone operando al limite de su capacidad.
+  Util para mostrar el "regimen de colapso" pero NO para demostrar trade-off alpha*.
+  FRASE PARA PAPER: "GEANT, con trafico pico real de backbone, alcanza saturacion
+  universal (SLA=100%) a partir de burst 3x. En este regimen la frontera Pareto
+  degenera: toda asignacion de hardware requiere NEC_PF5240, eliminando la
+  dimension energetica del trade-off."
+
+  NOBEL-GERMANY ⚠ DEGENERATE (no hay senal de delay)
+  ─────────────────────────────────────────────────────
+  + SLA_viol = 0 en TODOS los bursts. Red nunca satura.
+  - Delay_ms total range = 0.82ms en todos los bursts y alphas.
+  - Diferencias de delay < 1ms: el optimizer ajusta ruido, no fisica.
+  - Alpha* salta 0.03→0.20→0.03→0.93→0.90 (sin patron fisico claro).
+  - Watts_range colapsa a 9–17W en bursts 10x–25x.
+  CONCLUSION: Over-provisioned. No hay trade-off real que optimizar.
+  Solo util como "caso de validacion de cero violaciones".
+
+  CONTRIBUCIONES QUE SOBREVIVEN REVISION ESTRICTA:
+  ─────────────────────────────────────────────────
+  1. IMIX invariance: std < 0.004ms entre 3 perfiles. PROBADO matematicamente.
+  2. Kingman Q/P < 0.04%: propagacion domina en backbone hardware. PROBADO.
+  3. SLA_Violation_Rate como metrica de viabilidad separada: limpio y honesto.
+  4. Alpha* en Abilene (bursts 1x–10x): muestra non-monotonicity real.
+  5. Energia escala con burst: Abilene 314W→1490W (4.7x). REAL y verificable.
+
+  WHAT A REVIEWER WOULD REJECT:
+  ──────────────────────────────
+  - Usar GEANT para demostrar alpha* shifting (solo 1 burst utile).
+  - Usar Nobel-Germany para cualquier cosa excepto "zero-SLA baseline".
+  - Afirmar que alpha* es "no-monotono" sin explicar burst 5x en Abilene (0.10<0.30).
+  - Reportar Pareto_Distance=0.7071 en GEANT como resultado positivo
+    (es una solucion esquina degenerada, no un knee point real).

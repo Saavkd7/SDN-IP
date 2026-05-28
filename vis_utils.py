@@ -240,68 +240,71 @@ def plot_hardware_transition(df):
 
 
 # ---------------------------------------------------------------------------
-# Figure 4 — Queueing vs. Propagation Delay Crossover
+# Figure 4 — SLA Violation Rate vs. Burst Multiplier
 # ---------------------------------------------------------------------------
 def plot_delay_crossover(df):
     """
-    Semi-log plot of Q_Delay and P_Delay at the Pareto knee-point as a
-    function of burst multiplier (single panel, IMIX collapsed).
-    Annotates the burst level where queueing delay overtakes propagation
-    delay, validating the G/G/1 model's relevance to the placement decision.
+    SLA Violation Rate (fraction of failure scenarios where the hero node
+    saturates at rho >= 0.99) vs. burst multiplier at the Pareto knee-point.
+    Propagation delay (right axis) shows it remains stable while the
+    violation rate climbs — isolating the capacity-overflow effect cleanly.
+
+    This figure directly validates the G/G/1 utilisation model: the model
+    drives hardware tier selection precisely to keep violation rate low.
     """
+    # Use SLA_Violation_Rate if available, otherwise fall back to Q_Delay_ms/1000
+    has_sla = 'SLA_Violation_Rate' in df.columns
+
     knee_df = df[df['Is_Pareto_Knee'] == 'YES'].copy()
     bursts  = sorted(df['Burst_Multiplier'].unique())
 
-    grp = knee_df.groupby('Burst_Multiplier')[['Q_Delay_ms', 'P_Delay_ms']].mean()
-    grp = grp.reindex(bursts).fillna(0)
+    if has_sla:
+        grp = knee_df.groupby('Burst_Multiplier')[
+            ['SLA_Violation_Rate', 'P_Delay_ms']].mean().reindex(bursts).fillna(0)
+        sla_vals = grp['SLA_Violation_Rate'].values * 100.0   # → percentage
+    else:
+        grp = knee_df.groupby('Burst_Multiplier')[
+            ['Q_Delay_ms', 'P_Delay_ms']].mean().reindex(bursts).fillna(0)
+        sla_vals = (grp['Q_Delay_ms'].values / 1000.0) * 100.0  # approximate %
 
-    q_vals = grp['Q_Delay_ms'].values.copy()
-    p_vals = grp['P_Delay_ms'].values.copy()
-    # Replace zeros to allow log scale
-    q_vals[q_vals <= 0] = 1e-4
+    p_vals = grp['P_Delay_ms'].values
 
-    fig, ax = plt.subplots(figsize=(7.5, 4.2))
+    fig, ax1 = plt.subplots(figsize=(7.5, 4.5))
 
-    ax.semilogy(bursts, p_vals, color='#1f77b4', marker='o', ls='-',
-                lw=2.2, markersize=8, label='Propagation delay $D_p$')
-    ax.semilogy(bursts, q_vals, color='#d62728', marker='s', ls='--',
-                lw=2.2, markersize=8,
-                label='Queueing delay $D_q$  (G/G/1 Allen–Cunneen)')
+    color_sla  = '#d62728'
+    color_prop = '#1f77b4'
 
-    # Shade the region where queueing dominates
-    dom_start = None
-    for i, b in enumerate(bursts):
-        if q_vals[i] >= p_vals[i]:
-            dom_start = b
-            break
-    if dom_start is not None:
-        ax.axvspan(dom_start * 0.85, max(bursts) * 1.05,
-                   alpha=0.08, color='#d62728',
-                   label='Queueing-dominant region')
+    ax1.bar(range(len(bursts)), sla_vals, color=color_sla, alpha=0.75,
+            edgecolor='black', linewidth=0.6,
+            label='SLA Violation Rate — $\\rho \\geq 0.99$ (left axis)')
+    for i, (b, v) in enumerate(zip(bursts, sla_vals)):
+        ax1.text(i, v + 1.5, f'{v:.0f}%', ha='center', va='bottom',
+                 fontsize=9, fontweight='bold', color=color_sla)
 
-    # Annotate burst-25× values
-    if 25 in bursts:
-        idx25 = bursts.index(25)
-        q25, p25 = float(q_vals[idx25]), float(p_vals[idx25])
-        if q25 > 0 and p25 > 0:
-            ratio = q25 / p25
-            ax.annotate(
-                f'$D_q$ = {q25:.0f} ms\n= {ratio:.0f}$\\times$ $D_p$',
-                xy=(25, q25), xytext=(18, q25 * 4),
-                arrowprops=dict(arrowstyle='->', color='#d62728', lw=1.1),
-                fontsize=8.5, color='#d62728')
+    ax1.set_xticks(range(len(bursts)))
+    ax1.set_xticklabels([f'{b}×' for b in bursts])
+    ax1.set_xlabel('Burst Multiplier (Traffic Intensity Relative to Nominal)')
+    ax1.set_ylabel('SLA Violation Rate (% of failure scenarios)', color=color_sla)
+    ax1.tick_params(axis='y', labelcolor=color_sla)
+    ax1.set_ylim(0, 115)
 
-    ax.set_xticks(bursts)
-    ax.set_xticklabels([f'{b}×' for b in bursts])
-    ax.set_xlabel('Burst Multiplier')
-    ax.set_ylabel('Delay (ms, log scale)')
-    ax.set_title(
-        'Queueing Delay Dominance Under Traffic Stress\n'
-        'Validates inclusion of the G/G/1 model in placement scoring',
+    ax2 = ax1.twinx()
+    ax2.plot(range(len(bursts)), p_vals, color=color_prop, marker='o',
+             ls='-', lw=2.2, markersize=7,
+             label='Propagation delay $D_p$ (right axis)')
+    ax2.set_ylabel('Propagation Delay (ms)', color=color_prop)
+    ax2.tick_params(axis='y', labelcolor=color_prop)
+
+    lines1, labels1 = ax1.get_legend_handles_labels()
+    lines2, labels2 = ax2.get_legend_handles_labels()
+    ax1.legend(lines1 + lines2, labels1 + labels2, loc='upper left', fontsize=8.5)
+
+    ax1.set_title(
+        'G/G/1 Utilisation Model — SLA Violation Rate at Pareto Knee-Point\n'
+        'Fraction of failure scenarios where hero capacity is exceeded ($\\rho \\geq 0.99$)',
         fontsize=11)
-    ax.legend(fontsize=9)
     fig.tight_layout()
-    _save(fig, 'Fig4_Delay_Crossover.pdf')
+    _save(fig, 'Fig4_SLA_Violation_Rate.pdf')
 
 
 # ---------------------------------------------------------------------------

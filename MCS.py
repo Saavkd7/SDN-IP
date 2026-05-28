@@ -175,12 +175,20 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table,
     - Static C^2[S] per hardware class (cs_justification.py).
     - Allen-Cunneen G/G/1 MEAN queueing delay:
         E[W_q] = rho/(1-rho) * (C^2[T] + C^2[S])/2 * E[S]
-    Returns avg total delay, avg queueing delay, avg propagation delay [ms].
+
+    Returns (5-tuple):
+      avg_honest_delay_ms    : prop + real Kingman [ms]; SLA scenarios contribute propagation only
+      avg_kingman_ms         : avg real G/G/1 queueing [ms]; NaN when all scenarios violate SLA
+      avg_p_delay_ms         : pure propagation delay [ms]
+      sla_violation_rate     : fraction of failure scenarios where rho >= 0.99 (0.0–1.0)
+      avg_q_kingman_us       : avg real G/G/1 queueing [µs]; NaN when all scenarios violate SLA
     """
-    total_delay = 0.0
+    total_honest_delay = 0.0     # prop + real Kingman; 0 Kingman contribution for SLA scenarios
+    total_p_delay      = 0.0
+    sla_violations     = 0       # count of failure scenarios where best hero saturates
+    kingman_q_us_sum   = 0.0     # sum of actual G/G/1 delay in µs (non-SLA scenarios only)
+    kingman_count      = 0       # denominator for Kingman average
     evaluated_failures = 0
-    total_q_delay=0
-    total_p_delay=0
     
     for (u, v), affected in h_dict.items():
         if not affected: continue
@@ -244,15 +252,27 @@ def get_pure_recovery_delay(G, placement_set, h_dict, cand_table,
                 best_hero_q=node_delay
                 best_hero_p=prop_delay
                 
-        total_delay += best_hero_delay
-        total_q_delay += best_hero_q
         total_p_delay += best_hero_p
+        if best_hero_q >= 999.0:                          # SLA violated: rho >= 0.99
+            sla_violations += 1
+            total_honest_delay += best_hero_p             # queueing undefined; propagation only
+        else:
+            kingman_q_us_sum += best_hero_q * 1000.0      # ms → µs
+            kingman_count += 1
+            total_honest_delay += best_hero_p + best_hero_q  # prop + real Kingman
         evaluated_failures += 1
-        
+
     if evaluated_failures == 0:
-        return float('inf'), float('inf'), float('inf')
-        
-    return total_delay / evaluated_failures, total_q_delay/evaluated_failures, total_p_delay/evaluated_failures 
+        return float('inf'), float('nan'), float('inf'), 0.0, float('nan')
+
+    sla_rate       = sla_violations / evaluated_failures
+    avg_kingman_us = (kingman_q_us_sum / kingman_count)          if kingman_count > 0 else float('nan')
+    avg_kingman_ms = (kingman_q_us_sum / kingman_count / 1000.0) if kingman_count > 0 else float('nan')
+    return (total_honest_delay / evaluated_failures,   # prop + real Kingman (no 1000ms penalty)
+            avg_kingman_ms,                             # honest Q delay [ms]; NaN if all SLA
+            total_p_delay      / evaluated_failures,
+            sla_rate,
+            avg_kingman_us)
 
 def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table,
                          eff_avg_bytes: float = 800.0, per_flow_ca2_map=None, per_node_ca2_map=None):
@@ -337,15 +357,17 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
         watts = total_scenario_watts
                                                      
         # --- ETAPA 2: EL TRIBUNAL (Inyectando la decisión temporal) ---
-        pure_delay, q_delay, p_delay = get_pure_recovery_delay(
+        pure_delay, q_delay, p_delay, sla_rate, kingman_us = get_pure_recovery_delay(
             G, s, h_dict, cand_table, node_traffic_pps, edge_traffic_pps,
             current_hero_hw_map, eff_avg_bytes=eff_avg_bytes,
             per_flow_ca2_map=per_flow_ca2_map, per_node_ca2_map=per_node_ca2_map
         )
-        
+
         raw_results.append({
-            'set': s, 'watts': watts, 'delay': pure_delay, 
-            'q_delay': q_delay, 'p_delay': p_delay, 'hw_map': current_hero_hw_map
+            'set': s, 'watts': watts, 'delay': pure_delay,
+            'q_delay': q_delay, 'p_delay': p_delay,
+            'sla_rate': sla_rate, 'kingman_us': kingman_us,
+            'hw_map': current_hero_hw_map
         })
 
     es, ds = [r['watts'] for r in raw_results], [r['delay'] for r in raw_results]
@@ -365,7 +387,10 @@ def best_green_placement(G, valid_sets, alpha, node_traffic_pps, edge_traffic_pp
         if score < best_score: 
             best_score, winner = score, r
         
-    return winner['set'], winner['watts'], winner['delay'], winner['q_delay'], winner['p_delay'], best_score, winner['hw_map'], raw_results
+    return (winner['set'], winner['watts'], winner['delay'],
+            winner['q_delay'], winner['p_delay'],
+            winner['sla_rate'], winner['kingman_us'],
+            best_score, winner['hw_map'], raw_results)
 
 #======================================================================================================================================================================================================
 # Optimal Alpha Computation
@@ -377,7 +402,7 @@ def calculate_optimal_alpha(G, valid_sets, node_traffic_pps, edge_traffic_pps, h
     raw_results = []
     
     for a in alphas_to_test:
-        _, w_watts, w_delay, _, _, _, _, _ = best_green_placement(
+        _, w_watts, w_delay, _, _, _, _, _, _, _ = best_green_placement(
             G, valid_sets, a, node_traffic_pps, edge_traffic_pps, h_dict, cand_table,
             eff_avg_bytes=eff_avg_bytes, per_flow_ca2_map=per_flow_ca2_map,
             per_node_ca2_map=per_node_ca2_map
@@ -459,14 +484,16 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
             # Single pass: collect all alpha results (no redundant sweeps).
             profile_results = []
             for alpha in alphas_to_test:
-                w_set, w_watts, w_delay, w_q_delay, w_p_delay, b_score, w_hw_map, _ = best_green_placement(
+                w_set, w_watts, w_delay, w_q_delay, w_p_delay, w_sla_rate, w_kingman_us, b_score, w_hw_map, _ = best_green_placement(
                     G, valid_sets, alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table,
                     eff_avg_bytes=eff_avg, per_flow_ca2_map=per_flow_ca2_map,
                     per_node_ca2_map=per_node_ca2_map
                 )
                 profile_results.append({
                     'alpha': alpha, 'set': w_set, 'watts': w_watts, 'delay': w_delay,
-                    'q_delay': w_q_delay, 'p_delay': w_p_delay, 'score': b_score, 'hw_map': w_hw_map
+                    'q_delay': w_q_delay, 'p_delay': w_p_delay,
+                    'sla_rate': w_sla_rate, 'kingman_us': w_kingman_us,
+                    'score': b_score, 'hw_map': w_hw_map
                 })
 
             e_vals = [r['watts'] for r in profile_results]
@@ -487,10 +514,12 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
                 w_set     = r['set']
                 w_watts   = r['watts']
                 w_delay   = r['delay']
-                w_q_delay = r['q_delay']
-                w_p_delay = r['p_delay']
-                b_score   = r['score']
-                w_hw_map  = r['hw_map']
+                w_q_delay    = r['q_delay']
+                w_p_delay    = r['p_delay']
+                w_sla_rate   = r['sla_rate']
+                w_kingman_us = r['kingman_us']
+                b_score      = r['score']
+                w_hw_map     = r['hw_map']
 
                 norm_e = (w_watts - e_min) / e_range
                 norm_d = (w_delay - d_min) / d_range
@@ -521,8 +550,10 @@ def export_research_data_to_excel(G, valid_sets, loader, dataset_folder, h_dict,
                     'Alpha':               round(alpha, 2),
                     'Watts_Total':         round(w_watts, 2),
                     'Delay_ms':            round(w_delay, 4),
-                    'Q_Delay_ms':          round(w_q_delay, 4),
+                    'Q_Delay_ms':          round(w_q_delay, 4),        # avg real G/G/1 queueing [ms]; NaN when all scenarios violate SLA
                     'P_Delay_ms':          round(w_p_delay, 4),
+                    'SLA_Violation_Rate':  round(w_sla_rate, 4),       # fraction of failures where rho>=0.99
+                    'Q_Delay_Kingman_us':  round(w_kingman_us, 4),     # actual G/G/1 delay [µs], rho<0.99 only
                     'Pareto_Distance':     round(pareto_dist, 4),
                     'Norm_Energy':         round(norm_e, 4),
                     'Norm_Delay':          round(norm_d, 4),
@@ -627,7 +658,7 @@ if __name__ == "__main__":
         per_node_ca2_map=per_node_ca2_map
     )
 
-    w_set, w_watts, w_delay, w_q_delay, w_p_delay, b_score, w_hw_map, raw_results = best_green_placement(
+    w_set, w_watts, w_delay, w_q_delay, w_p_delay, w_sla_rate, w_kingman_us, b_score, w_hw_map, raw_results = best_green_placement(
         G, valid_sets, optimal_alpha, node_traffic_pps, edge_traffic_pps, h_dict, cand_table,
         eff_avg_bytes=EFF_AVG, per_flow_ca2_map=per_flow_ca2_map,
         per_node_ca2_map=per_node_ca2_map

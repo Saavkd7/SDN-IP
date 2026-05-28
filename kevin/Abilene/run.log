@@ -1,0 +1,2061 @@
+Toplogy cleaning (k-core=2) RUN:
+ -> Removed Nodes (1): [1]
+ -> Removed Links (1): [(1, 2)]
+
+[INFO] Scanning real traffic patterns from: Abilene
+[IMIX] Standard Internet Mix: 7×64B + 4×570B + 1×1518B  [RFC 6985 §6]
+[IMIX] effective_avg=353.8 B  →  Layer-1-gated capacity enforced
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=353.8 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420469 PPS. AVG: 268914 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 416034 PPS. AVG: 270536 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 421294 PPS. AVG: 279103 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 421691 PPS. AVG: 272823 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420243 PPS. AVG: 268616 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 406769 PPS. AVG: 261590 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 422140 PPS. AVG: 271509 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420744 PPS. AVG: 269709 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 408189 PPS. AVG: 268616 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 393286 PPS. AVG: 258617 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 419334 PPS. AVG: 263270 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429962 PPS. AVG: 270466 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 426510 PPS. AVG: 276567 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 427644 PPS. AVG: 274438 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 430359 PPS. AVG: 274946 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 446719 PPS. AVG: 278263 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 443011 PPS. AVG: 283397 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 445070 PPS. AVG: 277333 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 422920 PPS. AVG: 263122 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429124 PPS. AVG: 277303 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428467 PPS. AVG: 278892 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429791 PPS. AVG: 271316 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 418921 PPS. AVG: 264330 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428239 PPS. AVG: 271135 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428820 PPS. AVG: 277716 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 455666 PPS. AVG: 282265 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 450364 PPS. AVG: 284401 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 432114 PPS. AVG: 272923 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 440357 PPS. AVG: 283630 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 434727 PPS. AVG: 280028 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 395357 PPS. AVG: 255863 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 415796 PPS. AVG: 273431 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 451907 PPS. AVG: 297647 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 445172 PPS. AVG: 288844 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447490 PPS. AVG: 286698 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 441655 PPS. AVG: 276077 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447812 PPS. AVG: 283778 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 448133 PPS. AVG: 282344 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 455185 PPS. AVG: 292204 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 495034 PPS. AVG: 306613 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 497736 PPS. AVG: 311299 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 435863 PPS. AVG: 280205 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 487638 PPS. AVG: 312129 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447648 PPS. AVG: 287702 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 458449 PPS. AVG: 298639 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 449651 PPS. AVG: 292903 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 444615 PPS. AVG: 284738 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 430400 PPS. AVG: 274719 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 466108 PPS. AVG: 294746 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 460659 PPS. AVG: 293163 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 444342 PPS. AVG: 292239 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 2447779 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 497736 PPS
+   -> Node 12: 434663 PPS
+   -> Node 2: 409079 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 322470 PPS
+   -> Link (2, 12): 309817 PPS
+   -> Link (3, 6): 304448 PPS
+[CA2] Estimating per-flow C^2[T] from 51 snapshots in Abilene.
+[CA2] 110 flows characterised; 0 skipped (N<5); 0 skipped (mean<1.0 pps). Mean C^2[T]_i = 0.106, min = 0.002, max = 1.209.
+
+[ANALYSIS] Calculating analytical Pareto Knee-Point (Optimal Alpha)...
+[WINNER] Optimal Knee-Point Alpha analytically locked at: 0.03333333333333333
+
+============================================================
+   FINAL SIMULATION: PAR=1x | IMIX=Standard Internet Mix: 7×64B + 4×570B + 1×1518B
+============================================================
+ [★] OPTIMAL ALPHA    : 0.03333333333333333 (Pareto Knee-Point)
+ [★] WINNER HERO SET  : ['ATLAng', 'CHINng', 'KSCYng', 'SNVAng']
+ [🛠] HERO HW MIX     : 0 NEC, 4 HP, 0 Zodiac
+ [📡] PASSIVE HW MIX  : 0 NEC, 7 HP, 0 Zodiac
+ [🌍] TOTAL NET POWER  : 316.15 Watts
+ [⏱] AVG RESP. DELAY  : 17.44 ms
+ [⚖] ALPHA SCORE      : 0.0008
+============================================================
+
+
+[EXCEL ENGINE] Burst×IMIX Pareto sweep: 465 deterministic runs (5 bursts × 3 profiles × 31 alphas)
+[DELAY MODEL] Allen-Cunneen G/G/1: E[W_q] = rho/(1-rho) × (C²[T]+C²[S])/2 × E[S]
+[C²[S]] ZodiacFX=1.2, HP3800=0.05, NEC_PF5240=0.002 (cs_justification.py)
+[C²[T]] Empirical, IMIX- and burst-invariant — shared across all configurations
+  control_heavy   eff_avg=148.3 B  [RFC 6985 §5, small-packet variant]
+  standard_imix   eff_avg=353.8 B  [RFC 6985 §6]
+  bulk_heavy      eff_avg=1183.0 B  [RFC 6985 §5, large-packet variant]
+
+[BURST] 1× traffic intensity ...
+  > Profile: control_heavy  (eff_avg=148.3 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=148.3 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1002985 PPS. AVG: 641466 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 992404 PPS. AVG: 645335 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1004952 PPS. AVG: 665771 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1005898 PPS. AVG: 650791 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1002444 PPS. AVG: 640755 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 970303 PPS. AVG: 623995 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1006971 PPS. AVG: 647655 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1003641 PPS. AVG: 643361 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 973691 PPS. AVG: 640754 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 938142 PPS. AVG: 616902 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1000277 PPS. AVG: 628003 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1025627 PPS. AVG: 645167 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1017394 PPS. AVG: 659721 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1020100 PPS. AVG: 654642 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1026575 PPS. AVG: 655855 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1065601 PPS. AVG: 663766 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1056754 PPS. AVG: 676013 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1061667 PPS. AVG: 661549 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1008831 PPS. AVG: 627649 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1023629 PPS. AVG: 661477 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1022063 PPS. AVG: 665268 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1025222 PPS. AVG: 647195 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 999290 PPS. AVG: 630531 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1021519 PPS. AVG: 646763 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1022905 PPS. AVG: 662462 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1086943 PPS. AVG: 673313 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1074295 PPS. AVG: 678407 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1030761 PPS. AVG: 651030 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1050425 PPS. AVG: 676568 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1036996 PPS. AVG: 667977 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 943083 PPS. AVG: 610333 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 991836 PPS. AVG: 652240 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1077975 PPS. AVG: 710005 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1061910 PPS. AVG: 689007 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1067441 PPS. AVG: 683888 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1053521 PPS. AVG: 658553 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1068208 PPS. AVG: 676923 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1068974 PPS. AVG: 673501 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1085796 PPS. AVG: 697022 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1180851 PPS. AVG: 731393 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1187295 PPS. AVG: 742570 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1039704 PPS. AVG: 668399 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1163208 PPS. AVG: 744551 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1067816 PPS. AVG: 686282 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1093581 PPS. AVG: 712372 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1072596 PPS. AVG: 698690 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1060582 PPS. AVG: 679212 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1026674 PPS. AVG: 655312 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1111851 PPS. AVG: 703086 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1098852 PPS. AVG: 699309 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1059929 PPS. AVG: 697106 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 5838916 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 1187295 PPS
+   -> Node 12: 1036841 PPS
+   -> Node 2: 975814 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 769217 PPS
+   -> Link (2, 12): 739037 PPS
+   -> Link (3, 6): 726228 PPS
+    [WINNER] Knee-point alpha: 0.03
+  > Profile: standard_imix  (eff_avg=353.8 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=353.8 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420469 PPS. AVG: 268914 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 416034 PPS. AVG: 270536 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 421294 PPS. AVG: 279103 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 421691 PPS. AVG: 272823 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420243 PPS. AVG: 268616 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 406769 PPS. AVG: 261590 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 422140 PPS. AVG: 271509 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420744 PPS. AVG: 269709 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 408189 PPS. AVG: 268616 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 393286 PPS. AVG: 258617 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 419334 PPS. AVG: 263270 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429962 PPS. AVG: 270466 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 426510 PPS. AVG: 276567 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 427644 PPS. AVG: 274438 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 430359 PPS. AVG: 274946 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 446719 PPS. AVG: 278263 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 443011 PPS. AVG: 283397 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 445070 PPS. AVG: 277333 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 422920 PPS. AVG: 263122 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429124 PPS. AVG: 277303 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428467 PPS. AVG: 278892 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429791 PPS. AVG: 271316 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 418921 PPS. AVG: 264330 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428239 PPS. AVG: 271135 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428820 PPS. AVG: 277716 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 455666 PPS. AVG: 282265 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 450364 PPS. AVG: 284401 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 432114 PPS. AVG: 272923 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 440357 PPS. AVG: 283630 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 434727 PPS. AVG: 280028 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 395357 PPS. AVG: 255863 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 415796 PPS. AVG: 273431 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 451907 PPS. AVG: 297647 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 445172 PPS. AVG: 288844 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447490 PPS. AVG: 286698 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 441655 PPS. AVG: 276077 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447812 PPS. AVG: 283778 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 448133 PPS. AVG: 282344 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 455185 PPS. AVG: 292204 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 495034 PPS. AVG: 306613 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 497736 PPS. AVG: 311299 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 435863 PPS. AVG: 280205 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 487638 PPS. AVG: 312129 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447648 PPS. AVG: 287702 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 458449 PPS. AVG: 298639 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 449651 PPS. AVG: 292903 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 444615 PPS. AVG: 284738 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 430400 PPS. AVG: 274719 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 466108 PPS. AVG: 294746 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 460659 PPS. AVG: 293163 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 444342 PPS. AVG: 292239 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 2447779 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 497736 PPS
+   -> Node 12: 434663 PPS
+   -> Node 2: 409079 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 322470 PPS
+   -> Link (2, 12): 309817 PPS
+   -> Link (3, 6): 304448 PPS
+    [WINNER] Knee-point alpha: 0.03
+  > Profile: bulk_heavy  (eff_avg=1183.0 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=1183.0 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125762 PPS. AVG: 80432 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 124435 PPS. AVG: 80917 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126008 PPS. AVG: 83479 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126127 PPS. AVG: 81601 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125694 PPS. AVG: 80343 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 121664 PPS. AVG: 78241 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126261 PPS. AVG: 81208 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125844 PPS. AVG: 80669 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 122089 PPS. AVG: 80343 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 117631 PPS. AVG: 77352 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125422 PPS. AVG: 78744 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128601 PPS. AVG: 80896 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 127568 PPS. AVG: 82721 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 127908 PPS. AVG: 82084 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128720 PPS. AVG: 82236 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133613 PPS. AVG: 83228 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132504 PPS. AVG: 84763 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133120 PPS. AVG: 82950 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126495 PPS. AVG: 78699 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128350 PPS. AVG: 82941 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128154 PPS. AVG: 83416 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128550 PPS. AVG: 81150 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125298 PPS. AVG: 79061 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128086 PPS. AVG: 81096 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128259 PPS. AVG: 83064 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 136289 PPS. AVG: 84425 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134703 PPS. AVG: 85064 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 129245 PPS. AVG: 81631 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 131710 PPS. AVG: 84833 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 130026 PPS. AVG: 83756 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 118251 PPS. AVG: 76528 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 124364 PPS. AVG: 81783 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 135165 PPS. AVG: 89026 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133150 PPS. AVG: 86393 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133844 PPS. AVG: 85751 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132098 PPS. AVG: 82574 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133940 PPS. AVG: 84878 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134036 PPS. AVG: 84449 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 136145 PPS. AVG: 87398 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 148064 PPS. AVG: 91707 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 148872 PPS. AVG: 93109 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 130366 PPS. AVG: 83809 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 145852 PPS. AVG: 93357 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133891 PPS. AVG: 86051 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 137121 PPS. AVG: 89323 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134490 PPS. AVG: 87607 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132984 PPS. AVG: 85165 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128732 PPS. AVG: 82168 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 139412 PPS. AVG: 88158 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 137782 PPS. AVG: 87685 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132902 PPS. AVG: 87408 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 732127 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 148872 PPS
+   -> Node 12: 130007 PPS
+   -> Node 2: 122355 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 96450 PPS
+   -> Link (2, 12): 92666 PPS
+   -> Link (3, 6): 91060 PPS
+    [WINNER] Knee-point alpha: 0.03
+
+[BURST] 3× traffic intensity ...
+  > Profile: control_heavy  (eff_avg=148.3 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=148.3 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1002985 PPS. AVG: 641466 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 992404 PPS. AVG: 645335 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1004952 PPS. AVG: 665771 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1005898 PPS. AVG: 650791 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1002444 PPS. AVG: 640755 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 970303 PPS. AVG: 623995 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1006971 PPS. AVG: 647655 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1003641 PPS. AVG: 643361 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 973691 PPS. AVG: 640754 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 938142 PPS. AVG: 616902 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1000277 PPS. AVG: 628003 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1025627 PPS. AVG: 645167 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1017394 PPS. AVG: 659721 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1020100 PPS. AVG: 654642 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1026575 PPS. AVG: 655855 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1065601 PPS. AVG: 663766 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1056754 PPS. AVG: 676013 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1061667 PPS. AVG: 661549 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1008831 PPS. AVG: 627649 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1023629 PPS. AVG: 661477 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1022063 PPS. AVG: 665268 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1025222 PPS. AVG: 647195 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 999290 PPS. AVG: 630531 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1021519 PPS. AVG: 646763 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1022905 PPS. AVG: 662462 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1086943 PPS. AVG: 673313 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1074295 PPS. AVG: 678407 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1030761 PPS. AVG: 651030 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1050425 PPS. AVG: 676568 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1036996 PPS. AVG: 667977 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 943083 PPS. AVG: 610333 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 991836 PPS. AVG: 652240 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1077975 PPS. AVG: 710005 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1061910 PPS. AVG: 689007 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1067441 PPS. AVG: 683888 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1053521 PPS. AVG: 658553 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1068208 PPS. AVG: 676923 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1068974 PPS. AVG: 673501 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1085796 PPS. AVG: 697022 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1180851 PPS. AVG: 731393 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1187295 PPS. AVG: 742570 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1039704 PPS. AVG: 668399 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1163208 PPS. AVG: 744551 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1067816 PPS. AVG: 686282 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1093581 PPS. AVG: 712372 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1072596 PPS. AVG: 698690 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1060582 PPS. AVG: 679212 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1026674 PPS. AVG: 655312 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1111851 PPS. AVG: 703086 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1098852 PPS. AVG: 699309 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1059929 PPS. AVG: 697106 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 5838916 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 1187295 PPS
+   -> Node 12: 1036841 PPS
+   -> Node 2: 975814 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 769217 PPS
+   -> Link (2, 12): 739037 PPS
+   -> Link (3, 6): 726228 PPS
+    [WINNER] Knee-point alpha: 0.30
+  > Profile: standard_imix  (eff_avg=353.8 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=353.8 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420469 PPS. AVG: 268914 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 416034 PPS. AVG: 270536 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 421294 PPS. AVG: 279103 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 421691 PPS. AVG: 272823 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420243 PPS. AVG: 268616 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 406769 PPS. AVG: 261590 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 422140 PPS. AVG: 271509 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420744 PPS. AVG: 269709 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 408189 PPS. AVG: 268616 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 393286 PPS. AVG: 258617 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 419334 PPS. AVG: 263270 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429962 PPS. AVG: 270466 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 426510 PPS. AVG: 276567 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 427644 PPS. AVG: 274438 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 430359 PPS. AVG: 274946 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 446719 PPS. AVG: 278263 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 443011 PPS. AVG: 283397 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 445070 PPS. AVG: 277333 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 422920 PPS. AVG: 263122 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429124 PPS. AVG: 277303 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428467 PPS. AVG: 278892 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429791 PPS. AVG: 271316 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 418921 PPS. AVG: 264330 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428239 PPS. AVG: 271135 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428820 PPS. AVG: 277716 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 455666 PPS. AVG: 282265 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 450364 PPS. AVG: 284401 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 432114 PPS. AVG: 272923 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 440357 PPS. AVG: 283630 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 434727 PPS. AVG: 280028 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 395357 PPS. AVG: 255863 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 415796 PPS. AVG: 273431 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 451907 PPS. AVG: 297647 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 445172 PPS. AVG: 288844 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447490 PPS. AVG: 286698 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 441655 PPS. AVG: 276077 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447812 PPS. AVG: 283778 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 448133 PPS. AVG: 282344 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 455185 PPS. AVG: 292204 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 495034 PPS. AVG: 306613 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 497736 PPS. AVG: 311299 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 435863 PPS. AVG: 280205 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 487638 PPS. AVG: 312129 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447648 PPS. AVG: 287702 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 458449 PPS. AVG: 298639 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 449651 PPS. AVG: 292903 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 444615 PPS. AVG: 284738 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 430400 PPS. AVG: 274719 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 466108 PPS. AVG: 294746 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 460659 PPS. AVG: 293163 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 444342 PPS. AVG: 292239 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 2447779 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 497736 PPS
+   -> Node 12: 434663 PPS
+   -> Node 2: 409079 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 322470 PPS
+   -> Link (2, 12): 309817 PPS
+   -> Link (3, 6): 304448 PPS
+    [WINNER] Knee-point alpha: 0.30
+  > Profile: bulk_heavy  (eff_avg=1183.0 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=1183.0 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125762 PPS. AVG: 80432 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 124435 PPS. AVG: 80917 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126008 PPS. AVG: 83479 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126127 PPS. AVG: 81601 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125694 PPS. AVG: 80343 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 121664 PPS. AVG: 78241 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126261 PPS. AVG: 81208 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125844 PPS. AVG: 80669 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 122089 PPS. AVG: 80343 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 117631 PPS. AVG: 77352 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125422 PPS. AVG: 78744 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128601 PPS. AVG: 80896 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 127568 PPS. AVG: 82721 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 127908 PPS. AVG: 82084 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128720 PPS. AVG: 82236 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133613 PPS. AVG: 83228 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132504 PPS. AVG: 84763 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133120 PPS. AVG: 82950 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126495 PPS. AVG: 78699 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128350 PPS. AVG: 82941 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128154 PPS. AVG: 83416 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128550 PPS. AVG: 81150 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125298 PPS. AVG: 79061 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128086 PPS. AVG: 81096 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128259 PPS. AVG: 83064 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 136289 PPS. AVG: 84425 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134703 PPS. AVG: 85064 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 129245 PPS. AVG: 81631 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 131710 PPS. AVG: 84833 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 130026 PPS. AVG: 83756 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 118251 PPS. AVG: 76528 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 124364 PPS. AVG: 81783 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 135165 PPS. AVG: 89026 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133150 PPS. AVG: 86393 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133844 PPS. AVG: 85751 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132098 PPS. AVG: 82574 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133940 PPS. AVG: 84878 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134036 PPS. AVG: 84449 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 136145 PPS. AVG: 87398 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 148064 PPS. AVG: 91707 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 148872 PPS. AVG: 93109 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 130366 PPS. AVG: 83809 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 145852 PPS. AVG: 93357 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133891 PPS. AVG: 86051 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 137121 PPS. AVG: 89323 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134490 PPS. AVG: 87607 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132984 PPS. AVG: 85165 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128732 PPS. AVG: 82168 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 139412 PPS. AVG: 88158 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 137782 PPS. AVG: 87685 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132902 PPS. AVG: 87408 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 732127 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 148872 PPS
+   -> Node 12: 130007 PPS
+   -> Node 2: 122355 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 96450 PPS
+   -> Link (2, 12): 92666 PPS
+   -> Link (3, 6): 91060 PPS
+    [WINNER] Knee-point alpha: 0.30
+
+[BURST] 5× traffic intensity ...
+  > Profile: control_heavy  (eff_avg=148.3 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=148.3 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1002985 PPS. AVG: 641466 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 992404 PPS. AVG: 645335 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1004952 PPS. AVG: 665771 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1005898 PPS. AVG: 650791 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1002444 PPS. AVG: 640755 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 970303 PPS. AVG: 623995 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1006971 PPS. AVG: 647655 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1003641 PPS. AVG: 643361 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 973691 PPS. AVG: 640754 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 938142 PPS. AVG: 616902 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1000277 PPS. AVG: 628003 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1025627 PPS. AVG: 645167 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1017394 PPS. AVG: 659721 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1020100 PPS. AVG: 654642 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1026575 PPS. AVG: 655855 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1065601 PPS. AVG: 663766 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1056754 PPS. AVG: 676013 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1061667 PPS. AVG: 661549 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1008831 PPS. AVG: 627649 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1023629 PPS. AVG: 661477 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1022063 PPS. AVG: 665268 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1025222 PPS. AVG: 647195 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 999290 PPS. AVG: 630531 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1021519 PPS. AVG: 646763 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1022905 PPS. AVG: 662462 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1086943 PPS. AVG: 673313 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1074295 PPS. AVG: 678407 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1030761 PPS. AVG: 651030 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1050425 PPS. AVG: 676568 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1036996 PPS. AVG: 667977 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 943083 PPS. AVG: 610333 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 991836 PPS. AVG: 652240 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1077975 PPS. AVG: 710005 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1061910 PPS. AVG: 689007 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1067441 PPS. AVG: 683888 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1053521 PPS. AVG: 658553 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1068208 PPS. AVG: 676923 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1068974 PPS. AVG: 673501 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1085796 PPS. AVG: 697022 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1180851 PPS. AVG: 731393 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1187295 PPS. AVG: 742570 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1039704 PPS. AVG: 668399 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1163208 PPS. AVG: 744551 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1067816 PPS. AVG: 686282 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1093581 PPS. AVG: 712372 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1072596 PPS. AVG: 698690 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1060582 PPS. AVG: 679212 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1026674 PPS. AVG: 655312 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1111851 PPS. AVG: 703086 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1098852 PPS. AVG: 699309 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1059929 PPS. AVG: 697106 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 5838916 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 1187295 PPS
+   -> Node 12: 1036841 PPS
+   -> Node 2: 975814 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 769217 PPS
+   -> Link (2, 12): 739037 PPS
+   -> Link (3, 6): 726228 PPS
+    [WINNER] Knee-point alpha: 0.10
+  > Profile: standard_imix  (eff_avg=353.8 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=353.8 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420469 PPS. AVG: 268914 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 416034 PPS. AVG: 270536 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 421294 PPS. AVG: 279103 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 421691 PPS. AVG: 272823 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420243 PPS. AVG: 268616 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 406769 PPS. AVG: 261590 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 422140 PPS. AVG: 271509 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420744 PPS. AVG: 269709 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 408189 PPS. AVG: 268616 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 393286 PPS. AVG: 258617 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 419334 PPS. AVG: 263270 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429962 PPS. AVG: 270466 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 426510 PPS. AVG: 276567 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 427644 PPS. AVG: 274438 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 430359 PPS. AVG: 274946 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 446719 PPS. AVG: 278263 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 443011 PPS. AVG: 283397 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 445070 PPS. AVG: 277333 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 422920 PPS. AVG: 263122 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429124 PPS. AVG: 277303 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428467 PPS. AVG: 278892 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429791 PPS. AVG: 271316 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 418921 PPS. AVG: 264330 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428239 PPS. AVG: 271135 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428820 PPS. AVG: 277716 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 455666 PPS. AVG: 282265 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 450364 PPS. AVG: 284401 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 432114 PPS. AVG: 272923 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 440357 PPS. AVG: 283630 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 434727 PPS. AVG: 280028 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 395357 PPS. AVG: 255863 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 415796 PPS. AVG: 273431 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 451907 PPS. AVG: 297647 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 445172 PPS. AVG: 288844 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447490 PPS. AVG: 286698 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 441655 PPS. AVG: 276077 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447812 PPS. AVG: 283778 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 448133 PPS. AVG: 282344 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 455185 PPS. AVG: 292204 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 495034 PPS. AVG: 306613 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 497736 PPS. AVG: 311299 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 435863 PPS. AVG: 280205 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 487638 PPS. AVG: 312129 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447648 PPS. AVG: 287702 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 458449 PPS. AVG: 298639 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 449651 PPS. AVG: 292903 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 444615 PPS. AVG: 284738 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 430400 PPS. AVG: 274719 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 466108 PPS. AVG: 294746 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 460659 PPS. AVG: 293163 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 444342 PPS. AVG: 292239 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 2447779 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 497736 PPS
+   -> Node 12: 434663 PPS
+   -> Node 2: 409079 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 322470 PPS
+   -> Link (2, 12): 309817 PPS
+   -> Link (3, 6): 304448 PPS
+    [WINNER] Knee-point alpha: 0.10
+  > Profile: bulk_heavy  (eff_avg=1183.0 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=1183.0 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125762 PPS. AVG: 80432 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 124435 PPS. AVG: 80917 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126008 PPS. AVG: 83479 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126127 PPS. AVG: 81601 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125694 PPS. AVG: 80343 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 121664 PPS. AVG: 78241 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126261 PPS. AVG: 81208 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125844 PPS. AVG: 80669 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 122089 PPS. AVG: 80343 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 117631 PPS. AVG: 77352 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125422 PPS. AVG: 78744 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128601 PPS. AVG: 80896 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 127568 PPS. AVG: 82721 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 127908 PPS. AVG: 82084 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128720 PPS. AVG: 82236 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133613 PPS. AVG: 83228 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132504 PPS. AVG: 84763 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133120 PPS. AVG: 82950 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126495 PPS. AVG: 78699 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128350 PPS. AVG: 82941 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128154 PPS. AVG: 83416 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128550 PPS. AVG: 81150 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125298 PPS. AVG: 79061 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128086 PPS. AVG: 81096 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128259 PPS. AVG: 83064 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 136289 PPS. AVG: 84425 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134703 PPS. AVG: 85064 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 129245 PPS. AVG: 81631 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 131710 PPS. AVG: 84833 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 130026 PPS. AVG: 83756 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 118251 PPS. AVG: 76528 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 124364 PPS. AVG: 81783 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 135165 PPS. AVG: 89026 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133150 PPS. AVG: 86393 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133844 PPS. AVG: 85751 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132098 PPS. AVG: 82574 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133940 PPS. AVG: 84878 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134036 PPS. AVG: 84449 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 136145 PPS. AVG: 87398 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 148064 PPS. AVG: 91707 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 148872 PPS. AVG: 93109 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 130366 PPS. AVG: 83809 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 145852 PPS. AVG: 93357 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133891 PPS. AVG: 86051 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 137121 PPS. AVG: 89323 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134490 PPS. AVG: 87607 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132984 PPS. AVG: 85165 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128732 PPS. AVG: 82168 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 139412 PPS. AVG: 88158 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 137782 PPS. AVG: 87685 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132902 PPS. AVG: 87408 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 732127 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 148872 PPS
+   -> Node 12: 130007 PPS
+   -> Node 2: 122355 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 96450 PPS
+   -> Link (2, 12): 92666 PPS
+   -> Link (3, 6): 91060 PPS
+    [WINNER] Knee-point alpha: 0.10
+
+[BURST] 10× traffic intensity ...
+  > Profile: control_heavy  (eff_avg=148.3 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=148.3 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1002985 PPS. AVG: 641466 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 992404 PPS. AVG: 645335 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1004952 PPS. AVG: 665771 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1005898 PPS. AVG: 650791 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1002444 PPS. AVG: 640755 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 970303 PPS. AVG: 623995 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1006971 PPS. AVG: 647655 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1003641 PPS. AVG: 643361 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 973691 PPS. AVG: 640754 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 938142 PPS. AVG: 616902 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1000277 PPS. AVG: 628003 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1025627 PPS. AVG: 645167 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1017394 PPS. AVG: 659721 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1020100 PPS. AVG: 654642 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1026575 PPS. AVG: 655855 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1065601 PPS. AVG: 663766 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1056754 PPS. AVG: 676013 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1061667 PPS. AVG: 661549 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1008831 PPS. AVG: 627649 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1023629 PPS. AVG: 661477 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1022063 PPS. AVG: 665268 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1025222 PPS. AVG: 647195 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 999290 PPS. AVG: 630531 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1021519 PPS. AVG: 646763 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1022905 PPS. AVG: 662462 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1086943 PPS. AVG: 673313 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1074295 PPS. AVG: 678407 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1030761 PPS. AVG: 651030 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1050425 PPS. AVG: 676568 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1036996 PPS. AVG: 667977 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 943083 PPS. AVG: 610333 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 991836 PPS. AVG: 652240 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1077975 PPS. AVG: 710005 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1061910 PPS. AVG: 689007 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1067441 PPS. AVG: 683888 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1053521 PPS. AVG: 658553 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1068208 PPS. AVG: 676923 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1068974 PPS. AVG: 673501 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1085796 PPS. AVG: 697022 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1180851 PPS. AVG: 731393 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1187295 PPS. AVG: 742570 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1039704 PPS. AVG: 668399 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1163208 PPS. AVG: 744551 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1067816 PPS. AVG: 686282 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1093581 PPS. AVG: 712372 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1072596 PPS. AVG: 698690 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1060582 PPS. AVG: 679212 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1026674 PPS. AVG: 655312 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1111851 PPS. AVG: 703086 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1098852 PPS. AVG: 699309 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1059929 PPS. AVG: 697106 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 5838916 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 1187295 PPS
+   -> Node 12: 1036841 PPS
+   -> Node 2: 975814 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 769217 PPS
+   -> Link (2, 12): 739037 PPS
+   -> Link (3, 6): 726228 PPS
+    [WINNER] Knee-point alpha: 0.47
+  > Profile: standard_imix  (eff_avg=353.8 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=353.8 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420469 PPS. AVG: 268914 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 416034 PPS. AVG: 270536 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 421294 PPS. AVG: 279103 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 421691 PPS. AVG: 272823 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420243 PPS. AVG: 268616 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 406769 PPS. AVG: 261590 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 422140 PPS. AVG: 271509 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420744 PPS. AVG: 269709 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 408189 PPS. AVG: 268616 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 393286 PPS. AVG: 258617 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 419334 PPS. AVG: 263270 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429962 PPS. AVG: 270466 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 426510 PPS. AVG: 276567 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 427644 PPS. AVG: 274438 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 430359 PPS. AVG: 274946 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 446719 PPS. AVG: 278263 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 443011 PPS. AVG: 283397 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 445070 PPS. AVG: 277333 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 422920 PPS. AVG: 263122 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429124 PPS. AVG: 277303 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428467 PPS. AVG: 278892 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429791 PPS. AVG: 271316 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 418921 PPS. AVG: 264330 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428239 PPS. AVG: 271135 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428820 PPS. AVG: 277716 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 455666 PPS. AVG: 282265 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 450364 PPS. AVG: 284401 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 432114 PPS. AVG: 272923 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 440357 PPS. AVG: 283630 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 434727 PPS. AVG: 280028 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 395357 PPS. AVG: 255863 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 415796 PPS. AVG: 273431 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 451907 PPS. AVG: 297647 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 445172 PPS. AVG: 288844 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447490 PPS. AVG: 286698 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 441655 PPS. AVG: 276077 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447812 PPS. AVG: 283778 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 448133 PPS. AVG: 282344 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 455185 PPS. AVG: 292204 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 495034 PPS. AVG: 306613 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 497736 PPS. AVG: 311299 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 435863 PPS. AVG: 280205 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 487638 PPS. AVG: 312129 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447648 PPS. AVG: 287702 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 458449 PPS. AVG: 298639 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 449651 PPS. AVG: 292903 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 444615 PPS. AVG: 284738 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 430400 PPS. AVG: 274719 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 466108 PPS. AVG: 294746 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 460659 PPS. AVG: 293163 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 444342 PPS. AVG: 292239 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 2447779 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 497736 PPS
+   -> Node 12: 434663 PPS
+   -> Node 2: 409079 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 322470 PPS
+   -> Link (2, 12): 309817 PPS
+   -> Link (3, 6): 304448 PPS
+    [WINNER] Knee-point alpha: 0.47
+  > Profile: bulk_heavy  (eff_avg=1183.0 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=1183.0 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125762 PPS. AVG: 80432 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 124435 PPS. AVG: 80917 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126008 PPS. AVG: 83479 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126127 PPS. AVG: 81601 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125694 PPS. AVG: 80343 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 121664 PPS. AVG: 78241 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126261 PPS. AVG: 81208 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125844 PPS. AVG: 80669 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 122089 PPS. AVG: 80343 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 117631 PPS. AVG: 77352 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125422 PPS. AVG: 78744 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128601 PPS. AVG: 80896 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 127568 PPS. AVG: 82721 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 127908 PPS. AVG: 82084 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128720 PPS. AVG: 82236 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133613 PPS. AVG: 83228 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132504 PPS. AVG: 84763 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133120 PPS. AVG: 82950 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126495 PPS. AVG: 78699 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128350 PPS. AVG: 82941 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128154 PPS. AVG: 83416 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128550 PPS. AVG: 81150 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125298 PPS. AVG: 79061 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128086 PPS. AVG: 81096 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128259 PPS. AVG: 83064 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 136289 PPS. AVG: 84425 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134703 PPS. AVG: 85064 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 129245 PPS. AVG: 81631 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 131710 PPS. AVG: 84833 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 130026 PPS. AVG: 83756 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 118251 PPS. AVG: 76528 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 124364 PPS. AVG: 81783 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 135165 PPS. AVG: 89026 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133150 PPS. AVG: 86393 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133844 PPS. AVG: 85751 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132098 PPS. AVG: 82574 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133940 PPS. AVG: 84878 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134036 PPS. AVG: 84449 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 136145 PPS. AVG: 87398 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 148064 PPS. AVG: 91707 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 148872 PPS. AVG: 93109 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 130366 PPS. AVG: 83809 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 145852 PPS. AVG: 93357 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133891 PPS. AVG: 86051 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 137121 PPS. AVG: 89323 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134490 PPS. AVG: 87607 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132984 PPS. AVG: 85165 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128732 PPS. AVG: 82168 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 139412 PPS. AVG: 88158 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 137782 PPS. AVG: 87685 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132902 PPS. AVG: 87408 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 732127 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 148872 PPS
+   -> Node 12: 130007 PPS
+   -> Node 2: 122355 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 96450 PPS
+   -> Link (2, 12): 92666 PPS
+   -> Link (3, 6): 91060 PPS
+    [WINNER] Knee-point alpha: 0.47
+
+[BURST] 25× traffic intensity ...
+  > Profile: control_heavy  (eff_avg=148.3 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=148.3 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1002985 PPS. AVG: 641466 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 992404 PPS. AVG: 645335 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1004952 PPS. AVG: 665771 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1005898 PPS. AVG: 650791 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1002444 PPS. AVG: 640755 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 970303 PPS. AVG: 623995 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1006971 PPS. AVG: 647655 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1003641 PPS. AVG: 643361 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 973691 PPS. AVG: 640754 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 938142 PPS. AVG: 616902 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1000277 PPS. AVG: 628003 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1025627 PPS. AVG: 645167 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1017394 PPS. AVG: 659721 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1020100 PPS. AVG: 654642 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1026575 PPS. AVG: 655855 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1065601 PPS. AVG: 663766 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1056754 PPS. AVG: 676013 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1061667 PPS. AVG: 661549 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1008831 PPS. AVG: 627649 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1023629 PPS. AVG: 661477 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1022063 PPS. AVG: 665268 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1025222 PPS. AVG: 647195 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 999290 PPS. AVG: 630531 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1021519 PPS. AVG: 646763 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1022905 PPS. AVG: 662462 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1086943 PPS. AVG: 673313 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1074295 PPS. AVG: 678407 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1030761 PPS. AVG: 651030 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1050425 PPS. AVG: 676568 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1036996 PPS. AVG: 667977 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 943083 PPS. AVG: 610333 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 991836 PPS. AVG: 652240 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1077975 PPS. AVG: 710005 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1061910 PPS. AVG: 689007 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1067441 PPS. AVG: 683888 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1053521 PPS. AVG: 658553 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1068208 PPS. AVG: 676923 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1068974 PPS. AVG: 673501 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1085796 PPS. AVG: 697022 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1180851 PPS. AVG: 731393 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1187295 PPS. AVG: 742570 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1039704 PPS. AVG: 668399 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1163208 PPS. AVG: 744551 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1067816 PPS. AVG: 686282 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1093581 PPS. AVG: 712372 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1072596 PPS. AVG: 698690 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1060582 PPS. AVG: 679212 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1026674 PPS. AVG: 655312 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1111851 PPS. AVG: 703086 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1098852 PPS. AVG: 699309 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=148.3 B (IMIX:RFC 6985 §5, small-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 1059929 PPS. AVG: 697106 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 5838916 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 1187295 PPS
+   -> Node 12: 1036841 PPS
+   -> Node 2: 975814 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 769217 PPS
+   -> Link (2, 12): 739037 PPS
+   -> Link (3, 6): 726228 PPS
+    [WINNER] Knee-point alpha: 0.43
+  > Profile: standard_imix  (eff_avg=353.8 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=353.8 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420469 PPS. AVG: 268914 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 416034 PPS. AVG: 270536 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 421294 PPS. AVG: 279103 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 421691 PPS. AVG: 272823 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420243 PPS. AVG: 268616 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 406769 PPS. AVG: 261590 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 422140 PPS. AVG: 271509 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 420744 PPS. AVG: 269709 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 408189 PPS. AVG: 268616 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 393286 PPS. AVG: 258617 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 419334 PPS. AVG: 263270 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429962 PPS. AVG: 270466 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 426510 PPS. AVG: 276567 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 427644 PPS. AVG: 274438 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 430359 PPS. AVG: 274946 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 446719 PPS. AVG: 278263 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 443011 PPS. AVG: 283397 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 445070 PPS. AVG: 277333 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 422920 PPS. AVG: 263122 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429124 PPS. AVG: 277303 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428467 PPS. AVG: 278892 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 429791 PPS. AVG: 271316 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 418921 PPS. AVG: 264330 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428239 PPS. AVG: 271135 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 428820 PPS. AVG: 277716 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 455666 PPS. AVG: 282265 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 450364 PPS. AVG: 284401 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 432114 PPS. AVG: 272923 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 440357 PPS. AVG: 283630 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 434727 PPS. AVG: 280028 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 395357 PPS. AVG: 255863 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 415796 PPS. AVG: 273431 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 451907 PPS. AVG: 297647 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 445172 PPS. AVG: 288844 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447490 PPS. AVG: 286698 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 441655 PPS. AVG: 276077 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447812 PPS. AVG: 283778 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 448133 PPS. AVG: 282344 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 455185 PPS. AVG: 292204 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 495034 PPS. AVG: 306613 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 497736 PPS. AVG: 311299 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 435863 PPS. AVG: 280205 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 487638 PPS. AVG: 312129 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 447648 PPS. AVG: 287702 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 458449 PPS. AVG: 298639 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 449651 PPS. AVG: 292903 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 444615 PPS. AVG: 284738 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 430400 PPS. AVG: 274719 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 466108 PPS. AVG: 294746 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 460659 PPS. AVG: 293163 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=353.8 B (IMIX:RFC 6985 §6)
+ [LOADER] ROUTED 110 flows. Max Node load: 444342 PPS. AVG: 292239 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 2447779 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 497736 PPS
+   -> Node 12: 434663 PPS
+   -> Node 2: 409079 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 322470 PPS
+   -> Link (2, 12): 309817 PPS
+   -> Link (3, 6): 304448 PPS
+    [WINNER] Knee-point alpha: 0.43
+  > Profile: bulk_heavy  (eff_avg=1183.0 B) ...
+[OK] Detected Folder: Dataset/TestSet/Abilene. IMIX eff_avg=1183.0 B ...
+Processing 51 snapshots — selecting peak-load snapshot ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0000.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125762 PPS. AVG: 80432 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0005.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 124435 PPS. AVG: 80917 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0010.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126008 PPS. AVG: 83479 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0015.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126127 PPS. AVG: 81601 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0020.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125694 PPS. AVG: 80343 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0025.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 121664 PPS. AVG: 78241 PPS
+   > Processed 5/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0030.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126261 PPS. AVG: 81208 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0035.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125844 PPS. AVG: 80669 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0040.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 122089 PPS. AVG: 80343 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0045.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 117631 PPS. AVG: 77352 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0055.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125422 PPS. AVG: 78744 PPS
+   > Processed 10/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0100.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128601 PPS. AVG: 80896 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0105.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 127568 PPS. AVG: 82721 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0110.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 127908 PPS. AVG: 82084 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0115.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128720 PPS. AVG: 82236 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0120.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133613 PPS. AVG: 83228 PPS
+   > Processed 15/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0125.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132504 PPS. AVG: 84763 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0130.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133120 PPS. AVG: 82950 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0135.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 126495 PPS. AVG: 78699 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0140.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128350 PPS. AVG: 82941 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0150.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128154 PPS. AVG: 83416 PPS
+   > Processed 20/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0155.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128550 PPS. AVG: 81150 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0200.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 125298 PPS. AVG: 79061 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0205.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128086 PPS. AVG: 81096 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0210.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128259 PPS. AVG: 83064 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0215.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 136289 PPS. AVG: 84425 PPS
+   > Processed 25/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0220.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134703 PPS. AVG: 85064 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0225.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 129245 PPS. AVG: 81631 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0230.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 131710 PPS. AVG: 84833 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0235.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 130026 PPS. AVG: 83756 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0050.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 118251 PPS. AVG: 76528 PPS
+   > Processed 30/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0145.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 124364 PPS. AVG: 81783 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0240.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 135165 PPS. AVG: 89026 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0245.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133150 PPS. AVG: 86393 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0250.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133844 PPS. AVG: 85751 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0255.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132098 PPS. AVG: 82574 PPS
+   > Processed 35/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0300.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133940 PPS. AVG: 84878 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0305.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134036 PPS. AVG: 84449 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0310.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 136145 PPS. AVG: 87398 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0315.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 148064 PPS. AVG: 91707 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0320.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 148872 PPS. AVG: 93109 PPS
+   > Processed 40/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0325.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 130366 PPS. AVG: 83809 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0330.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 145852 PPS. AVG: 93357 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0335.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 133891 PPS. AVG: 86051 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0340.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 137121 PPS. AVG: 89323 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0345.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 134490 PPS. AVG: 87607 PPS
+   > Processed 45/51 snapshots ...
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0350.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132984 PPS. AVG: 85165 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0355.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 128732 PPS. AVG: 82168 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0400.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 139412 PPS. AVG: 88158 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0405.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 137782 PPS. AVG: 87685 PPS
+[LOADER] simulating SPF upon: demandMatrix-abilene-zhang-5min-20040301-0410.xml | pkt_size=1183.0 B (IMIX:RFC 6985 §5, large-packet variant)
+ [LOADER] ROUTED 110 flows. Max Node load: 132902 PPS. AVG: 87408 PPS
+   > Processed 50/51 snapshots ...
+--- PEAK SNAPSHOT: demandMatrix-abilene-zhang-5min-20040301-0320.xml ---
+    Total edge load: 732127 PPS (coherent traffic state)
+Nodes with highest load in peak snapshot:
+   -> Node 6: 148872 PPS
+   -> Node 12: 130007 PPS
+   -> Node 2: 122355 PPS
+Links with highest load in peak snapshot:
+   -> Link (6, 7): 96450 PPS
+   -> Link (2, 12): 92666 PPS
+   -> Link (3, 6): 91060 PPS
+    [WINNER] Knee-point alpha: 0.43
+
+[SUCCESS] Network_Optimization_Results.xlsx
+  465 runs: 5 bursts × 3 profiles × 31 alphas
+  Sheets: burst_1x | burst_3x | burst_5x | burst_10x | burst_25x | Pareto_Frontiers | Delay_Breakdown_QvP | Knee_Point_Evolution | Master_Data
